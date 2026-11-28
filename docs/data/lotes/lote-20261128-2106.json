@@ -1,0 +1,276 @@
+{
+ "schema": 2,
+ "createdAt": "2026-11-28T21:06:00Z",
+ "matches": [
+  {
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-11-28T21:05:00Z",
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "suspensions": [],
+   "kickoff": "2026-11-28T21:30:00Z",
+   "competition": "MLS Cup Playoffs · Ronda 1, juego 2",
+   "country": "EE. UU.",
+   "home": "Philadelphia Union",
+   "away": "New England Revolution",
+   "homeOdds": 1.599,
+   "probs": {
+    "home": 0.48,
+    "draw": 0.26,
+    "away": 0.26
+   },
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.14
+    },
+    {
+     "score": "2-1",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Serie al mejor de tres: New England ganó el juego 1 por 2-0 en su casa y, si gana hoy (en 90 min o penales), avanza; Philadelphia necesita ganar para forzar un tercer juego.",
+    "Philadelphia fue 6º del Este con 50 pts en 34 partidos (14-8-12, goles 66:52), con forma de 1 victoria, 1 empate y 3 derrotas en sus últimos cinco; New England le ganó los dos duelos de temporada regular y el juego 1.",
+    "En el juego 1 Philadelphia alineó el once más joven de la historia de los playoffs de la MLS y solo tuvo dos tiros a puerta.",
+    "Esta estimación es a los 90 minutos. Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Las fuentes discrepan sobre las bajas: una dice que Blake (ingle) y Bedoya (ojo) no están disponibles, otra solo menciona a Sery Larsen como duda, y otra que Sundstrom y Larsen están fuera por conmoción.",
+    "🔴 Una fuente da a Yow y Campana (New England) como bajas; otras dicen que New England no tiene bajas.",
+    "🔴 Hora: 21:30 UTC (13:30 de Tijuana), coincide con tu captura.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Japhet Sery Larsen",
+     "status": "doubtful",
+     "detail": "Conmoción cerebral; casi un mes sin jugar",
+     "source_url": "https://www.whoscored.com/articles/ydGJ-fMaT0itYmVWlSihmQ/show/cng111-20261128-philadelphia-union-vs-new-england-revolution-prediction-1795872967"
+    },
+    {
+     "team": "home",
+     "player": "Andre Blake",
+     "status": "doubtful",
+     "detail": "Lesión de ingle; se perdió el juego 1",
+     "source_url": "https://corneredge.bet/articles/philadelphia-union-vs-new-england-revolution-prediction-2026-11-28/"
+    },
+    {
+     "team": "home",
+     "player": "Alejandro Bedoya",
+     "status": "doubtful",
+     "detail": "Lesión en el ojo",
+     "source_url": "https://www.flashscore.co.za/match/soccer/new-england-revolution-tr3oe8I8/philadelphia-union-Szrwix67/"
+    },
+    {
+     "team": "away",
+     "player": "Griffin Yow",
+     "status": "doubtful",
+     "detail": "Lesión de la parte baja del cuerpo",
+     "source_url": "https://www.sportsmole.co.uk/football/philadelphia-union/preview/philadelphia-vs-new-england-prediction-team-news-lineups_609853.html"
+    },
+    {
+     "team": "away",
+     "player": "Leonardo Campana",
+     "status": "doubtful",
+     "detail": "Lesión de la parte baja del cuerpo",
+     "source_url": "https://www.sportsmole.co.uk/football/philadelphia-union/preview/philadelphia-vs-new-england-prediction-team-news-lineups_609853.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/football/philadelphia-union/preview/philadelphia-vs-new-england-prediction-team-news-lineups_609853.html",
+     "title": "www.sportsmole.co.uk"
+    },
+    {
+     "url": "https://www.whoscored.com/articles/ydGJ-fMaT0itYmVWlSihmQ/show/cng111-20261128-philadelphia-union-vs-new-england-revolution-prediction-1795872967",
+     "title": "www.whoscored.com"
+    },
+    {
+     "url": "https://corneredge.bet/articles/philadelphia-union-vs-new-england-revolution-prediction-2026-11-28/",
+     "title": "corneredge.bet"
+    },
+    {
+     "url": "https://www.flashscore.co.za/match/soccer/new-england-revolution-tr3oe8I8/philadelphia-union-Szrwix67/",
+     "title": "www.flashscore.co.za"
+    },
+    {
+     "url": "https://www.thestatszone.com/philadelphia-union-vs-new-england-revolution-preview-prediction-2026-mls-playoffs-round-one-242546",
+     "title": "www.thestatszone.com"
+    }
+   ]
+  },
+  {
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-11-28T21:05:00Z",
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "suspensions": [],
+   "kickoff": "2026-11-29T01:30:00Z",
+   "competition": "MLS Cup Playoffs · Ronda 1, juego 2",
+   "country": "EE. UU.",
+   "home": "Los Angeles FC",
+   "away": "St. Louis City",
+   "homeOdds": 1.559,
+   "probs": {
+    "home": 0.47,
+    "draw": 0.26,
+    "away": 0.27
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "St. Louis (3º del Oeste) ganó 3-2 el juego 1 en casa y puede avanzar hoy; LAFC (6º) necesita ganar para forzar el tercer juego en St. Louis el 2 de diciembre.",
+    "LAFC llega con una sola victoria en sus últimos nueve o diez partidos, cinco sin ganar en MLS, y cerró mal la temporada; en el juego 1 remontó de 0-2 a 2-3 con goles de Palencia y de Bouanga (penal).",
+    "St. Louis ganó sus dos partidos de noviembre; una fuente anota que ha recibido dos o más goles a domicilio en siete partidos de MLS este año.",
+    "Esta estimación es a los 90 minutos. Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Los modelos que vi dan a LAFC entre 44% y 55%, pero no los usé; mi cifra sale del contexto de forma y localía.",
+    "🔴 Una fuente da a St. Louis con Celio Pompeu y Carlo Holse como duda; no encontré bajas de LAFC.",
+    "🔴 Una fuente lista a LAFC 13º con 47 pts, lo que contradice el 6º lugar del cuadro; usé el cuadro oficial de la serie.",
+    "🔴 Hora: 17:30 de California (01:30 UTC del 29), igual que tu captura de 17:30.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Celio Pompeu",
+     "status": "doubtful",
+     "detail": "Duda según preview",
+     "source_url": "https://www.sportsmole.co.uk/football/los-angeles-fc/preview/los-angeles-vs-st-louis-city-prediction-team-news-lineups_609852.html"
+    },
+    {
+     "team": "away",
+     "player": "Carlo Holse",
+     "status": "doubtful",
+     "detail": "Duda según preview",
+     "source_url": "https://www.sportsmole.co.uk/football/los-angeles-fc/preview/los-angeles-vs-st-louis-city-prediction-team-news-lineups_609852.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.lafc.com/news/preview-st-louis-city-vs-lafc-game-2-audi-2026-mls-cup-playoffs-round-one-best-of-3-series-november-28",
+     "title": "www.lafc.com"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/los-angeles-fc/preview/los-angeles-vs-st-louis-city-prediction-team-news-lineups_609852.html",
+     "title": "www.sportsmole.co.uk"
+    },
+    {
+     "url": "https://www.mlssoccer.com/playoffs/2026/news/lafc-vs-st-louis-city-how-to-watch-stream-round-one-game-2",
+     "title": "www.mlssoccer.com"
+    },
+    {
+     "url": "https://www.sportskeeda.com/football/lafc-vs-st-louis-city-prediction-betting-tips-november-28th-2026",
+     "title": "www.sportskeeda.com"
+    },
+    {
+     "url": "https://www.whoscored.com/matches/2040142/preview/usa-major-league-soccer-2026-los-angeles-fc-st-louis-city",
+     "title": "www.whoscored.com"
+    }
+   ]
+  },
+  {
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-11-28T21:05:00Z",
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "suspensions": [],
+   "kickoff": "2026-11-29T07:00:00Z",
+   "competition": "J1 League (jornada 17)",
+   "country": "Japón",
+   "home": "Machida Zelvia",
+   "away": "Tokyo Verdy",
+   "homeOdds": 1.529,
+   "probs": {
+    "home": 0.52,
+    "draw": 0.29,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "1-1",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Machida lleva cuatro empates seguidos en liga; Tokyo Verdy llega tras una derrota en la jornada anterior, según DAZN.",
+    "En los duelos recientes en casa de Machida, el local ha ganado 1 y empatado 3 de los últimos cinco (AiScore); Tokyo Verdy no ha ganado ninguno de sus últimos cinco partidos como visitante.",
+    "Tokyo Verdy ha quedado por debajo de su rival en córners en 6 de sus últimos 7 partidos fuera de casa, señal de que juega más replegado.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 No encontré la tabla actual ni bajas confirmadas; la estimación es prudente.",
+    "🔴 Las fuentes de forma mezclan temporadas (una página tiene datos de hace 200 días); usé solo la racha de empates de DAZN y el historial.",
+    "🔴 Hora: 16:00 en Japón (07:00 UTC), igual que tu captura de 23:00 en Tijuana.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "injuries": [],
+   "sources": [
+    {
+     "url": "https://dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/2026-11-29-jleague-machida-tokyov-preview/vgwbxa1o76ls1pv9buulxcdl0",
+     "title": "dazn.com"
+    },
+    {
+     "url": "https://www.aiscore.com/prediction/football-machida-zelvia-vs-tokyo-verdy-prediction",
+     "title": "www.aiscore.com"
+    },
+    {
+     "url": "https://bongdaplus.vn/j-league/nhan-dinh-phat-goc-machida-zelvia-vs-tokyo-verdy-14h00-ngay-29-11-5302622611.html",
+     "title": "bongdaplus.vn"
+    },
+    {
+     "url": "https://scores24.live/en/soccer/m-28-11-2026-kawasaki-frontale-gamba-osaka-prediction",
+     "title": "scores24.live"
+    }
+   ]
+  }
+ ]
+}
