@@ -1,0 +1,527 @@
+{
+ "schema": 2,
+ "titulo": "Guía para Claude: análisis manual de partidos (sin API)",
+ "instrucciones": [
+  "El usuario te manda capturas de partidos. Devuelve UN archivo JSON llamado lote-AAAAMMDD-HHMM.json (hora UTC de creación) para subirlo a docs/data/lotes/ de su repositorio de GitHub.",
+  "Zona horaria: las horas de las capturas están en America/Tijuana (UTC-8 en invierno, UTC-7 en verano) salvo que el usuario diga otra. Convierte todo a UTC con 'Z'.",
+  "ANÁLISIS de cada partido: busca en la web (a) los últimos 5-8 partidos de CADA equipo con rival, localía, marcador y fecha; (b) enfrentamientos directos (h2h); (c) bajas, sanciones y posibles rotaciones. Con eso estima qué es más probable (gana local, empate, gana visita) y los marcadores posibles.",
+  "IGNORA las cuotas de las casas de apuestas para estimar probabilidades. Solo registra la cuota decimal del LOCAL que aparece en la captura en 'homeOdds' (si viene en formato americano o fraccionario, conviértela a decimal). Si no aparece, usa null.",
+  "NO INVENTES. Cada dato de 'recent', 'h2h', 'injuries' y 'suspensions' lleva 'source_url' de una página que realmente consultaste, y esa URL debe estar también en 'sources' del partido. Lo que no tenga fuente se descarta al construir la app.",
+  "ORIGEN: por defecto ('claude') rige todo lo anterior. Si el usuario pide meter un análisis hecho por otra IA (p. ej. ChatGPT) sin fuentes, pon 'origin': 'chatgpt' en el partido: se acepta sin fuentes ni fechas (scores pueden ser ['2-1','2-0'] sin porcentaje), la app lo marca como NO verificado y cuenta su récord aparte. Nunca uses origin distinto de claude para datos que tú mismo hayas buscado: ahí sí hacen falta fuentes.",
+  "Mínimo 3 partidos recientes verificados por equipo. Si no los consigues, usa status 'DATOS INSUFICIENTES' con 'reason' y sin 'probs'. No rellenes con suposiciones.",
+  "Las probabilidades son TU estimación razonada (no un modelo estadístico validado): probs.home + draw + away = 1. Los marcadores ('scores', 3 a 5) llevan su probabilidad 'p' y deben ser coherentes con probs. En 'reasoning' pon 3 a 6 puntos cortos basados en hechos citados.",
+  "Solo analiza partidos que NO han empezado. 'analyzedAt' es el momento real (UTC) y debe ser anterior al inicio; si es posterior, la app lo descarta.",
+  "RESULTADOS: para partidos de la lista 'abiertos' que ya terminaron, busca marcador a los 90 minutos (sin prórroga ni penales) y los minutos de cada gol. 'goals' debe coincidir con el marcador (team = equipo al que se le acredita el gol; type 'pen' o 'og' si aplica). Si no encuentras minutos fiables, no los inventes: pídele al usuario una captura del partido y usa source:'captura'.",
+  "MEDIO TIEMPO: la app muestra y exporta al Excel el marcador al descanso. Si das los minutos de cada gol, lo deduce sola; si no los tienes, añade \"ht\": {\"home\":0,\"away\":1} con el marcador al descanso de una fuente.",
+  "En un mismo lote puedes mezclar 'matches' (análisis nuevos) y 'results' (resultados). 'createdAt' es el momento real (UTC) en que generas el lote; un resultado solo vale si createdAt es posterior al inicio del partido.",
+  "Entrega el archivo con SendUserFile y explica en 3-4 líneas: cuántos partidos, cuáles quedaron en DATOS INSUFICIENTES y por qué."
+ ],
+ "campos": {
+  "matches[]": "kickoff (ISO UTC), competition, country (opcional), home, away, homeOdds (número o null), analyzedAt (ISO UTC), status ('OK' o 'DATOS INSUFICIENTES'), reason, probs{home,draw,away}, scores[{score:'2-1',p}], reasoning[], warnings[] (riesgos; empieza con 🔴), recent{home[],away[]} con {date,opponent,venue:'H|A|N',score:'goles_propios-goles_rival',competition,source_url}, h2h[] con {date,home,away,score,competition,source_url}, injuries[]/suspensions[] con {team:'home|away',player,status:'out|doubtful',detail,source_url,source_date}, sources[{url,title,date}]",
+  "results[]": "ht{home,away} = marcador al MEDIO TIEMPO (opcional; si no lo pones, la app lo calcula con los minutos de gol: los goles hasta el 45+x). Pon ht cuando no tengas minutos de gol pero sí el marcador al descanso. id (opcional, 'AAAA-MM-DD-local-visita' en minúsculas sin acentos con la fecha UTC del inicio) o home+away, score{home,away}, goals[{minute:'23' o '45+2', team:'home|away', player, type}], source_url o source:'captura', source_date"
+ },
+ "ejemplo_lote_analisis": {
+  "schema": 2,
+  "createdAt": "2026-12-03T18:05:00Z",
+  "matches": [
+   {
+    "kickoff": "2026-12-05T20:00:00Z",
+    "competition": "Liga Ejemplo",
+    "country": "Ejemplolandia",
+    "home": "Club Alfa",
+    "away": "Club Beta",
+    "homeOdds": 1.85,
+    "analyzedAt": "2026-12-03T18:00:00Z",
+    "status": "OK",
+    "probs": {
+     "home": 0.52,
+     "draw": 0.26,
+     "away": 0.22
+    },
+    "scores": [
+     {
+      "score": "1-0",
+      "p": 0.14
+     },
+     {
+      "score": "2-1",
+      "p": 0.1
+     },
+     {
+      "score": "1-1",
+      "p": 0.1
+     }
+    ],
+    "reasoning": [
+     "Alfa ganó 4 de sus últimos 5 partidos como local.",
+     "Beta no ha ganado fuera en sus últimos 4."
+    ],
+    "warnings": [
+     "🔴 ADVERTENCIA: Beta recupera a su delantero titular (duda)."
+    ],
+    "recent": {
+     "home": [
+      {
+       "date": "2026-11-29",
+       "opponent": "Club X",
+       "venue": "H",
+       "score": "2-0",
+       "source_url": "https://ejemplo.test/a"
+      },
+      {
+       "date": "2026-11-22",
+       "opponent": "Club Y",
+       "venue": "A",
+       "score": "1-1",
+       "source_url": "https://ejemplo.test/a"
+      },
+      {
+       "date": "2026-11-15",
+       "opponent": "Club Z",
+       "venue": "H",
+       "score": "3-1",
+       "source_url": "https://ejemplo.test/a"
+      }
+     ],
+     "away": [
+      {
+       "date": "2026-11-28",
+       "opponent": "Club P",
+       "venue": "A",
+       "score": "0-1",
+       "source_url": "https://ejemplo.test/b"
+      },
+      {
+       "date": "2026-11-21",
+       "opponent": "Club Q",
+       "venue": "H",
+       "score": "2-2",
+       "source_url": "https://ejemplo.test/b"
+      },
+      {
+       "date": "2026-11-14",
+       "opponent": "Club R",
+       "venue": "A",
+       "score": "0-0",
+       "source_url": "https://ejemplo.test/b"
+      }
+     ]
+    },
+    "h2h": [
+     {
+      "date": "2026-03-10",
+      "home": "Club Beta",
+      "away": "Club Alfa",
+      "score": "1-1",
+      "source_url": "https://ejemplo.test/a"
+     }
+    ],
+    "injuries": [
+     {
+      "team": "away",
+      "player": "Jugador Uno",
+      "status": "doubtful",
+      "detail": "molestia muscular",
+      "source_url": "https://ejemplo.test/b",
+      "source_date": "2026-12-03"
+     }
+    ],
+    "suspensions": [],
+    "sources": [
+     {
+      "url": "https://ejemplo.test/a",
+      "title": "Ficha de Club Alfa",
+      "date": "2026-12-03"
+     },
+     {
+      "url": "https://ejemplo.test/b",
+      "title": "Ficha de Club Beta",
+      "date": "2026-12-03"
+     }
+    ]
+   }
+  ]
+ },
+ "ejemplo_lote_resultados": {
+  "schema": 2,
+  "createdAt": "2026-12-05T23:10:00Z",
+  "results": [
+   {
+    "id": "2026-12-05-club-alfa-club-beta",
+    "score": {
+     "home": 2,
+     "away": 1
+    },
+    "goals": [
+     {
+      "minute": "23",
+      "team": "home",
+      "player": "Jugador A"
+     },
+     {
+      "minute": "55",
+      "team": "away",
+      "player": "Jugador B"
+     },
+     {
+      "minute": "78",
+      "team": "home",
+      "type": "pen"
+     }
+    ],
+    "source_url": "https://ejemplo.test/resultado",
+    "source_date": "2026-12-05"
+   }
+  ]
+ },
+ "generadoEn": "2026-11-28T22:05:58.559Z",
+ "zonaHorariaUsuario": "America/Tijuana",
+ "abiertos": [
+  {
+   "id": "2026-11-28-vissel-kobe-jef-united-chiba",
+   "kickoff": "2026-11-28T06:00:00.000Z",
+   "competition": "J1 League",
+   "home": "Vissel Kobe",
+   "away": "JEF United Chiba",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-real-betis-rayo-vallecano",
+   "kickoff": "2026-11-28T13:00:00.000Z",
+   "competition": "LaLiga",
+   "home": "Real Betis",
+   "away": "Rayo Vallecano",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-frosinone-parma",
+   "kickoff": "2026-11-28T14:00:00.000Z",
+   "competition": "Serie A",
+   "home": "Frosinone",
+   "away": "Parma",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-mainz-05-union-berlin",
+   "kickoff": "2026-11-28T14:30:00.000Z",
+   "competition": "Bundesliga",
+   "home": "Mainz 05",
+   "away": "Union Berlin",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-rangers-falkirk",
+   "kickoff": "2026-11-28T15:00:00.000Z",
+   "competition": "Scottish Premiership",
+   "home": "Rangers",
+   "away": "Falkirk",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-birmingham-city-bolton-wanderers",
+   "kickoff": "2026-11-28T15:00:00.000Z",
+   "competition": "Championship",
+   "home": "Birmingham City",
+   "away": "Bolton Wanderers",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-west-ham-stoke-city",
+   "kickoff": "2026-11-28T15:00:00.000Z",
+   "competition": "Championship",
+   "home": "West Ham",
+   "away": "Stoke City",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-leeds-united-coventry-city",
+   "kickoff": "2026-11-28T15:00:00.000Z",
+   "competition": "Premier League",
+   "home": "Leeds United",
+   "away": "Coventry City",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-west-bromwich-albion-bristol-city",
+   "kickoff": "2026-11-28T15:00:00.000Z",
+   "competition": "Championship",
+   "home": "West Bromwich Albion",
+   "away": "Bristol City",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-al-ahli-al-taawon",
+   "kickoff": "2026-11-28T17:30:00.000Z",
+   "competition": "Saudi Pro League",
+   "home": "Al Ahli",
+   "away": "Al Taawon",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-psv-eindhoven-go-ahead-eagles",
+   "kickoff": "2026-11-28T17:45:00.000Z",
+   "competition": "Eredivisie",
+   "home": "PSV Eindhoven",
+   "away": "Go Ahead Eagles",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-fcsb-fk-csikszereda",
+   "kickoff": "2026-11-28T18:00:00.000Z",
+   "competition": "SuperLiga",
+   "home": "FCSB",
+   "away": "FK Csikszereda",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-inter-genoa",
+   "kickoff": "2026-11-28T19:45:00.000Z",
+   "competition": "Serie A",
+   "home": "Inter",
+   "away": "Genoa",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-28-philadelphia-union-new-england-revolution",
+   "kickoff": "2026-11-28T21:30:00.000Z",
+   "competition": "MLS Cup Playoffs · Ronda 1, juego 2",
+   "home": "Philadelphia Union",
+   "away": "New England Revolution",
+   "status": "OK"
+  }
+ ],
+ "yaAnalizadosProximos": [
+  {
+   "id": "2026-11-29-los-angeles-fc-st-louis-city",
+   "kickoff": "2026-11-29T01:30:00.000Z",
+   "competition": "MLS Cup Playoffs · Ronda 1, juego 2",
+   "home": "Los Angeles FC",
+   "away": "St. Louis City",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-machida-zelvia-tokyo-verdy",
+   "kickoff": "2026-11-29T07:00:00.000Z",
+   "competition": "J1 League (jornada 17)",
+   "home": "Machida Zelvia",
+   "away": "Tokyo Verdy",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-slavia-praga-banik-ostrava",
+   "kickoff": "2026-11-29T12:00:00.000Z",
+   "competition": "Chance Liga",
+   "home": "Slavia Praga",
+   "away": "Banik Ostrava",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-viktoria-koln-fortuna-koln",
+   "kickoff": "2026-11-29T12:30:00.000Z",
+   "competition": "3. Liga (jornada 15)",
+   "home": "Viktoria Köln",
+   "away": "Fortuna Köln",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-magdeburg-cottbus",
+   "kickoff": "2026-11-29T12:30:00.000Z",
+   "competition": "2. Bundesliga (jornada 13)",
+   "home": "Magdeburg",
+   "away": "Cottbus",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-granada-ceuta",
+   "kickoff": "2026-11-29T13:00:00.000Z",
+   "competition": "Segunda División (jornada 16)",
+   "home": "Granada",
+   "away": "Ceuta",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-ferencvaros-zalaegerszeg",
+   "kickoff": "2026-11-29T13:15:00.000Z",
+   "competition": "NB I",
+   "home": "Ferencvaros",
+   "away": "Zalaegerszeg",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-sturm-graz-wsg-tirol",
+   "kickoff": "2026-11-29T13:30:00.000Z",
+   "competition": "Bundesliga de Austria",
+   "home": "Sturm Graz",
+   "away": "WSG Tirol",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-lech-poznan-pogon-szczecin",
+   "kickoff": "2026-11-29T13:45:00.000Z",
+   "competition": "Ekstraklasa (jornada 16)",
+   "home": "Lech Poznań",
+   "away": "Pogoń Szczecin",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-malmo-ff-brommapojkarna",
+   "kickoff": "2026-11-29T14:00:00.000Z",
+   "competition": "Allsvenskan (jornada 30)",
+   "home": "Malmö FF",
+   "away": "Brommapojkarna",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-halmstad-mjallby",
+   "kickoff": "2026-11-29T14:00:00.000Z",
+   "competition": "Allsvenskan (jornada 30)",
+   "home": "Halmstad",
+   "away": "Mjällby",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-modena-padova",
+   "kickoff": "2026-11-29T14:00:00.000Z",
+   "competition": "Serie B (jornada 14)",
+   "home": "Modena",
+   "away": "Padova",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-brighton-newcastle",
+   "kickoff": "2026-11-29T14:05:00.000Z",
+   "competition": "Premier League (jornada 12)",
+   "home": "Brighton",
+   "away": "Newcastle",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-legia-varsovia-wieczysta-cracovia",
+   "kickoff": "2026-11-29T15:30:00.000Z",
+   "competition": "Ekstraklasa (jornada 16)",
+   "home": "Legia Varsovia",
+   "away": "Wieczysta Cracovia",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-jagiellonia-bia-ystok-radomiak-radom",
+   "kickoff": "2026-11-29T15:30:00.000Z",
+   "competition": "Ekstraklasa (jornada 16)",
+   "home": "Jagiellonia Białystok",
+   "away": "Radomiak Radom",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-zeleznicar-pancevo-ofk-beograd",
+   "kickoff": "2026-11-29T16:00:00.000Z",
+   "competition": "SuperLiga (jornada 17)",
+   "home": "Železničar Pančevo",
+   "away": "OFK Beograd",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-spartak-trnava-trencin",
+   "kickoff": "2026-11-29T16:00:00.000Z",
+   "competition": "Super Liga de Eslovaquia",
+   "home": "Spartak Trnava",
+   "away": "Trenčín",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-brann-kristiansund",
+   "kickoff": "2026-11-29T16:00:00.000Z",
+   "competition": "Eliteserien (jornada 28)",
+   "home": "Brann",
+   "away": "Kristiansund",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-fenerbahce-erzurumspor-fk",
+   "kickoff": "2026-11-29T16:00:00.000Z",
+   "competition": "Süper Lig",
+   "home": "Fenerbahce",
+   "away": "Erzurumspor FK",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-hajduk-split-rudes",
+   "kickoff": "2026-11-29T17:00:00.000Z",
+   "competition": "HNL",
+   "home": "Hajduk Split",
+   "away": "Rudes",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-as-roma-monza",
+   "kickoff": "2026-11-29T17:00:00.000Z",
+   "competition": "Serie A",
+   "home": "AS Roma",
+   "away": "Monza",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-rapid-bucuresti-fc-botosani",
+   "kickoff": "2026-11-29T18:00:00.000Z",
+   "competition": "SuperLiga (jornada 17)",
+   "home": "Rapid București",
+   "away": "FC Botoșani",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-union-saint-gilloise-kaa-gent",
+   "kickoff": "2026-11-29T18:15:00.000Z",
+   "competition": "Pro League de Bélgica (jornada 13)",
+   "home": "Union Saint-Gilloise",
+   "away": "KAA Gent",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-viking-valerenga",
+   "kickoff": "2026-11-29T18:15:00.000Z",
+   "competition": "Eliteserien",
+   "home": "Viking",
+   "away": "Valerenga",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-rosario-central-barracas-central",
+   "kickoff": "2026-11-29T20:00:00.000Z",
+   "competition": "Liga Profesional (cuartos de final Clausura)",
+   "home": "Rosario Central",
+   "away": "Barracas Central",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-almeria-sporting-gijon",
+   "kickoff": "2026-11-29T20:00:00.000Z",
+   "competition": "Segunda División (jornada 16)",
+   "home": "Almería",
+   "away": "Sporting Gijón",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-universidad-catolica-huachipato",
+   "kickoff": "2026-11-29T21:00:00.000Z",
+   "competition": "Primera de Chile (fecha 29)",
+   "home": "Universidad Católica",
+   "away": "Huachipato",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-corinthians-gremio",
+   "kickoff": "2026-11-29T21:30:00.000Z",
+   "competition": "Brasileirão (jornada 37)",
+   "home": "Corinthians",
+   "away": "Grêmio",
+   "status": "OK"
+  },
+  {
+   "id": "2026-11-29-boca-juniors-gimnasia-la-plata",
+   "kickoff": "2026-11-29T23:30:00.000Z",
+   "competition": "Liga Profesional (cuartos de final Clausura)",
+   "home": "Boca Juniors",
+   "away": "Gimnasia La Plata",
+   "status": "OK"
+  }
+ ]
+}
