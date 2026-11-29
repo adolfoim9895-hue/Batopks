@@ -1,0 +1,745 @@
+{
+ "schema": 2,
+ "createdAt": "2026-11-29T23:00:00Z",
+ "matches": [],
+ "results": [
+  {
+   "id": "2026-11-28-philadelphia-union-new-england-revolution",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "source_url": "https://www.philadelphiaunion.com/news/box-score-philadelphia-union-1-new-england-revolution-0-x1457",
+   "source_date": "2026-11-28",
+   "goals": [
+    {
+     "minute": "86",
+     "team": "home",
+     "player": "Milan Iloski",
+     "type": "pen"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-los-angeles-fc-st-louis-city",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "source_url": "https://www.espn.com/soccer/match/_/gameId/401933726/st-louis-city-sc-lafc",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "7",
+     "team": "home",
+     "player": "Son Heung-min"
+    },
+    {
+     "minute": "20",
+     "team": "home",
+     "player": "Denis Bouanga"
+    },
+    {
+     "minute": "22",
+     "team": "home",
+     "player": "Son Heung-min"
+    },
+    {
+     "minute": "80",
+     "team": "away",
+     "player": "Damion Downs"
+    },
+    {
+     "minute": "85",
+     "team": "home",
+     "player": "Leo Walta"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-machida-zelvia-tokyo-verdy",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "source_url": "https://www.jleague.jp/match/j1/2026/112927/",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "3",
+     "team": "home",
+     "player": "Takuma Nishimura"
+    },
+    {
+     "minute": "15",
+     "team": "home",
+     "player": "Mitchell Duke"
+    },
+    {
+     "minute": "50",
+     "team": "away",
+     "player": "Ryosuke Shirai"
+    },
+    {
+     "minute": "60",
+     "team": "home",
+     "player": "Tete Yengi"
+    },
+    {
+     "minute": "89",
+     "team": "home",
+     "player": "Tete Yengi"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-slavia-praga-banik-ostrava",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
+   "source_url": "https://www.fotmob.com/matches/banik-ostrava-vs-slavia-prague/1nlqvu",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "7",
+     "team": "home",
+     "player": "Ange N'Guessan"
+    },
+    {
+     "minute": "24",
+     "team": "away",
+     "player": "Artúr Musák"
+    },
+    {
+     "minute": "45+1",
+     "team": "away",
+     "player": "David Planka"
+    },
+    {
+     "minute": "61",
+     "team": "home",
+     "player": "Emmanuel Ayaosi"
+    },
+    {
+     "minute": "84",
+     "team": "home",
+     "player": "Mikuláš Konečný"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-viktoria-koln-fortuna-koln",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "source_url": "https://www.antenne.nrw/nrw/viktoria-koeln-duepiert-fortuna-im-stadtderby-und-bleibt-tabellenfuehrer/",
+   "source_date": "2026-11-29",
+   "ht": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "id": "2026-11-29-magdeburg-cottbus",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "source_url": "https://www.bundesliga.com/de/2bundesliga/news/1-fc-magdeburg-fc-energie-cottbus-spieltag-13-spielbericht-highlights-40207",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "45+2",
+     "team": "home",
+     "player": "Anselmo García MacNulty"
+    },
+    {
+     "minute": "77",
+     "team": "home",
+     "player": "Mateusz Żukowski"
+    },
+    {
+     "minute": "87",
+     "team": "away",
+     "player": "Dmytro Bohdanov"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-granada-ceuta",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "source_url": "https://www.ceroacero.es/partido/2026-11-29-granada-ad-ceuta/12295781",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "7",
+     "team": "home",
+     "player": "Jorge Pascual"
+    },
+    {
+     "minute": "60",
+     "team": "home",
+     "player": "Gerard Gumbau",
+     "type": "pen"
+    },
+    {
+     "minute": "68",
+     "team": "away",
+     "player": "Diego Pampín",
+     "type": "og"
+    },
+    {
+     "minute": "90+7",
+     "team": "home",
+     "player": "José Arnáiz",
+     "type": "pen"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-ferencvaros-zalaegerszeg",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "source_url": "https://www.nemzetisport.hu/merkozes/20261129-ferencvaros-zalaegerszegi-te/elo",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "57",
+     "team": "home",
+     "player": "Lenny Joseph"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-sturm-graz-wsg-tirol",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "source_url": "https://www.skysportaustria.at/fuenfte-niederlage-in-serie-sturm-patzt-gegen-wsg-tirol/",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "34",
+     "team": "away",
+     "player": "Nikolai Baden Frederiksen",
+     "type": "pen"
+    },
+    {
+     "minute": "45+3",
+     "team": "away",
+     "player": "Nikolai Baden Frederiksen"
+    },
+    {
+     "minute": "82",
+     "team": "home",
+     "player": "Marco Boras",
+     "type": "og"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-lech-poznan-pogon-szczecin",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
+   "source_url": "https://ekstraklasa.org/mecz/d62017ec-3d57-41fa-be8a-0ff7f3d8b0ed/lech-poznan-pogon-szczecin/relacja/",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "37",
+     "team": "away",
+     "player": "Jordi Sánchez"
+    },
+    {
+     "minute": "45",
+     "team": "away",
+     "player": "Jordi Sánchez"
+    },
+    {
+     "minute": "83",
+     "team": "away",
+     "player": "Jordi Sánchez"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-malmo-ff-brommapojkarna",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "source_url": "https://www.gp.se/sport/11-for-malmo-ff-mot-brommapojkarna.517df1d8-57e3-5210-83de-8dabab059277",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "51",
+     "team": "home",
+     "player": "Diego García"
+    },
+    {
+     "minute": "55",
+     "team": "away",
+     "player": "Mads Hansen"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-halmstad-mjallby",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "source_url": "https://www.svt.se/sport/fotboll/halmstad-aker-ur-allsvenskan-trots-vinst-mot-mjallby",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "7",
+     "team": "away",
+     "player": "Ali Youssef"
+    },
+    {
+     "minute": "8",
+     "team": "home",
+     "player": "Omar Faraj"
+    },
+    {
+     "minute": "16",
+     "team": "home",
+     "player": "André Boman"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-modena-padova",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "source_url": "https://sport.sky.it/calcio/serie-b/partite/2026/giornata-14/modena-padova/risultato-gol",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "20",
+     "team": "home",
+     "player": "Giacomo Olzer"
+    },
+    {
+     "minute": "51",
+     "team": "home",
+     "player": "Daniele Montevago"
+    },
+    {
+     "minute": "67",
+     "team": "home",
+     "player": "Daniele Montevago"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-brighton-newcastle",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "source_url": "https://www.espn.com/soccer/report/_/gameId/401879231",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "8",
+     "team": "away",
+     "player": "Harvey Barnes",
+     "type": "pen"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-legia-varsovia-wieczysta-cracovia",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "source_url": "https://www.mecze24.pl/aktualnosci/statystyki-po-meczu-legia-warszawa-wieczysta-krakow-29-11-2026",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "34",
+     "team": "home",
+     "player": "Michal Ševčík"
+    },
+    {
+     "minute": "43",
+     "team": "home",
+     "player": "Michal Ševčík"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-jagiellonia-bia-ystok-radomiak-radom",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "source_url": "https://pilkarskiswiat.com/pomeczowe-dane-jagiellonia-bialystok-radomiak-radom-29-11-2026/",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "15",
+     "team": "home",
+     "player": "Ousmane Sow"
+    },
+    {
+     "minute": "25",
+     "team": "away",
+     "player": "Ronaldo Afonso"
+    },
+    {
+     "minute": "81",
+     "team": "home",
+     "player": "Jesús Imaz",
+     "type": "pen"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-zeleznicar-pancevo-ofk-beograd",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "source_url": "https://013info.rs/pancevo/sport/pobeda-pancevackog-zeleznicara-nad-ofk-beogradom-milikic-obelezio-100-utakmicu/",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "62",
+     "team": "home",
+     "player": "Miloš Pantović"
+    },
+    {
+     "minute": "74",
+     "team": "home",
+     "player": "Nikola Đuričić"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-spartak-trnava-trencin",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "source_url": "https://www.teraz.sk/sport/fc-spartak-trnava-porazil-as-trencin-1/1011492-clanok.html",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "57",
+     "team": "home",
+     "player": "Luka Chorcheli"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-brann-kristiansund",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "source_url": "https://vglive.vg.no/fotball/event/brann-kristiansund/731162",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "61",
+     "team": "home",
+     "player": "Marius Elvius",
+     "type": "og"
+    },
+    {
+     "minute": "90+3",
+     "team": "home",
+     "player": "Julian Lægreid"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-fenerbahce-erzurumspor-fk",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "source_url": "https://beinsports.com.tr/haber/fenerbahce-erzurumspor-fk-2",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "53",
+     "team": "home",
+     "player": "Oğuz Aydın"
+    },
+    {
+     "minute": "57",
+     "team": "home",
+     "player": "Milan Škriniar"
+    },
+    {
+     "minute": "88",
+     "team": "home",
+     "player": "Mason Greenwood"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-hajduk-split-rudes",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "source_url": "https://sportnet.hr/vijesti/nogomet-supersport-hnl/hajduk-rudes-41-gosti-zaprijetili-u-drugom-dijelu-ali-hajduk-rutinski-priveo-utakmicu-kraju/636346/",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "8",
+     "team": "home",
+     "player": "Michele Šego"
+    },
+    {
+     "minute": "43",
+     "team": "home",
+     "player": "Michele Šego",
+     "type": "pen"
+    },
+    {
+     "minute": "56",
+     "team": "away",
+     "player": "Noa Skoko"
+    },
+    {
+     "minute": "80",
+     "team": "home",
+     "player": "Marin Šotiček"
+    },
+    {
+     "minute": "89",
+     "team": "home",
+     "player": "Carlos Martín"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-as-roma-monza",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "source_url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/roma-monza/risultato-gol",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "12",
+     "team": "home",
+     "player": "Donyell Malen"
+    },
+    {
+     "minute": "24",
+     "team": "home",
+     "player": "Matías Soulé"
+    },
+    {
+     "minute": "36",
+     "team": "home",
+     "player": "Matías Soulé"
+    },
+    {
+     "minute": "90+1",
+     "team": "home",
+     "player": "Santiago Castro"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-rapid-bucuresti-fc-botosani",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
+   "source_url": "https://www.news.ro/sport/superliga-meciul-s-a-decis-in-prima-repriza-rapid-bucuresti-fc-botosani-5-0-1922405329072026112123018874",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "4",
+     "team": "home",
+     "player": "Filip Stojilkovic"
+    },
+    {
+     "minute": "14",
+     "team": "home",
+     "player": "Alex Dobre"
+    },
+    {
+     "minute": "15",
+     "team": "home",
+     "player": "Filip Stojilkovic"
+    },
+    {
+     "minute": "28",
+     "team": "home",
+     "player": "Sinyan"
+    },
+    {
+     "minute": "44",
+     "team": "home",
+     "player": "Cătălin Vulturar"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-union-saint-gilloise-kaa-gent",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "source_url": "https://www.whoscored.com/matches/1985787/live/belgium-jupiler-pro-league-2026-2027-union-st-gilloise-gent",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "31",
+     "team": "home",
+     "player": "Relebohile Mofokeng"
+    },
+    {
+     "minute": "53",
+     "team": "home",
+     "player": "Rob Schoofs"
+    },
+    {
+     "minute": "66",
+     "team": "away",
+     "player": "Matties Volckaert"
+    },
+    {
+     "minute": "83",
+     "team": "home",
+     "player": "Denzel De Roeve"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-viking-valerenga",
+   "score": {
+    "home": 7,
+    "away": 2
+   },
+   "source_url": "https://africa.espn.com/football/match/_/gameId/401843493",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "2",
+     "team": "home",
+     "player": "Henrik Heggheim"
+    },
+    {
+     "minute": "24",
+     "team": "home",
+     "player": "Gianni Stensness"
+    },
+    {
+     "minute": "32",
+     "team": "home",
+     "player": "Erik Botheim"
+    },
+    {
+     "minute": "43",
+     "team": "home",
+     "player": "Henrik Heggheim"
+    },
+    {
+     "minute": "66",
+     "team": "home",
+     "player": "Erik Botheim"
+    },
+    {
+     "minute": "75",
+     "team": "home",
+     "player": "Gianni Stensness"
+    },
+    {
+     "minute": "90+2",
+     "team": "away",
+     "player": "Håvard Nielsen"
+    },
+    {
+     "minute": "90+4",
+     "team": "away",
+     "player": "Håvard Nielsen"
+    },
+    {
+     "minute": "90+6",
+     "team": "home",
+     "player": "Veton Berisha"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-rosario-central-barracas-central",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "source_url": "https://www.encancha.cl/internacional/2026/11/29/noticia-326978.html",
+   "source_date": "2026-11-29",
+   "ht": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "id": "2026-11-29-almeria-sporting-gijon",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "source_url": "https://www.ceroacero.es/partido/2026-11-29-almeria-sporting-gijon/12295786",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "30",
+     "team": "home",
+     "player": "Quim Junyent"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-universidad-catolica-huachipato",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "source_url": "https://www.espn.cl/futbol/estadisticas-equipos/_/juegoId/401850702/liga/chi.1",
+   "source_date": "2026-11-29",
+   "goals": [
+    {
+     "minute": "20",
+     "team": "home",
+     "player": "Fernando Zampedri",
+     "type": "pen"
+    },
+    {
+     "minute": "58",
+     "team": "home",
+     "player": "Martín Gómez"
+    },
+    {
+     "minute": "81",
+     "team": "away",
+     "player": "Rafael Caroca"
+    }
+   ]
+  }
+ ]
+}
