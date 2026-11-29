@@ -1,0 +1,210 @@
+{
+ "schema": 2,
+ "createdAt": "2026-11-29T22:50:00Z",
+ "matches": [
+  {
+   "kickoff": "2026-11-30T16:00:00Z",
+   "competition": "Premier League de Ucrania (jornada 13-14)",
+   "country": "Ucrania",
+   "home": "Shakhtar Donetsk",
+   "away": "Bukovyna Chernivtsi",
+   "homeOdds": 1.4,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-11-29T22:50:00Z",
+   "probs": {
+    "home": 0.68,
+    "draw": 0.2,
+    "away": 0.12
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.15
+    },
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "3-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Shakhtar (entrenador Arda Turan) está entre los dos primeros de la liga y, según una fuente, lleva 8 partidos sin perder; Bukovyna es de media tabla (8º–11º según la fuente) con muchos empates.",
+    "Shakhtar jugó Champions el miércoles 25 contra Fenerbahçe y tiene otra visita europea el 9 de dic. a Eslovaquia, por lo que podría rotar; juega en el Arena Lviv.",
+    "Bukovyna: empató 2-2 con Zhytomyr (11 oct) y perdió 1-4 en Kudrivka (17 oct). Una fuente señala que Shakhtar marcó menos de 2.5 goles en sus últimos 4 partidos de liga, por lo que prefiero marcadores cortos.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Las fuentes discrepan en la tabla: una da Shakhtar con 27 pts en 12 partidos y otra 30 pts en 13; Bukovyna aparece 8º y 11º.",
+    "🔴 Lesionados de Shakhtar (Marlon, Eguinaldo, Pedrinho) tomados de un agregador con fechas de sept–oct 2026; pueden estar desactualizados.",
+    "🔴 Hora: 18:00 de Kiev (16:00 UTC) según la web del club; en tu captura es lunes 08:00 hora de Tijuana.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Marlon",
+     "status": "doubtful",
+     "detail": "Lesión muscular desde el 21 sep; dato de agregador, puede estar desactualizado",
+     "source_url": "https://www.aiscore.com/team-shakhtar-donetsk/5xvkjoiyjybx793"
+    },
+    {
+     "team": "home",
+     "player": "Eguinaldo",
+     "status": "doubtful",
+     "detail": "Lesión de hombro desde el 12 oct; dato de agregador",
+     "source_url": "https://www.aiscore.com/team-shakhtar-donetsk/5xvkjoiyjybx793"
+    },
+    {
+     "team": "home",
+     "player": "Pedrinho",
+     "status": "doubtful",
+     "detail": "Lesión muscular desde el 22 oct; dato de agregador",
+     "source_url": "https://www.aiscore.com/team-shakhtar-donetsk/5xvkjoiyjybx793"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.whoscored.com/matches/2002319/show/ukraine-premier-league-2026-2027-shakhtar-donetsk-bukovyna-chernivtsi",
+     "title": "www.whoscored.com"
+    },
+    {
+     "url": "https://shakhtar.com/en/matchday/fixtures/",
+     "title": "shakhtar.com"
+    },
+    {
+     "url": "https://www.footballstreams.com/matches/shakhtar-donetsk-vs-fc-bukovyna-chernivtsi-20261130/",
+     "title": "www.footballstreams.com"
+    },
+    {
+     "url": "https://www.aiscore.com/team-shakhtar-donetsk/5xvkjoiyjybx793",
+     "title": "www.aiscore.com"
+    },
+    {
+     "url": "https://www.fotmob.com/teams/9728/overview/shakhtar-donetsk",
+     "title": "www.fotmob.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-01T19:45:00Z",
+   "competition": "League One (jornada 18)",
+   "country": "Inglaterra",
+   "home": "Plymouth Argyle",
+   "away": "Bromley",
+   "homeOdds": 1.45,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-11-29T22:50:00Z",
+   "probs": {
+    "home": 0.54,
+    "draw": 0.25,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Plymouth es 10º con 24 pts (7-3-7), fuera del playoff por poco, y lleva cuatro partidos de liga sin ganar; Bromley es 23º, a un punto de la salvación, con la peor diferencia de goles (37 encajados, solo 15 marcados).",
+    "Forma reciente de Plymouth (liga): 1-1 en Wigan el 28 nov, 0-2 ante Peterborough y 0-3 en Sheffield Wednesday; Bromley: 0-2 ante Burton el 28 nov y 1-1 con Wycombe el 24 nov. Plymouth tiene bajas y dudas (Harding, Edwards, Baidoo, Sorinola); Bromley pierde a McKiernan por acumulación de amarillas. Un modelo da 52/25/23 y Sports Mole pronostica 2-0.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Forma reciente tomada de una vista previa sin fechas salvo el 1-1 de Plymouth en Wigan (sáb 28 nov); un marcador de Bromley aparece inconsistente en la propia fuente.",
+    "🔴 El motivo de varias bajas de Plymouth no está indicado; el once es solo probable.",
+    "🔴 Hora: 19:45 UTC (martes 1 dic.), que en tu captura es 11:45 de Tijuana.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Wes Harding",
+     "status": "out",
+     "detail": "Fuera contra Wigan; motivo no indicado",
+     "source_url": "https://www.sportsmole.co.uk/football/plymouth-argyle/preview/plymouth-vs-bromley-prediction-team-news-lineups_610103.html"
+    },
+    {
+     "team": "home",
+     "player": "Joe Edwards",
+     "status": "doubtful",
+     "detail": "Duda; motivo no indicado",
+     "source_url": "https://www.sportsmole.co.uk/football/plymouth-argyle/preview/plymouth-vs-bromley-prediction-team-news-lineups_610103.html"
+    },
+    {
+     "team": "home",
+     "player": "Michael Baidoo",
+     "status": "doubtful",
+     "detail": "Duda; motivo no indicado",
+     "source_url": "https://www.sportsmole.co.uk/football/plymouth-argyle/preview/plymouth-vs-bromley-prediction-team-news-lineups_610103.html"
+    },
+    {
+     "team": "home",
+     "player": "Matty Sorinola",
+     "status": "doubtful",
+     "detail": "Duda; motivo no indicado",
+     "source_url": "https://www.sportsmole.co.uk/football/plymouth-argyle/preview/plymouth-vs-bromley-prediction-team-news-lineups_610103.html"
+    },
+    {
+     "team": "home",
+     "player": "Julio Pleguezuelo",
+     "status": "doubtful",
+     "detail": "Molestia en la pantorrilla; se le gestiona con cuidado",
+     "source_url": "https://www.sportsmole.co.uk/football/plymouth-argyle/preview/plymouth-vs-bromley-prediction-team-news-lineups_610103.html"
+    }
+   ],
+   "suspensions": [
+    {
+     "team": "away",
+     "player": "JJ McKiernan",
+     "detail": "Quinta amarilla de la temporada",
+     "source_url": "https://www.whoscored.com/matches/1989493/preview/england-league-one-2026-2027-plymouth-bromley"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/football/plymouth-argyle/preview/plymouth-vs-bromley-prediction-team-news-lineups_610103.html",
+     "title": "www.sportsmole.co.uk"
+    },
+    {
+     "url": "https://www.whoscored.com/matches/1989493/preview/england-league-one-2026-2027-plymouth-bromley",
+     "title": "www.whoscored.com"
+    },
+    {
+     "url": "https://m.dongqiudi.com/en/prediction/54489292",
+     "title": "m.dongqiudi.com"
+    }
+   ]
+  }
+ ]
+}
