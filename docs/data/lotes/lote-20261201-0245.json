@@ -1,0 +1,710 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-01T02:45:00Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-02T20:30:00Z",
+   "competition": "LaLiga",
+   "country": "España",
+   "home": "Barcelona",
+   "away": "Atlético Madrid",
+   "homeOdds": 1.42,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T02:45:00Z",
+   "probs": {
+    "home": 0.61,
+    "draw": 0.22,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Barcelona juega en casa (Spotify Camp Nou) y las casas lo ponen alrededor de 1.40; Atlético llega sin su extremo Lookman (lesión de rodilla) y con Hjulmand sancionado según una fuente.",
+    "En el lado local faltan De Jong (lesión muscular), Fermín López (sanción), Balde, Bernal, Espart y Bardghji; aun así el ataque azulgrana es el principal argumento. El Atlético suele aguantar bien atrás, por eso dejo el empate en 22%.",
+    "Una fuente señala que Barcelona ganó en Riazor el fin de semana y que Atlético encajó en 4 de los últimos 5 duelos directos.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Las fuentes discrepan sobre Rodri: una lo da como titular probable y otra como baja.",
+    "🔴 Las bajas de Atlético (Hjulmand sancionado; Sørloth, Pubill lesionados; Romero posible regreso) vienen de una o dos fuentes y no están confirmadas con las alineaciones.",
+    "🔴 Hora: 20:30 UTC (mié 2 dic.), que en tu captura es 12:30 de Tijuana.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Frenkie de Jong",
+     "status": "out",
+     "detail": "Lesión muscular (sóleo/pantorrilla según la fuente)",
+     "source_url": "https://www.whoscored.com/matches/1994091/preview/spain-laliga-2026-2027-barcelona-atletico-madrid"
+    },
+    {
+     "team": "home",
+     "player": "Alejandro Balde",
+     "status": "out",
+     "detail": "Lesión; motivo no detallado",
+     "source_url": "https://tips.gg/article/fc-barcelona-vs-atletico-madrid-2026-12-02-lineups/"
+    },
+    {
+     "team": "home",
+     "player": "Marc Bernal",
+     "status": "out",
+     "detail": "Lesión; motivo no detallado",
+     "source_url": "https://tips.gg/article/fc-barcelona-vs-atletico-madrid-2026-12-02-lineups/"
+    },
+    {
+     "team": "home",
+     "player": "Xavi Espart",
+     "status": "out",
+     "detail": "Lesión; motivo no detallado",
+     "source_url": "https://tips.gg/article/fc-barcelona-vs-atletico-madrid-2026-12-02-lineups/"
+    },
+    {
+     "team": "home",
+     "player": "Roony Bardghji",
+     "status": "out",
+     "detail": "Lesión; motivo no detallado",
+     "source_url": "https://tips.gg/article/fc-barcelona-vs-atletico-madrid-2026-12-02-lineups/"
+    },
+    {
+     "team": "away",
+     "player": "Ademola Lookman",
+     "status": "out",
+     "detail": "Esguince de rodilla; baja de varias semanas",
+     "source_url": "https://www.whoscored.com/matches/1994091/preview/spain-laliga-2026-2027-barcelona-atletico-madrid"
+    },
+    {
+     "team": "away",
+     "player": "Alexander Sørloth",
+     "status": "out",
+     "detail": "Lesión; no viaja, según una fuente",
+     "source_url": "https://www.mightytips.com/football-predictions/barcelona-vs-atletico-madrid-prediction-02-12-2026/"
+    },
+    {
+     "team": "away",
+     "player": "Marc Pubill",
+     "status": "out",
+     "detail": "Lesión; no viaja, según una fuente",
+     "source_url": "https://www.mightytips.com/football-predictions/barcelona-vs-atletico-madrid-prediction-02-12-2026/"
+    }
+   ],
+   "suspensions": [
+    {
+     "team": "home",
+     "player": "Fermín López",
+     "detail": "Segundo partido de sanción por roja directa",
+     "source_url": "https://www.whoscored.com/matches/1994091/preview/spain-laliga-2026-2027-barcelona-atletico-madrid"
+    },
+    {
+     "team": "away",
+     "player": "Hjulmand",
+     "detail": "Sancionado; dato de una sola fuente",
+     "source_url": "https://thefootballfaithful.com/fc-barcelona-vs-atletico-de-madrid-prediction-betting-tips-02-12-2026/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.whoscored.com/matches/1994091/preview/spain-laliga-2026-2027-barcelona-atletico-madrid",
+     "title": "www.whoscored.com"
+    },
+    {
+     "url": "https://tips.gg/article/fc-barcelona-vs-atletico-madrid-2026-12-02-lineups/",
+     "title": "tips.gg"
+    },
+    {
+     "url": "https://www.mightytips.com/football-predictions/barcelona-vs-atletico-madrid-prediction-02-12-2026/",
+     "title": "www.mightytips.com"
+    },
+    {
+     "url": "https://thefootballfaithful.com/fc-barcelona-vs-atletico-de-madrid-prediction-betting-tips-02-12-2026/",
+     "title": "thefootballfaithful.com"
+    },
+    {
+     "url": "https://www.si.com/soccer/barcelona-vs-atletico-madrid-predicted-lineups-12-2-26",
+     "title": "www.si.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-02T19:30:00Z",
+   "competition": "Premier League (jornada 13)",
+   "country": "Inglaterra",
+   "home": "Liverpool",
+   "away": "Sunderland",
+   "homeOdds": 1.33,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T02:45:00Z",
+   "probs": {
+    "home": 0.69,
+    "draw": 0.18,
+    "away": 0.13
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "3-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Liverpool es 4º, lleva tres partidos de liga sin perder y recibe en Anfield a un Sunderland 18º con 9 puntos; el Sunderland suma dos empates y cuatro derrotas como visitante.",
+    "Liverpool tiene bajas importantes (Gakpo, Ekitiké, Leoni, Bradley y duda Gravenberch), pero Sunderland llega con unas siete ausencias, entre ellas Xhaka, y promedia solo 0.7 goles por partido según una fuente.",
+    "Un modelo da 61% a Liverpool contra 71% del mercado y pronostica 1-0; por eso me quedo cerca de 69%.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 El estado de Gravenberch (talón) y Gakpo no estaba confirmado; la lista de bajas varía entre fuentes.",
+    "🔴 Una fuente menciona que Sunderland tuvo una expulsión contra Tottenham, pero no se confirmó si hay sanción para este partido.",
+    "🔴 Hora: 19:30 UTC (mié 2 dic.), que en tu captura es 11:30 de Tijuana.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Cody Gakpo",
+     "status": "out",
+     "detail": "Lesión muscular",
+     "source_url": "https://www.fotmob.com/en-GB/matches/sunderland-vs-liverpool/2fa48t"
+    },
+    {
+     "team": "home",
+     "player": "Hugo Ekitiké",
+     "status": "out",
+     "detail": "Lesión en pantorrilla/talón",
+     "source_url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-sunderland-02-12-26-premier-league/"
+    },
+    {
+     "team": "home",
+     "player": "Giovanni Leoni",
+     "status": "out",
+     "detail": "Lesión de rodilla",
+     "source_url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-sunderland-02-12-26-premier-league/"
+    },
+    {
+     "team": "home",
+     "player": "Conor Bradley",
+     "status": "out",
+     "detail": "Lesión de rodilla",
+     "source_url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-sunderland-02-12-26-premier-league/"
+    },
+    {
+     "team": "home",
+     "player": "Ryan Gravenberch",
+     "status": "doubtful",
+     "detail": "Dolor en el talón; pendiente de evaluación",
+     "source_url": "https://dave.sport/news/liverpool-v-sunderland-injury-news-december-2026/"
+    },
+    {
+     "team": "away",
+     "player": "Granit Xhaka",
+     "status": "out",
+     "detail": "Lesión muscular",
+     "source_url": "https://www.fotmob.com/en-GB/matches/sunderland-vs-liverpool/2fa48t"
+    },
+    {
+     "team": "away",
+     "player": "Daniel Ballard",
+     "status": "out",
+     "detail": "Lesión de isquiotibial; regreso a mediados de dic.",
+     "source_url": "https://www.fotmob.com/en-GB/matches/sunderland-vs-liverpool/2fa48t"
+    },
+    {
+     "team": "away",
+     "player": "Enzo Le Fée",
+     "status": "doubtful",
+     "detail": "Salió lesionado contra Tottenham; duda",
+     "source_url": "https://dave.sport/news/liverpool-v-sunderland-injury-news-december-2026/"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-sunderland-prediction-team-news-lineups_610236.html",
+     "title": "www.sportsmole.co.uk"
+    },
+    {
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-sunderland-02-12-26-premier-league/",
+     "title": "www.squawka.com"
+    },
+    {
+     "url": "https://www.fotmob.com/en-GB/matches/sunderland-vs-liverpool/2fa48t",
+     "title": "www.fotmob.com"
+    },
+    {
+     "url": "https://dave.sport/news/liverpool-v-sunderland-injury-news-december-2026/",
+     "title": "dave.sport"
+    },
+    {
+     "url": "https://thefootballfaithful.com/liverpool-vs-sunderland-prediction-betting-tips-02-12-2026/",
+     "title": "thefootballfaithful.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-03T00:30:00Z",
+   "competition": "Brasileirão Série A (jornada 38, última)",
+   "country": "Brasil",
+   "home": "Vasco da Gama RJ",
+   "away": "Vitoria BA",
+   "homeOdds": 1.48,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T02:45:00Z",
+   "probs": {
+    "home": 0.58,
+    "draw": 0.24,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Última jornada del Brasileirão en São Januário: Vasco es 10º con 50 puntos y Vitória 13º con 44, ya salvado del descenso.",
+    "Vasco ganó 0-2 al Atlético Mineiro en su partido anterior y ya venció 2-0 a este rival en el último duelo; Vitória perdió 2-3 en casa contra Santos.",
+    "Una fuente señala que Vasco marcó y recibió gol en cada uno de sus últimos 3 partidos como local, así que no descarto un 2-1 o un 1-1.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Las fuentes discrepan sobre qué se juega cada equipo (una dice que Vasco lucha por Libertadores aunque otra lo ubica 10º; otra que Vitória busca plaza continental).",
+    "🔴 Las bajas de Vasco varían según la fuente (Colidio, Saldivia y Tchê Tchê en tres; Cuesta, Cauan Barros y David en otra).",
+    "🔴 Hora: 21:30 de Brasilia (00:30 UTC del jueves 3 dic.), que en tu captura es mié 16:30 de Tijuana.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Facundo Colidio",
+     "status": "out",
+     "detail": "Lesión",
+     "source_url": "https://atarde.com.br/esportes/ecvitoria/vasco-x-vitoria-onde-assistir-escalacoes-e-arbitragem-1411194"
+    },
+    {
+     "team": "home",
+     "player": "Alan Saldivia",
+     "status": "out",
+     "detail": "Lesión",
+     "source_url": "https://atarde.com.br/esportes/ecvitoria/vasco-x-vitoria-onde-assistir-escalacoes-e-arbitragem-1411194"
+    },
+    {
+     "team": "home",
+     "player": "Tchê Tchê",
+     "status": "out",
+     "detail": "Lesión",
+     "source_url": "https://atarde.com.br/esportes/ecvitoria/vasco-x-vitoria-onde-assistir-escalacoes-e-arbitragem-1411194"
+    },
+    {
+     "team": "away",
+     "player": "Dudu",
+     "status": "out",
+     "detail": "Lesión",
+     "source_url": "https://itamarajunoticias.com.br/editorial/bahia/vasco-x-vitoria-onde-assistir-escalacoes-e-arbitragem/"
+    },
+    {
+     "team": "away",
+     "player": "Fabiano",
+     "status": "out",
+     "detail": "Lesión",
+     "source_url": "https://itamarajunoticias.com.br/editorial/bahia/vasco-x-vitoria-onde-assistir-escalacoes-e-arbitragem/"
+    },
+    {
+     "team": "away",
+     "player": "Lucas Silva",
+     "status": "out",
+     "detail": "Lesión",
+     "source_url": "https://itamarajunoticias.com.br/editorial/bahia/vasco-x-vitoria-onde-assistir-escalacoes-e-arbitragem/"
+    },
+    {
+     "team": "away",
+     "player": "Nathan Mendes",
+     "status": "out",
+     "detail": "Lesión de rodilla",
+     "source_url": "https://www.ogol.com.br/noticias/vasco-x-vitoria-horario-escalacoes-e-onde-assistir-brasileirao-02-12/1275134"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.ogol.com.br/noticias/vasco-x-vitoria-horario-escalacoes-e-onde-assistir-brasileirao-02-12/1275134",
+     "title": "www.ogol.com.br"
+    },
+    {
+     "url": "https://atarde.com.br/esportes/ecvitoria/vasco-x-vitoria-onde-assistir-escalacoes-e-arbitragem-1411194",
+     "title": "atarde.com.br"
+    },
+    {
+     "url": "https://trivela.com.br/onde-assistir/palpite-escalacoes-vasco-x-vitoria-02-12-2026/",
+     "title": "trivela.com.br"
+    },
+    {
+     "url": "https://itamarajunoticias.com.br/editorial/bahia/vasco-x-vitoria-onde-assistir-escalacoes-e-arbitragem/",
+     "title": "itamarajunoticias.com.br"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-02T19:45:00Z",
+   "competition": "Scottish Premiership (jornada 16)",
+   "country": "Escocia",
+   "home": "Rangers",
+   "away": "Dundee Utd",
+   "homeOdds": 1.28,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T02:45:00Z",
+   "probs": {
+    "home": 0.72,
+    "draw": 0.17,
+    "away": 0.11
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-0",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Rangers es líder (por dos puntos), lleva 15 partidos sin perder en todas las competiciones y, según una fuente, ganó 13 de sus últimos 15; viene de remontar a Falkirk (2-1) y ganar 3-2 a Aberdeen.",
+    "Dundee United perdió 7-2 en casa contra St Johnstone el sábado, llega con 14 partidos sin ganar a Rangers y sin Neil Farrugia; Rangers no tiene a Shankland.",
+    "Los modelos varían mucho (51% y 73% para Rangers); me quedo con 72%, cerca de la cuota de tu captura, y marcadores de 2 goles de diferencia.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Un modelo da solo 51% a Rangers, otro 73%; la estimación de goles está muy dispersa.",
+    "🔴 McCrorie era duda y la lista de bajas de Dundee United podía estar incompleta.",
+    "🔴 Hora: 19:45 UTC (mié 2 dic.), que en tu captura es 11:45 de Tijuana.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Lawrence Shankland",
+     "status": "out",
+     "detail": "Lesión de isquiotibial",
+     "source_url": "https://dave.sport/news/rangers-v-dundee-united-injury-news-december-2026/"
+    },
+    {
+     "team": "home",
+     "player": "Youssef Chermiti",
+     "status": "out",
+     "detail": "Ausencia de larga duración",
+     "source_url": "https://www.sportsmole.co.uk/football/rangers/preview/rangers-vs-dundee-utd-prediction-team-news-lineups_610223.html"
+    },
+    {
+     "team": "home",
+     "player": "Ross McCrorie",
+     "status": "doubtful",
+     "detail": "Volvió a entrenar; duda",
+     "source_url": "https://dave.sport/news/rangers-v-dundee-united-injury-news-december-2026/"
+    },
+    {
+     "team": "away",
+     "player": "Neil Farrugia",
+     "status": "out",
+     "detail": "Lesión en la ingle",
+     "source_url": "https://dave.sport/news/rangers-v-dundee-united-injury-news-december-2026/"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/football/rangers/preview/rangers-vs-dundee-utd-prediction-team-news-lineups_610223.html",
+     "title": "www.sportsmole.co.uk"
+    },
+    {
+     "url": "https://dave.sport/news/rangers-v-dundee-united-injury-news-december-2026/",
+     "title": "dave.sport"
+    },
+    {
+     "url": "https://footballwhispers.com/blog/rangers-vs-dundee-united-prediction-02-12-2026/",
+     "title": "footballwhispers.com"
+    },
+    {
+     "url": "https://m.dongqiudi.com/en/news/292482",
+     "title": "m.dongqiudi.com"
+    },
+    {
+     "url": "https://www.whoscored.com/matches/1982862/preview/scotland-premiership-2026-2027-rangers-dundee-united",
+     "title": "www.whoscored.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-02T17:00:00Z",
+   "competition": "Chance Liga (jornada 12)",
+   "country": "Chequia",
+   "home": "FK Slovan Liberec",
+   "away": "Banik Ostrava",
+   "homeOdds": 1.48,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T02:45:00Z",
+   "probs": {
+    "home": 0.63,
+    "draw": 0.22,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Liberec es local y favorito del mercado (cuotas cercanas a 1.44 / 4.08 / 6.25); según una fuente suma 23 puntos en 12 partidos, mientras Baník tiene 11 puntos y diferencia de -15.",
+    "Baník llegó a este partido tras perder 2-3 en Slavia (29 nov.). En el último duelo de la liga Liberec ganó 1-0 (feb.) y en otro empataron 0-0 en octubre.",
+    "Una fuente señala que 4 de los últimos 4 partidos de Liberec tuvieron más de 2.5 goles; aun así prefiero marcadores cortos con ventaja local.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 La hora varía entre fuentes (08:30, 12:00, 17:00); uso 17:00 UTC porque coincide con tu captura (mié 09:00 Tijuana).",
+    "🔴 No encontré bajas confirmadas para este partido (las que aparecían eran de febrero) y no las inventé.",
+    "🔴 Las cifras de puntos y forma vienen de agregadores con fecha dudosa.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.ysscores.com/en/match/5831199/FC-Slovan-Liberec-vs-FC-Banik-Ostrava",
+     "title": "www.ysscores.com"
+    },
+    {
+     "url": "https://www.365scores.com/football/match/1.-liga-117/banik-ostrava-slovan-liberec-1790-1794-117",
+     "title": "www.365scores.com"
+    },
+    {
+     "url": "https://betimate.com/en/football-predictions/czech-republic",
+     "title": "betimate.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-02T17:00:00Z",
+   "competition": "Primera División de Chipre (jornada 12)",
+   "country": "Chipre",
+   "home": "Apollon Limassol",
+   "away": "Omonia Aradippou",
+   "homeOdds": 1.41,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T02:45:00Z",
+   "probs": {
+    "home": 0.65,
+    "draw": 0.21,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Apollon es 4º (19 puntos en 11 partidos, 22 goles a favor y 13 en contra) y Omonia Aradippou es 12º con 7 puntos (1 victoria, 4 empates, 6 derrotas; 9 goles a favor, 16 en contra).",
+    "Apollon ganó los 4 duelos anteriores contra este rival; un modelo da 66% / 21% / 13%.",
+    "La forma de Apollon es irregular (2 victorias, 1 empate y 2 derrotas en los últimos 5), por eso no subo más la probabilidad de victoria.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Datos de forma y tabla tomados de agregadores sin fechas exactas.",
+    "🔴 No encontré lesiones ni alineaciones de ninguno de los dos equipos y no las inventé.",
+    "🔴 Hora: 17:00 UTC (19:00 de Chipre), que en tu captura es mié 09:00 de Tijuana. Otra fuente de cuotas da -300 para Apollon.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://m.dongqiudi.com/en/preview/54531508",
+     "title": "m.dongqiudi.com"
+    },
+    {
+     "url": "https://www.soccervista.com/cyprus/cyprus-league/EmZxlqvh/",
+     "title": "www.soccervista.com"
+    },
+    {
+     "url": "https://www.apollon.com.cy/en/calendar/next-matches/",
+     "title": "www.apollon.com.cy"
+    },
+    {
+     "url": "https://sportsbook.fanduel.com/soccer/cyprus-1st-division/apollon-limassol-v-omonia-fc-aradippou-36383771",
+     "title": "sportsbook.fanduel.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-02T11:00:00Z",
+   "competition": "Premier League de Ucrania (jornada 1, aplazado)",
+   "country": "Ucrania",
+   "home": "Dynamo Kyiv",
+   "away": "FC Levy Bereg Kiev",
+   "homeOdds": 1.41,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T02:45:00Z",
+   "probs": {
+    "home": 0.64,
+    "draw": 0.22,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Este es el partido de la jornada 1 aplazado: Dynamo es 3º con 23 puntos en 11 partidos y Livyi Bereh es 12º con 9 puntos en 10 (1 victoria, 6 empates, 3 derrotas).",
+    "Las cuotas promedio 1.41 / 4.28 / 6.91 implican 65% / 22% / 13%; Dynamo ganó los 2 duelos directos previos. Dynamo ganó 4-2 a Obolon el 22 nov., pero según su web perdió 0-2 en casa contra Chornomorets el 28 nov.",
+    "Livyi Bereh empata mucho, por eso el empate queda en 22%.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 La hora varía entre fuentes (11:00 UTC según la web del club y Fotmob; 17:00 según 365scores); uso 11:00 UTC, que en tu captura es mié 03:00 de Tijuana.",
+    "🔴 El 0-2 de Dynamo del 28 nov. sale solo de la web del club y no se verificó con otra fuente.",
+    "🔴 No encontré lesiones ni alineaciones de ninguno de los dos equipos y no las inventé.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://m.dongqiudi.com/en/news/292918",
+     "title": "m.dongqiudi.com"
+    },
+    {
+     "url": "https://www.365scores.com/en-uk/football/match/premier-league-129/dynamo-kyiv-livyi-bereg-1956-68741-129",
+     "title": "www.365scores.com"
+    },
+    {
+     "url": "https://fcdynamo.com/en/championships",
+     "title": "fcdynamo.com"
+    },
+    {
+     "url": "https://fcdynamo.com/en/news/matc-dinamo-livii-bereg-pereneseno",
+     "title": "fcdynamo.com"
+    }
+   ]
+  }
+ ]
+}
