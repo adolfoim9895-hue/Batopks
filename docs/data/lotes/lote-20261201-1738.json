@@ -1,0 +1,240 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-01T17:38:00Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-03T16:45:00Z",
+   "competition": "NB I (Hungría)",
+   "country": "Hungría",
+   "home": "Ferencvaros",
+   "away": "Budapest Honved",
+   "homeOdds": 1.24,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T17:38:00Z",
+   "probs": {
+    "home": 0.78,
+    "draw": 0.14,
+    "away": 0.08
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.17
+    },
+    {
+     "score": "3-0",
+     "p": 0.15
+    },
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Partido aplazado de la jornada 5, jueves 3 dic 17:45 hora de Budapest (16:45 UTC).",
+    "Ferencváros es el gran favorito local; el Honvéd viene de pelear contra el descenso (tres victorias recientes, todas 1-0).",
+    "Sin datos verificados de forma reciente de Ferencváros ni de lesiones.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontraron lesiones ni alineaciones confirmadas de ninguno de los dos equipos.",
+    "Los datos del Honvéd son de varias semanas atrás.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/06/nb-i-2026-2027-program-eredmenyek",
+     "title": "www.nemzetisport.hu"
+    },
+    {
+     "url": "https://www.focikatalogus.hu/nb-i-szezon-2026/2027",
+     "title": "www.focikatalogus.hu"
+    },
+    {
+     "url": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/10/tul-az-nb-i-es-ideny-elso-harmadan-senki-sem-szokott-meg",
+     "title": "www.nemzetisport.hu"
+    },
+    {
+     "url": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/11/het-eve-nem-kapott-ki-a-fradi-idegenben-fovarosi-csapattol-a-vasas-megszakitana-a-sorozatat",
+     "title": "www.nemzetisport.hu"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-03T17:45:00Z",
+   "competition": "Ligat ha'Al (Israel)",
+   "country": "Israel",
+   "home": "Hapoel Beer Sheva",
+   "away": "Hapoel Bnei Sakhnin",
+   "homeOdds": 1.42,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T17:38:00Z",
+   "probs": {
+    "home": 0.63,
+    "draw": 0.22,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Jornada 12: Beer Sheva 3º (22 pts) vs Sakhnin 7º (16 pts).",
+    "Últimos duelos directos: 3-1 y 5-0 para Beer Sheva.",
+    "Beer Sheva juega Europa League vs Juventus el 10 dic; podría rotar algo.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "La hora varía entre fuentes (17:45 UTC en la mayoría; otras muestran otra hora).",
+    "Sin lesiones confirmadas de ninguno de los dos.",
+    "La tabla varía ligeramente entre fuentes (partidos jugados).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.sofascore.com/football/match/bnei-sakhnin-hapoel-beer-sheva/cecsRhc",
+     "title": "www.sofascore.com"
+    },
+    {
+     "url": "https://www.365scores.com/football/league/premier-league-42/standings",
+     "title": "www.365scores.com"
+    },
+    {
+     "url": "https://escore.com/en/en/game/hapoel-be-er-sheva-fc-bnei-sakhnin-fc/560080",
+     "title": "escore.com"
+    },
+    {
+     "url": "https://www.fotmob.com/en-GB/teams/9754/overview/hapoel-beer-sheva",
+     "title": "www.fotmob.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-03T17:30:00Z",
+   "competition": "Saudi Pro League",
+   "country": "Arabia Saudita",
+   "home": "Al-Hilal SFC",
+   "away": "Al Diriyah",
+   "homeOdds": 1.26,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-01T17:38:00Z",
+   "probs": {
+    "home": 0.76,
+    "draw": 0.14,
+    "away": 0.1
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.15
+    },
+    {
+     "score": "3-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Al-Hilal es líder (33 pts), ganó 11 de 12 y viene con 6 victorias seguidas; Al Diriyah es 9º y recién ascendido.",
+    "Primer duelo histórico entre ambos.",
+    "Bajas de Al-Hilal: Summerville (2-3 semanas, club), Bouabri y Al Habshi; regresa Al-Dawsari.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Hora 17:30 UTC según varias fuentes.",
+    "No se encontró información verificada de bajas de Al Diriyah.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Crysencio Summerville",
+     "status": "out",
+     "detail": "Lesión de isquiotibial, 2-3 semanas según el club",
+     "source_url": "https://m.dongqiudi.com/en/news/301406"
+    },
+    {
+     "team": "home",
+     "player": "Bouabri",
+     "status": "out",
+     "detail": "Ausente según reporte",
+     "source_url": "https://www.ysscores.com/en/news/14110240/injuries-plague-al-hilal-ahead-of-daraiya-clash"
+    },
+    {
+     "team": "home",
+     "player": "Nawaf Al Habshi",
+     "status": "out",
+     "detail": "Lesión de hombro",
+     "source_url": "https://www.ysscores.com/en/news/14110240/injuries-plague-al-hilal-ahead-of-daraiya-clash"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/football/al-hilal/preview/al-hilal-vs-al-diriyah-prediction-team-news-lineups_610295.html",
+     "title": "www.sportsmole.co.uk"
+    },
+    {
+     "url": "https://sportnewsafrica.com/en/news/saudi-pro-league-fixtures-midweek-schedule-and-kick-off-times-3-december-2026/",
+     "title": "sportnewsafrica.com"
+    },
+    {
+     "url": "https://m.dongqiudi.com/en/news/301406",
+     "title": "m.dongqiudi.com"
+    },
+    {
+     "url": "https://www.ysscores.com/en/news/14110240/injuries-plague-al-hilal-ahead-of-daraiya-clash",
+     "title": "www.ysscores.com"
+    },
+    {
+     "url": "https://africasoccer.com/salem-al-dawsari-returns-to-al-hilal-squad-for-al-diriyah-match/",
+     "title": "africasoccer.com"
+    }
+   ]
+  }
+ ]
+}
