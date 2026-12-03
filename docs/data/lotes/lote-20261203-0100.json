@@ -1,0 +1,285 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-03T01:00:00Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-04T16:00:00Z",
+   "competition": "Liga Premier de Ucrania",
+   "country": "Ucrania",
+   "home": "Shakhtar Donetsk",
+   "away": "Kryvbas Kryvyi Rih",
+   "homeOdds": 1.25,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T01:00:00Z",
+   "probs": {
+    "home": 0.76,
+    "draw": 0.17,
+    "away": 0.07
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.17
+    },
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "3-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Jornada 15, viernes 4 dic 16:00 UTC (sede Arena Lviv según una fuente).",
+    "Shakhtar: 30 pts, 23 goles a favor y solo 6 en contra en 13 partidos (statz.ai); invicto en sus últimos 15 de liga (redscores). Su último partido fue 0-0 vs Bukovyna.",
+    "Kryvbas: 2 victorias y 4 empates en 12 partidos, puesto 14 según statz.ai (otra fuente lo pone 11º).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "La posición en la tabla varía entre fuentes (Shakhtar 2º o 4º; Kryvbas 11º o 14º).",
+    "Redscores menciona 3 bajas recientes de Shakhtar sin nombres; no se verificaron.",
+    "No hay alineaciones confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.sofascore.com/football/team/shakhtar-donetsk/3313",
+     "title": "www.sofascore.com"
+    },
+    {
+     "url": "https://statz.ai/team/shakhtar-donetsk",
+     "title": "statz.ai"
+    },
+    {
+     "url": "https://redscores.com/match/shakhtar-donetsk-kryvbas-kryvyi-rih/Ffx8VA",
+     "title": "redscores.com"
+    },
+    {
+     "url": "https://www.football.com/gh/sport/football/Ukraine/Premier_League/FC_Shakhtar_Donetsk_vs_FC_Kryvbas_Kriviy_Rih/sr:match:72409836",
+     "title": "www.football.com"
+    },
+    {
+     "url": "https://www.footballstreams.com/matches/shakhtar-donetsk-vs-kryvbas-20261204/",
+     "title": "www.footballstreams.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-04T17:00:00Z",
+   "competition": "Süper Lig (Turquía)",
+   "country": "Turquía",
+   "home": "Galatasaray SK",
+   "away": "Caykur Rizespor",
+   "homeOdds": 1.39,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T01:00:00Z",
+   "probs": {
+    "home": 0.7,
+    "draw": 0.18,
+    "away": 0.12
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Viernes 4 dic 20:00 hora de Estambul (17:00 UTC) en RAMS Park; líder vs 9º.",
+    "Galatasaray ganó los últimos 5 duelos directos (19 goles a 4) según mynet.",
+    "Bajas de Galatasaray: Sallai, Osimhen y Leao; el Rizespor también tiene bajas.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Varias páginas de alineaciones encontradas son de un partido anterior y no se usaron.",
+    "Las bajas vienen de agregadores (mynet, haberaktuel) sin fecha de la lesión.",
+    "Con Osimhen y Leao fuera, Galatasaray podría marcar menos de lo habitual.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Roland Sallai",
+     "status": "out",
+     "detail": "Lesión muscular posterior",
+     "source_url": "https://www.mynet.com/galatasaray-caykur-rizespor-2026-12-04-maci-oncesi-analiz-528287-myspor"
+    },
+    {
+     "team": "home",
+     "player": "Victor Osimhen",
+     "status": "out",
+     "detail": "Lesión de rodilla",
+     "source_url": "https://www.mynet.com/galatasaray-caykur-rizespor-2026-12-04-maci-oncesi-analiz-528287-myspor"
+    },
+    {
+     "team": "home",
+     "player": "Rafael Leao",
+     "status": "out",
+     "detail": "Lesión muscular",
+     "source_url": "https://www.mynet.com/galatasaray-caykur-rizespor-2026-12-04-maci-oncesi-analiz-528287-myspor"
+    },
+    {
+     "team": "away",
+     "player": "Valentin Mihaila",
+     "status": "out",
+     "detail": "Lesión de pantorrilla",
+     "source_url": "https://www.mynet.com/galatasaray-caykur-rizespor-2026-12-04-maci-oncesi-analiz-528287-myspor"
+    },
+    {
+     "team": "away",
+     "player": "Can Bozdoğan",
+     "status": "out",
+     "detail": "Lesión de pie",
+     "source_url": "https://www.mynet.com/galatasaray-caykur-rizespor-2026-12-04-maci-oncesi-analiz-528287-myspor"
+    },
+    {
+     "team": "away",
+     "player": "Khusniddin Alikulov",
+     "status": "out",
+     "detail": "Ligamento cruzado anterior roto",
+     "source_url": "https://www.mynet.com/galatasaray-caykur-rizespor-2026-12-04-maci-oncesi-analiz-528287-myspor"
+    },
+    {
+     "team": "away",
+     "player": "Taha Şahin",
+     "status": "doubtful",
+     "detail": "Duda, sin detalle",
+     "source_url": "https://www.mynet.com/galatasaray-caykur-rizespor-2026-12-04-maci-oncesi-analiz-528287-myspor"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.mynet.com/galatasaray-caykur-rizespor-2026-12-04-maci-oncesi-analiz-528287-myspor",
+     "title": "www.mynet.com"
+    },
+    {
+     "url": "https://www.haberaktuel.com/galatasaray-caykur-rizesporu-agirliyor-3538137",
+     "title": "www.haberaktuel.com"
+    },
+    {
+     "url": "https://mansethaber.com/spor/galatasaray-caykur-rizespor-maci-ne-zaman-saat-kacta-hangi-kanalda",
+     "title": "mansethaber.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-04T15:15:00Z",
+   "competition": "Saudi Pro League",
+   "country": "Arabia Saudita",
+   "home": "Al-Ahli Jeddah",
+   "away": "Al-Faisaly",
+   "homeOdds": 1.32,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T01:00:00Z",
+   "probs": {
+    "home": 0.72,
+    "draw": 0.16,
+    "away": 0.12
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "3-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Jornada 14, viernes 4 dic 15:15 UTC. Al-Ahli ganó sus 6 partidos de local en liga (telecomasia).",
+    "Al-Faisaly es recién ascendido y anda cerca de la zona baja según una fuente.",
+    "Al-Ahli viene irregular: 2 victorias en 5 partidos y 2.2 goles recibidos por partido (fotmob), incluida una derrota 1-6 con Al-Shabab; por eso la probabilidad no es mayor.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "La hora varía entre fuentes (15:15 UTC en la mayoría; otra página muestra 10:15).",
+    "Abu Al-Shamat y Hawsawi son dudas; no hay confirmación de si juegan.",
+    "No se encontraron bajas de Al-Faisaly.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Saleh Abu Al-Shamat",
+     "status": "doubtful",
+     "detail": "Regresó parcialmente a entrenar tras luxación de hombro",
+     "source_url": "https://www.ysscores.com/en/news/14112154/al-faisaly-coach-we-prepared-our-players-technically-and-mentally-before-facing-al-ahli"
+    },
+    {
+     "team": "home",
+     "player": "Zakaria Hawsawi",
+     "status": "doubtful",
+     "detail": "Pasó pruebas médicas; su participación depende del técnico",
+     "source_url": "https://www.ysscores.com/en/news/14112154/al-faisaly-coach-we-prepared-our-players-technically-and-mentally-before-facing-al-ahli"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.fotmob.com/en-GB/teams/2530/overview/al-ahli",
+     "title": "www.fotmob.com"
+    },
+    {
+     "url": "https://www.ysscores.com/en/match/5970206/Al-Ahli-SFC-vs-Al-Faisaly-FC",
+     "title": "www.ysscores.com"
+    },
+    {
+     "url": "https://www.telecomasia.net/sports-betting/tips/football/al-ahli-sc-vs-al-faisaly-match-prediction-04-december-2026/",
+     "title": "www.telecomasia.net"
+    },
+    {
+     "url": "https://www.ysscores.com/en/news/14112154/al-faisaly-coach-we-prepared-our-players-technically-and-mentally-before-facing-al-ahli",
+     "title": "www.ysscores.com"
+    },
+    {
+     "url": "https://goal.com/en/news/back-but-will-abu-al-shamat-play-for-al-ahli-in-the-jeddah-derby/bltad1632f5257f0120",
+     "title": "goal.com"
+    }
+   ]
+  }
+ ]
+}
