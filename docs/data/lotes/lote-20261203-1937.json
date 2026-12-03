@@ -1,0 +1,1285 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-03T19:37:00Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-05T14:00:00Z",
+   "competition": "Primera Liga (Rusia)",
+   "country": "Rusia",
+   "home": "PFK Sochi",
+   "away": "Leningradets",
+   "homeOdds": 1.35,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.6,
+    "draw": 0.25,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.16
+    },
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Partido de la Primera Liga rusa; Sochi aparece con forma WWWWW y Leningradets con LDDLW en una sola fuente.",
+    "En el duelo anterior de la temporada (1 ago) Leningradets ganó 2-1 como local según betmines.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Datos escasos o antiguos: confianza baja.",
+    "La hora varía entre fuentes (16:00, 17:00 y 19:00); se usó la de la captura de Novibet.",
+    "No se encontraron lesiones ni alineaciones.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://livesoccer.planetsport.com/live/soccer/match-detail/russia-first-league-pfc-sochi-vs-fk-leningradets/2026-12-05/3308509/teamhistory",
+     "title": "livesoccer.planetsport.com"
+    },
+    {
+     "url": "https://betmines.com/matches/predictions-leningradets-sochi_19742133",
+     "title": "betmines.com"
+    },
+    {
+     "url": "https://www.voetbalwedden.net/wedstrijden/leningradets-pfc-sochi/voorbeschouwing",
+     "title": "www.voetbalwedden.net"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T14:00:00Z",
+   "competition": "Primera Liga (Rusia)",
+   "country": "Rusia",
+   "home": "FC Nizhny Novgorod",
+   "away": "FK KAMAZ Naberezhnye",
+   "homeOdds": 1.34,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.58,
+    "draw": 0.25,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Jornada 21 de la Primera Liga en la Sovcombank Arena; el club volvió al nombre Nizhny Novgorod.",
+    "Nizhny ganó 3-2 a Rotor en julio; KamAZ ganó 1-0 en Shinnik el 18 sep. No hay forma reciente verificada.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Datos escasos o antiguos: confianza baja.",
+    "Las tablas encontradas de la Primera Liga son de la temporada anterior y no se usaron.",
+    "No se encontraron lesiones ni alineaciones.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://sportmail.ru/football-rus-first/399/match/446606/",
+     "title": "sportmail.ru"
+    },
+    {
+     "url": "https://betmines.com/matches/predictions-kamaz-fk-nizjni-novgorod_19742114",
+     "title": "betmines.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T13:00:00Z",
+   "competition": "Primera Liga (Rusia)",
+   "country": "Rusia",
+   "home": "Torpedo Moscow",
+   "away": "FC Chelyabinsk",
+   "homeOdds": 1.5,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.5,
+    "draw": 0.28,
+    "away": 0.22
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Jornada 21 de la Primera Liga en la Arena Khimki (sportmail).",
+    "No se encontraron datos actuales de forma, tabla, lesiones ni alineaciones; la estimación es una base conservadora para un local.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Datos escasos o antiguos: confianza baja.",
+    "Casi toda la búsqueda devolvió hockey (KHL) o datos de la temporada pasada, que se descartaron.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://sportmail.ru/football-rus-first/399/match/446611/",
+     "title": "sportmail.ru"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T12:30:00Z",
+   "competition": "Championship (Inglaterra)",
+   "country": "Inglaterra",
+   "home": "Middlesbrough",
+   "away": "Derby",
+   "homeOdds": 1.28,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.68,
+    "draw": 0.21,
+    "away": 0.11
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-0",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Middlesbrough es líder: 18 partidos, 10-5-3, 34 goles a favor y 22 en contra, 35 pts; Derby es 24º con 11 pts (2-5-11, 14 a favor y 35 en contra).",
+    "Boro perdió 0-2 en Southampton el 27 nov; Derby empató 0-0 con Watford el 28 nov.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontraron lesiones confirmadas de ninguno de los dos.",
+    "Sofascore y otras páginas muestran una tabla desactualizada; se usó la de footballpredictions.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://footballpredictions.com/footballpredictions/championshippredictions/middlesbrough-vs-derby-prediction-05-12-2026/",
+     "title": "footballpredictions.com"
+    },
+    {
+     "url": "https://statz.ai/h2h/19728945",
+     "title": "statz.ai"
+    },
+    {
+     "url": "https://www.kickoff.co.uk/italian-serie-b-predictions-stats-odds/modena-vs-arezzo/",
+     "title": "www.kickoff.co.uk"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T15:00:00Z",
+   "competition": "Premier League",
+   "country": "Inglaterra",
+   "home": "Bournemouth",
+   "away": "Hull City",
+   "homeOdds": 1.41,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.54,
+    "draw": 0.25,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Bournemouth: 12 partidos, 6-3-3, 20 goles a favor y 15 en contra, 21 pts y forma WWWWW (footballpredictions).",
+    "Modelos externos dan a Bournemouth entre 39% (foresportia) y 51% (Onside); ese rango justifica una probabilidad moderada.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Hull City: no se encontraron forma ni tabla actual ni lesiones confirmadas.",
+    "No hay lesiones confirmadas de Bournemouth.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/leeds-united-vs-ipswich-prediction-05-12-2026/",
+     "title": "footballpredictions.com"
+    },
+    {
+     "url": "https://onsidearena.com/match/bournemouth-vs-hull-city-gw14-132",
+     "title": "onsidearena.com"
+    },
+    {
+     "url": "https://www.foresportia.com/en/prediction/premier-league/afc-bournemouth-hull-city-2026-12-05/",
+     "title": "www.foresportia.com"
+    },
+    {
+     "url": "https://statz.ai/h2h/bmouth-vs-hull/19722073",
+     "title": "statz.ai"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T15:00:00Z",
+   "competition": "Premier League",
+   "country": "Inglaterra",
+   "home": "Leeds",
+   "away": "Ipswich",
+   "homeOdds": 1.47,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.56,
+    "draw": 0.26,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Leeds: 12 partidos, 5-5-2, 17 goles a favor y 9 en contra (+8), 20 pts, forma WWWLD; Ipswich: 3-3-6, 17 a favor y 24 en contra, 12 pts, forma DLLDD.",
+    "Leeds sin el lesionado Mateo Joseph; Jayden Bogle es duda ligada a una posible sanción.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Squawka menciona a Bogle como duda por una posible suspensión sin confirmarla.",
+    "No se encontraron bajas confirmadas de Ipswich.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Mateo Joseph",
+     "status": "out",
+     "detail": "Lesionado según Squawka",
+     "source_url": "https://www.squawka.com/us/?p=111007"
+    },
+    {
+     "team": "home",
+     "player": "Jayden Bogle",
+     "status": "doubtful",
+     "detail": "Duda por posible suspensión; sin confirmar",
+     "source_url": "https://www.squawka.com/us/?p=111007"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/leeds-united-vs-ipswich-prediction-05-12-2026/",
+     "title": "footballpredictions.com"
+    },
+    {
+     "url": "https://www.squawka.com/us/?p=111007",
+     "title": "www.squawka.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T11:00:00Z",
+   "competition": "Liga Premier de Ucrania",
+   "country": "Ucrania",
+   "home": "Karpaty Lviv",
+   "away": "Obolon Kiev",
+   "homeOdds": 1.42,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.58,
+    "draw": 0.26,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.16
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Foresportia: Karpaty 5º (forma DDLDW) vs Obolon 13º (LLWDL), con 55.8% para Karpaty, 29.6% empate y 14.6% Obolon.",
+    "Última temporada: Karpaty ganó 4-0 (22 mar 2026) y 2-0 fuera (22 sep 2025) a Obolon.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "La sede y el local varían entre fuentes: algunas ponen a Obolon-Brovar como local; se usó Karpaty como local según la captura (11:00 UTC).",
+    "No se encontraron lesiones ni alineaciones.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.foresportia.com/en/prediction/ukrainian-premier-league/obolon-brovar-karpaty-2026-12-05/",
+     "title": "www.foresportia.com"
+    },
+    {
+     "url": "https://statz.ai/h2h/obolon-brovar-vs-karpaty/19730141",
+     "title": "statz.ai"
+    },
+    {
+     "url": "https://upl.ua/en/report/export-pdf/14942",
+     "title": "upl.ua"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T11:00:00Z",
+   "competition": "Liga Premier de Ucrania",
+   "country": "Ucrania",
+   "home": "FC Polissya",
+   "away": "Epicentr Dunaivtsi",
+   "homeOdds": 1.38,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.6,
+    "draw": 0.24,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Jornada 15; Polissya forma WDWWW y ganó 2-0 en casa de Shakhtar el 29 ago (sportsmole). Foresportia le da 61.6% de victoria.",
+    "Duelos anteriores: 0-0 en nov 2025 y Epicentr ganó 3-2 en mayo 2026.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "La hora de inicio varía entre fuentes; se usó la de la captura.",
+    "No se encontraron lesiones ni alineaciones.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.foresportia.com/en/prediction/ukrainian-premier-league/polessya-epitsentr-dunayivtsi-2026-12-05/",
+     "title": "www.foresportia.com"
+    },
+    {
+     "url": "https://upl.ua/en/report/export-pdf/15000",
+     "title": "upl.ua"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/ukrainian-premier-league/polessya-vs-kudrivka_game_256767.html",
+     "title": "www.sportsmole.co.uk"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T16:00:00Z",
+   "competition": "Premier Soccer League (Sudáfrica)",
+   "country": "Sudáfrica",
+   "home": "Mamelodi Sundowns",
+   "away": "Polokwane City",
+   "homeOdds": 1.26,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.72,
+    "draw": 0.18,
+    "away": 0.1
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.15
+    },
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "3-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Jornada 12 (18:00 SAST): Sundowns 2º con 13 pts y Polokwane 11º con 5 pts (octafield).",
+    "En los últimos 6 duelos, Sundowns ganó 5 y Polokwane 1. Polokwane lleva 9 partidos sin ganar según windrawwin.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontraron lesiones ni alineaciones.",
+    "La página de windrawwin tiene datos mezclados; solo se usaron los de forma de ambos equipos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://octafield.com/football/match/mamelodi-sundowns-vs-polokwane-city-1600388",
+     "title": "octafield.com"
+    },
+    {
+     "url": "https://www.windrawwin.com/tips/south-africa-premiership/mamelodi-sundowns-v-polokwane-city/894552/",
+     "title": "www.windrawwin.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T15:25:00Z",
+   "competition": "UAE Pro League",
+   "country": "Emiratos Árabes Unidos",
+   "home": "Al Sharjah",
+   "away": "Khor Fakkan",
+   "homeOdds": 1.41,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Historial en todas las competiciones: Sharjah 17 victorias, 3 empates y 2 victorias de Khor Fakkan (starting11).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Datos escasos o antiguos: confianza baja.",
+    "No hay forma ni tabla 2026-27 confiable; las tablas halladas eran de otra temporada y no se usaron.",
+    "No se encontraron lesiones ni alineaciones.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://starting11.com/fixtures/sharjah-fc-vs-khorfakkan",
+     "title": "starting11.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T17:00:00Z",
+   "competition": "Liga Checa",
+   "country": "República Checa",
+   "home": "AC Sparta Prague",
+   "away": "Mlada Boleslav",
+   "homeOdds": 1.46,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.58,
+    "draw": 0.24,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Jornada 17 en la epet ARENA; según fotmob, Sparta no había perdido ante Mladá Boleslav en 5 duelos (3 victorias, 2 empates), dato anterior a esta temporada.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Datos escasos o antiguos: confianza baja.",
+    "No se encontró tabla ni forma actual de esta temporada, ni lesiones.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://starting11.com/fixtures/sparta-praha-vs-mlada-boleslav",
+     "title": "starting11.com"
+    },
+    {
+     "url": "https://www.fotmob.com/en-GB/matches/sparta-prague-vs-jiskra-domazlice/j89e7qf",
+     "title": "www.fotmob.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T15:00:00Z",
+   "competition": "Super Liga (Serbia)",
+   "country": "Serbia",
+   "home": "Estrella Roja",
+   "away": "FK Zeleznicar Pancevo",
+   "homeOdds": 1.37,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.76,
+    "draw": 0.15,
+    "away": 0.09
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.15
+    },
+    {
+     "score": "3-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Estrella Roja: 1º con 14 victorias y 1 empate en 15 partidos, 38 goles a favor y 6 en contra; Železničar 3º con 9-2-3 en 14 partidos.",
+    "Historial: 7 victorias de Estrella Roja, 1 empate y ninguna de Železničar en 8 duelos; el último fue 2-1 para Estrella Roja (17 sep).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Una fuente pone el partido el domingo 6 dic 17:00 UTC; la captura de Novibet dice sábado 15:00 UTC. Se usó la de la captura.",
+    "La tabla de sportiko no tiene fecha (parece de noviembre).",
+    "No se encontraron lesiones.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://sportiko.ai/pl/matches/116962-fk-crvena-zvezda-vs-zeleznicar-pancevo",
+     "title": "sportiko.ai"
+    },
+    {
+     "url": "https://starting11.com/es/fixtures/fk-crvena-zvezda-vs-zeleznicar-pancevo",
+     "title": "starting11.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T16:00:00Z",
+   "competition": "Primera División (Chipre)",
+   "country": "Chipre",
+   "home": "Apoel Nicosia",
+   "away": "Olympiakos Nicosia",
+   "homeOdds": 1.38,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.62,
+    "draw": 0.24,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Wincomparator: en los últimos 6 partidos Apoel suma 5 victorias y 1 empate; Olympiakos 2 victorias, 2 empates y 2 derrotas.",
+    "Apoel no perdía ante Olympiakos en los 5 duelos previos (4 victorias, 1 empate), dato de octubre 2025.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontró tabla actual ni lesiones.",
+    "La hora varía entre fuentes; se usó la de la captura.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/apoel-nicosia-olympiakos-nicosia-8680297/",
+     "title": "www.wincomparator.com"
+    },
+    {
+     "url": "https://www.fotmob.com/nl/matches/ol-nicosia-vs-apoel-nicosia/1po3c9",
+     "title": "www.fotmob.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T14:00:00Z",
+   "competition": "Serie B (Italia)",
+   "country": "Italia",
+   "home": "Modena",
+   "away": "Arezzo",
+   "homeOdds": 1.42,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.57,
+    "draw": 0.27,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Modena viene de ganar 2-0 a Juve Stabia (21 nov) y 0-2 en Entella (8 nov); promedia 1.7 goles y concede 0.83, frente a 0.8 goles a favor de Arezzo (kickoff.co.uk).",
+    "Jornada 15 en el Alberto Braglia.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontraron lesiones ni alineaciones.",
+    "Las horas varían entre fuentes (14:00 UTC en la mayoría).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://footballpredictions.com/footballpredictions/serie-b-predictions/modena-vs-arezzo-prediction-05-12-2026/",
+     "title": "footballpredictions.com"
+    },
+    {
+     "url": "https://www.voetbalwedden.net/wedstrijden/modena-ss-arezzo",
+     "title": "www.voetbalwedden.net"
+    },
+    {
+     "url": "https://www.sportytrader.com/en/results-live/modena-us-arezzo-8674039/",
+     "title": "www.sportytrader.com"
+    },
+    {
+     "url": "https://www.kickoff.co.uk/italian-serie-b-predictions-stats-odds/modena-vs-arezzo/",
+     "title": "www.kickoff.co.uk"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T19:45:00Z",
+   "competition": "Ligue 1",
+   "country": "Francia",
+   "home": "AS Monaco",
+   "away": "Angers",
+   "homeOdds": 1.28,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Monaco empató 1-1 con Auxerre el 21 nov; en sus últimos 10 partidos promedia 1.5 goles y concede 1.1.",
+    "Angers: 0.9 goles a favor y 1.9 en contra por partido; sus últimos partidos incluyen 0-2 vs Nice, 0-2 vs Lyon y 2-5 vs Marseille. Monaco ganó 2-0 el último duelo (28 feb 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontraron lesiones ni alineaciones.",
+    "Las páginas de tablas halladas tenían datos de preinicio y no se usaron.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/football/ligue-1/as-monaco-vs-angers_game_264025.html",
+     "title": "www.sportsmole.co.uk"
+    },
+    {
+     "url": "https://foot-africa.com/en/match/angers-vs-monaco/",
+     "title": "foot-africa.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T19:45:00Z",
+   "competition": "Ligue 1",
+   "country": "Francia",
+   "home": "Lens",
+   "away": "Le Havre",
+   "homeOdds": 1.35,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.64,
+    "draw": 0.22,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Le Havre aparece con 0 victorias, 2 empates y 9 derrotas en 11 partidos (voetbalwedden); Lens con 4-2-5.",
+    "Lens concede 2.4 goles por partido en sus últimos 10; Le Havre 2.2. Lens ganó 1-0 el último duelo (30 ene 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "La defensa de Lens no es sólida, por eso la probabilidad es moderada.",
+    "No se encontraron lesiones confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://foot-africa.com/match/le-havre-vs-lens/",
+     "title": "foot-africa.com"
+    },
+    {
+     "url": "https://foot-africa.com/en/match/le-havre-vs-lens/",
+     "title": "foot-africa.com"
+    },
+    {
+     "url": "https://www.voetbalwedden.net/wedstrijden/le-havre-lens/opstellingen",
+     "title": "www.voetbalwedden.net"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T19:45:00Z",
+   "competition": "Ligue 1",
+   "country": "Francia",
+   "home": "Paris FC",
+   "away": "Le Mans",
+   "homeOdds": 1.47,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.61,
+    "draw": 0.24,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Paris FC es 2º: 11 partidos, 7-2-2, 23 pts, +11; Le Mans 13º con 15 goles a favor y 21 en contra (thescore y squawka).",
+    "Forma de los últimos 5: Paris FC WWLWL (9 goles a favor, 7 en contra) y Le Mans DLDLL (3 a favor, 10 en contra).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Footballpredictions menciona a un jugador de Paris FC con contusión muscular, sin nombre; no se registró.",
+    "Le Mans es recién ascendido y no hay historial reciente entre ambos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.thescore.com/fran/event/98242",
+     "title": "www.thescore.com"
+    },
+    {
+     "url": "https://www.oddscalendar.com/football/france/ligue-1/paris-fc-vs-le-mans/1552841",
+     "title": "www.oddscalendar.com"
+    },
+    {
+     "url": "https://footballpredictions.com/footballpredictions/ligue1predictions/paris-fc-vs-le-mans-prediction-05-12-2026/",
+     "title": "footballpredictions.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T16:15:00Z",
+   "competition": "Ligue 1",
+   "country": "Francia",
+   "home": "Lille OSC",
+   "away": "Auxerre",
+   "homeOdds": 1.48,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.56,
+    "draw": 0.25,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Lille: 11 partidos, 6-3-2, 21 pts; Auxerre: 3-2-6, 11 pts (voetbalwedden).",
+    "Auxerre ganó 2-0 en Lille el 17 may 2026 y concede 2.4 goles por partido en sus últimos 10; Lille promedia 1.1 y concede 1.4.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Lille juega también Champions League; no se verificó si habrá rotación.",
+    "No se encontraron lesiones confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.voetbalwedden.net/wedstrijden/aj-auxerre-lille-osc/opstellingen",
+     "title": "www.voetbalwedden.net"
+    },
+    {
+     "url": "https://foot-africa.com/en/match/auxerre-vs-lille/",
+     "title": "foot-africa.com"
+    },
+    {
+     "url": "https://sports.orange.fr/football/ligue-1/avant-match/l1-j34-tout-savoir-sur-lille-auxerre-exclu-CNT000002pobSs.html",
+     "title": "sports.orange.fr"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T14:30:00Z",
+   "competition": "Bundesliga",
+   "country": "Alemania",
+   "home": "Bayer Leverkusen",
+   "away": "Borussia Monchengladbach",
+   "homeOdds": 1.31,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.7,
+    "draw": 0.19,
+    "away": 0.11
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Gladbach es último (18º): 11 partidos, 1-2-8, 15 goles a favor y 29 en contra, 5 pts. Leverkusen suma 12 pts en sus últimos 5 (4 victorias), según oddscalendar.",
+    "Los dos últimos duelos terminaron 1-1.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Leverkusen perdió 2-4 con Stuttgart el 31 oct, así que no es invulnerable.",
+    "No se encontraron lesiones ni alineaciones.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/bayer-leverkusen-vs-monchengladbach-prediction-05-12-2026/",
+     "title": "footballpredictions.com"
+    },
+    {
+     "url": "https://www.oddscalendar.com/football/germany/bundesliga/bayer-leverkusen-vs-borussia-monchengladbach/1575241/predictions",
+     "title": "www.oddscalendar.com"
+    },
+    {
+     "url": "https://foot-africa.com/en/match/bayer-leverkusen-2-vs-borussia-moenchengladbach/",
+     "title": "foot-africa.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-05T19:45:00Z",
+   "competition": "Serie A (Italia)",
+   "country": "Italia",
+   "home": "Napoli",
+   "away": "Lecce",
+   "homeOdds": 1.34,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-03T19:37:00Z",
+   "probs": {
+    "home": 0.62,
+    "draw": 0.24,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Napoli ganó los duelos recientes: 2-1 (mar 2026) y 0-1 en Lecce (oct 2025).",
+    "Ausencias de largo plazo en Napoli: Meret, Buongiorno y Vergara hasta 2027; Di Lorenzo está en recuperación.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontró la forma ni la tabla actual de ninguno de los dos.",
+    "La lista de lesionados de goal.com era de otro partido y no se usó.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Alex Meret",
+     "status": "out",
+     "detail": "Regreso previsto en 2027",
+     "source_url": "https://www.pazzidifanta.com/news/napoli-news-lecce-serie-a-1-dicembre-2026-27-461076"
+    },
+    {
+     "team": "home",
+     "player": "Alessandro Buongiorno",
+     "status": "out",
+     "detail": "Regreso previsto en 2027",
+     "source_url": "https://www.pazzidifanta.com/news/napoli-news-lecce-serie-a-1-dicembre-2026-27-461076"
+    },
+    {
+     "team": "home",
+     "player": "Vergara",
+     "status": "out",
+     "detail": "Regreso previsto en 2027",
+     "source_url": "https://www.pazzidifanta.com/news/napoli-news-lecce-serie-a-1-dicembre-2026-27-461076"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.pazzidifanta.com/news/napoli-news-lecce-serie-a-1-dicembre-2026-27-461076",
+     "title": "www.pazzidifanta.com"
+    },
+    {
+     "url": "https://www.fantacalcio-online.com/it/serie-a/2026-2027/voti/14-giornata/napoli-lecce",
+     "title": "www.fantacalcio-online.com"
+    }
+   ]
+  }
+ ]
+}
