@@ -1,0 +1,105 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-04T22:35:00Z",
+ "results": [
+  {
+   "id": "2026-11-29-corinthians-gremio",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "ht": {
+    "home": 3,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": 9,
+     "team": "home",
+     "player": "Yuri Alberto"
+    },
+    {
+     "minute": 14,
+     "team": "home",
+     "player": "Kaio César"
+    },
+    {
+     "minute": 16,
+     "team": "home",
+     "player": "Balbuena",
+     "type": "og"
+    },
+    {
+     "minute": 45,
+     "team": "away",
+     "player": "Amuzu"
+    }
+   ],
+   "source_url": "https://www.gazetaesportiva.com/times/corinthians/corinthians-vence-gremio-encaminha-permanencia-serie-a/",
+   "source_date": "2026-11-29"
+  },
+  {
+   "id": "2026-11-29-boca-juniors-gimnasia-la-plata",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [],
+   "source_url": "https://www.lacapitalmdp.com/tarde-o-temprano-siempre-boca-derroto-1-0-a-gimnasia-en-suplementario/",
+   "source_date": "2026-11-29"
+  },
+  {
+   "id": "2026-11-30-shakhtar-donetsk-bukovyna-chernivtsi",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [],
+   "source_url": "https://journalarta.com/news/2026/12/01/shakhtar-donetsk-ditahan-bukovyna-0-0/",
+   "source_date": "2026-11-30"
+  },
+  {
+   "id": "2026-12-01-plymouth-argyle-bromley",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
+   "source_url": "https://www.pafc.co.uk/news/match-report-argyle-2-2-bromley",
+   "source_date": "2026-12-01"
+  },
+  {
+   "id": "2026-12-02-liverpool-sunderland",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": 9,
+     "team": "home",
+     "player": "Wirtz"
+    },
+    {
+     "minute": 33,
+     "team": "away",
+     "player": "Isidor"
+    },
+    {
+     "minute": 95,
+     "team": "home",
+     "player": "Barcola"
+    }
+   ],
+   "source_url": "https://www.myfootballfacts.com/match/english-premier-league-2026-2027-liverpool-vs-sunderland-2026-12-02/",
+   "source_date": "2026-12-02"
+  }
+ ]
+}
