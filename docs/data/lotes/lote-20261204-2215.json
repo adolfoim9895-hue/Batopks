@@ -1,0 +1,848 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-04T22:15:00Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-06T16:00:00Z",
+   "competition": "Super Liga",
+   "country": "Serbia",
+   "home": "Vojvodina Novi Sad",
+   "away": "Novi Pazar",
+   "homeOdds": 1.45,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.58,
+    "draw": 0.25,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    }
+   ],
+   "reasoning": [
+    "Vojvodina iba 2º con 32 pts (10-2-3, +17) tras 15 fechas; la tabla puede estar atrasada.",
+    "Forma reciente Vojvodina: L-W-L-D-W; Novi Pazar: D-W-L-W-W.",
+    "Novi Pazar le ganó 2-0 a Vojvodina el 17 de agosto de 2026, único antecedente reciente encontrado.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Las fuentes ponen el inicio a las 17:00 UTC; tu captura equivale a las 16:00 UTC y se usó la captura.",
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://sportiko.ai/pt/matches/116964-vojvodina-vs-novi-pazar",
+     "title": "sportiko.ai"
+    },
+    {
+     "url": "https://starting11.com/fixtures/vojvodina-vs-novi-pazar",
+     "title": "starting11.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T15:30:00Z",
+   "competition": "Super League",
+   "country": "Suiza",
+   "home": "St. Gallen",
+   "away": "Grasshoppers",
+   "homeOdds": 1.37,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.54,
+    "draw": 0.25,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "St. Gallen es 4º con 23 pts y Grasshoppers 10º con 14 pts, según Forebet.",
+    "St. Gallen no ha perdido en sus últimos 8 partidos de local contra Grasshoppers.",
+    "Grasshoppers le ganó 2-0 a St. Gallen el 2 de septiembre de 2026.",
+    "St. Gallen: 2-2 vs Zürich (22 nov), 5-0 vs Lugano (8 nov), 2-1 vs Servette (31 oct).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.forebet.com/en/football/matches/st-gallen-grasshoppers-2470056",
+     "title": "www.forebet.com"
+    },
+    {
+     "url": "https://www.wincomparator.com/predictions/st-gallen-grasshopper-club-zurich-8806662/",
+     "title": "www.wincomparator.com"
+    },
+    {
+     "url": "https://starting11.com/fixtures/fc-st-gallen-vs-grasshoppers",
+     "title": "starting11.com"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/swiss-super-league/grasshopper-zurich-vs-st-gallen_game_256703.html",
+     "title": "www.sportsmole.co.uk"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T13:00:00Z",
+   "competition": "Superliga",
+   "country": "Dinamarca",
+   "home": "Midtjylland",
+   "away": "Silkeborg",
+   "homeOdds": 1.29,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.64,
+    "draw": 0.22,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Midtjylland iba 2º con 32 pts (9-5-0) tras 14 fechas, según una tabla que puede estar atrasada.",
+    "Proyección de Foresportia: 53.7% local, 26.6% empate, 19.6% visita; Wincomparator da 71.7% al local.",
+    "Midtjylland ganó 3-2 a Lyngby el 25 oct; Silkeborg empató 1-1 con Nordsjaelland ese día y le ganó 1-0 a Lyngby el 6 nov.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.foresportia.com/en/prediction/superliga/fc-midtjylland-silkeborg-if-2026-12-06/",
+     "title": "www.foresportia.com"
+    },
+    {
+     "url": "https://www.wincomparator.com/predictions/fc-midtjylland-silkeborg-if-8520358/",
+     "title": "www.wincomparator.com"
+    },
+    {
+     "url": "https://starting11.com/fixtures/fc-midtjylland-vs-silkeborg",
+     "title": "starting11.com"
+    },
+    {
+     "url": "https://www.sportytrader.com/resultat-direct/fc-nordsjaelland-lyngby-bk-8520356/",
+     "title": "www.sportytrader.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T13:00:00Z",
+   "competition": "Superliga",
+   "country": "Dinamarca",
+   "home": "FC Nordsjaelland",
+   "away": "Lyngby",
+   "homeOdds": 1.41,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.52,
+    "draw": 0.27,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Foresportia: Nordsjaelland 4º y Lyngby 10º; Elo 1579 contra 1424; proyección 50.9% / 28.8% / 20.3%.",
+    "Lyngby empató 3-3 con Nordsjaelland el 18 oct; Lyngby perdió 1-0 con Silkeborg (6 nov) y 2-1 con AGF (20 nov).",
+    "Nordsjaelland ganó 6-1 en Randers el 8 nov.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.foresportia.com/en/prediction/superliga/fc-nordsjaelland-lyngby-boldklub-2026-12-06/",
+     "title": "www.foresportia.com"
+    },
+    {
+     "url": "https://sportiko.ai/matches/110630-fc-nordsjaelland-vs-lyngby",
+     "title": "sportiko.ai"
+    },
+    {
+     "url": "https://www.sportytrader.com/resultat-direct/fc-nordsjaelland-lyngby-bk-8520356/",
+     "title": "www.sportytrader.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T15:45:00Z",
+   "competition": "Eerste Divisie",
+   "country": "Países Bajos",
+   "home": "NAC Breda",
+   "away": "Volendam",
+   "homeOdds": 1.38,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.56,
+    "draw": 0.25,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Wincomparator: NAC 2º con 34 pts (10-4-3, +14 en 17 partidos); Volendam 9º con 22 pts (7-1-8 en 16).",
+    "NAC ganó 1-0 a Volendam el 21 feb 2026 en la Eredivisie.",
+    "Volendam perdió 1-2 contra Ajax B el 20 nov.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Otra fuente (Dailysports) pone a NAC 4º con 25 pts y a Volendam 7º con 22 pts; las tablas no coinciden.",
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/nac-breda-volendam-8534358/",
+     "title": "www.wincomparator.com"
+    },
+    {
+     "url": "https://www.fcupdate.nl/voetbalcompetities/nederland/keuken-kampioen-divisie/programma-uitslagen/2026-2027/nac-volendam-06-12",
+     "title": "www.fcupdate.nl"
+    },
+    {
+     "url": "https://dailysports.net/stat/football/fc-volendam-vs-nac-breda/",
+     "title": "dailysports.net"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T13:30:00Z",
+   "competition": "Eerste Divisie",
+   "country": "Países Bajos",
+   "home": "SC Heracles",
+   "away": "Emmen",
+   "homeOdds": 1.25,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Heracles llega con forma D-W-W-W-W y Emmen con L-L-L-L-W, según Footballpredictions.ai.",
+    "Forebet: Heracles ganó sus 6 partidos de local; en Sofascore, Heracles es 9º y Emmen 6º (dato posiblemente atrasado).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Las fuentes ponen este partido el viernes 4 de diciembre a las 19:00 UTC; tu captura dice domingo 05:30 (13:30 UTC). Se usó la captura, pero la fecha no coincide: revisa si ya se jugó.",
+    "Las cuotas implican más ventaja local que lo que muestran las tablas, que pueden estar atrasadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.forebet.com/en/football/matches/heracles-emmen-2492481",
+     "title": "www.forebet.com"
+    },
+    {
+     "url": "https://footballpredictions.ai/football-predictions/heracles-vs-emmen-predictions-tips-04-dec-2026/",
+     "title": "footballpredictions.ai"
+    },
+    {
+     "url": "https://www.sofascore.com/heracles-almelo-fc-emmen/pjbsCjb",
+     "title": "www.sofascore.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T18:30:00Z",
+   "competition": "3. Liga",
+   "country": "Alemania",
+   "home": "Alemannia Aachen",
+   "away": "TSV Havelse",
+   "homeOdds": 1.37,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.6,
+    "draw": 0.23,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Alemannia Aachen es el local en la jornada 16 de la 3. Liga.",
+    "No se encontró forma ni tabla actual confiable de ninguno de los dos equipos; la ventaja se basa en que juega de local y en la cuota.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Los sitios consultados ponen el partido el sábado 5 de diciembre (13:00 o 14:00 hora local); tu captura dice domingo 10:30 (18:30 UTC). Se usó la captura, pero la fecha no coincide.",
+    "Confianza baja: casi no hay datos actuales.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.t-online.de/sport/live-ticker/fussball/3-liga/sdc_fm-60352/aachen-tsv-havelse-3-liga-im-liveticker.html",
+     "title": "www.t-online.de"
+    },
+    {
+     "url": "https://www.voetbalwedden.net/wedstrijden/alemannia-aachen-tsv-havelse/voorbeschouwing",
+     "title": "www.voetbalwedden.net"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T19:45:00Z",
+   "competition": "Serie A",
+   "country": "Italia",
+   "home": "AC Milan",
+   "away": "Parma",
+   "homeOdds": 1.23,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.68,
+    "draw": 0.2,
+    "away": 0.12
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.15
+    },
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "AC Milan figura 1º y Parma 15º en Serie A, según TheScore.",
+    "Footballpredictions pronostica Milan 2-0.",
+    "Parma ganó 1-0 en el partido de Serie A de febrero de 2026 (22 feb).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se pudo verificar la lista de bajas con nombres y fecha.",
+    "Una fuente distinta pone a Milan 6º y Parma 13º; las tablas no coinciden.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://footballpredictions.com/footballpredictions/serieapredictions/milan-vs-parma-prediction-06-12-2026/",
+     "title": "footballpredictions.com"
+    },
+    {
+     "url": "https://www.thescore.com/seri/event/97711",
+     "title": "www.thescore.com"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/serie-a/ac-milan-vs-parma_game_264125.html",
+     "title": "www.sportsmole.co.uk"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T17:00:00Z",
+   "competition": "Serie A",
+   "country": "Italia",
+   "home": "Juventus",
+   "away": "Udinese Calcio",
+   "homeOdds": 1.44,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.62,
+    "draw": 0.24,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Juventus ganó los últimos antecedentes: 1-0 en Udinese (14 mar 2026), 2-0 en Coppa Italia (2 dic 2025) y 3-1 (29 oct 2025).",
+    "Footballpredictions pronostica Juventus 2-1.",
+    "Una fuente lista 6 bajas de Juventus (lesiones de rodilla, pie y pantorrilla) pero sin nombres.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Las posiciones (Juventus 10º, Udinese 19º) aparecen con récord 0-0-0, así que la tabla está atrasada.",
+    "No se pudo verificar la lista de bajas con nombres.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://footballpredictions.com/footballpredictions/serieapredictions/juventus-vs-udinese-prediction-06-12-2026/",
+     "title": "footballpredictions.com"
+    },
+    {
+     "url": "https://foot-africa.com/en/match/juventus-2-vs-udinese/",
+     "title": "foot-africa.com"
+    },
+    {
+     "url": "https://www.thescore.com/seri/event/97713",
+     "title": "www.thescore.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T15:30:00Z",
+   "competition": "Super League",
+   "country": "Grecia",
+   "home": "Panathinaikos",
+   "away": "Aris Thessaloniki",
+   "homeOdds": 1.35,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.58,
+    "draw": 0.24,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Panathinaikos ganó 6 de 6 en casa, con 18 goles a favor y 3 en contra, según Kickoff.",
+    "Foresportia: 44.8% local, 32.4% empate, 22.8% visita; Wincomparator: 54.2% local.",
+    "Cuotas de referencia citadas por Wincomparator: 1.35 / 4.50 / 7.50.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.kickoff.co.uk/greek-super-league-predictions-stats-odds/panathinaikos-vs-aris/",
+     "title": "www.kickoff.co.uk"
+    },
+    {
+     "url": "https://www.wincomparator.com/predictions/panathinaikos-athens-aris-thessaloniki-8657701/",
+     "title": "www.wincomparator.com"
+    },
+    {
+     "url": "https://www.foresportia.com/en/prediction/super-league-greece/panathinaikos-aris-thessalonikis-2026-12-06/",
+     "title": "www.foresportia.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T13:30:00Z",
+   "competition": "Eredivisie",
+   "country": "Países Bajos",
+   "home": "Ajax",
+   "away": "Utrecht",
+   "homeOdds": 1.35,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Ajax: forma W-W-D-W-D; de local, W-D-D-W-W.",
+    "Utrecht es 13º con 15 pts (4-3-7, 27-40) y forma W-L-L-L-D.",
+    "El último antecedente fue 1-1 el 24 mayo 2026 (play-off europeo).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontró la posición actual de Ajax ni bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://footballpredictions.com/footballpredictions/netherlands-eredivisie-predictions/ajax-vs-utrecht-prediction-06-12-2026/",
+     "title": "footballpredictions.com"
+    },
+    {
+     "url": "https://oddspedia.com/football/ajax-utrecht-70942",
+     "title": "oddspedia.com"
+    },
+    {
+     "url": "https://www.ziggo.nl/entertainment/sport/voetbal/eredivisie/ajax-fc-utrecht-06-12-2026",
+     "title": "www.ziggo.nl"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T16:00:00Z",
+   "competition": "Süper Lig",
+   "country": "Turquía",
+   "home": "Trabzonspor",
+   "away": "Corum FK",
+   "homeOdds": 1.39,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.6,
+    "draw": 0.22,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Kickoff: 59% local, 19% empate, 22% visita.",
+    "Trabzonspor ganó 3 de 3 antecedentes; viene de ganar 2-0 en Alanyaspor (8 nov) y 2-0 a Gaziantep (1 nov).",
+    "Corum perdió 0-5 con Fenerbahce el 8 nov, aunque antes ganó 3-1 en Erzurumspor.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "Las fuentes ponen la hora entre 16:00 y 18:00 UTC; se usó la captura (16:00 UTC).",
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.kickoff.co.uk/turkish-super-lig-predictions-stats-odds/trabzonspor-vs-corum-fk/",
+     "title": "www.kickoff.co.uk"
+    },
+    {
+     "url": "https://ratingbet.com/football/match/corum-fk-vs-trabzonspor/",
+     "title": "ratingbet.com"
+    },
+    {
+     "url": "https://www.wincomparator.com/predictions/trabzonspor-corum-belediyespor-8628416/",
+     "title": "www.wincomparator.com"
+    },
+    {
+     "url": "https://sportiko.ai/matches/109393-trabzonspor-vs-corum-fk",
+     "title": "sportiko.ai"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T13:00:00Z",
+   "competition": "Süper Lig",
+   "country": "Turquía",
+   "home": "Besiktas JK",
+   "away": "Samsunspor",
+   "homeOdds": 1.26,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.68,
+    "draw": 0.2,
+    "away": 0.12
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Samsunspor era 17º con 2 victorias en 11 partidos (diferencia -15, 7 pts) en la tabla consultada.",
+    "Besiktas juega de local en el Tüpraş Stadyumu.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "No se encontró la posición ni la forma actual de Besiktas.",
+    "No se pudieron verificar bajas con fecha y fuente.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://sportiko.ai/matches/109393-trabzonspor-vs-corum-fk",
+     "title": "sportiko.ai"
+    },
+    {
+     "url": "https://www.sporx.com/besiktas-samsunspor-maci-istatistik-5904828",
+     "title": "www.sporx.com"
+    }
+   ]
+  },
+  {
+   "kickoff": "2026-12-06T13:00:00Z",
+   "competition": "Süper Lig",
+   "country": "Turquía",
+   "home": "Genclerbirligi SK",
+   "away": "Eyupspor",
+   "homeOdds": 1.44,
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-04T22:15:00Z",
+   "probs": {
+    "home": 0.64,
+    "draw": 0.22,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "En la tabla consultada, Gençlerbirliği era 14º con 11 pts (3-2-6) y Eyüpspor 18º con 3 pts (1-0-10, diferencia -27).",
+    "Gençlerbirliği juega de local en el Eryaman Stadyumu.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "La tabla es de la jornada 11, puede estar atrasada.",
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://sportiko.ai/matches/109393-trabzonspor-vs-corum-fk",
+     "title": "sportiko.ai"
+    },
+    {
+     "url": "https://www.sporx.com/genclerbirligi-eyupspor-maci-canli-5904825",
+     "title": "www.sporx.com"
+    }
+   ]
+  }
+ ]
+}
