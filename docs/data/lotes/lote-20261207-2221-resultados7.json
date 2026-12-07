@@ -1,0 +1,244 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-07T22:17:17Z",
+ "matches": [],
+ "results": [
+  {
+   "id": "2026-12-07-al-qadsiah-al-shamal",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "16",
+     "team": "home"
+    },
+    {
+     "minute": "45+3",
+     "team": "home"
+    },
+    {
+     "minute": "46",
+     "team": "home"
+    },
+    {
+     "minute": "49",
+     "team": "away"
+    },
+    {
+     "minute": "60",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-al-hilal-al-ain",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "88",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-al-sadd-al-quwa-al-jawiya",
+   "score": {
+    "home": 6,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "7",
+     "team": "home"
+    },
+    {
+     "minute": "9",
+     "team": "home"
+    },
+    {
+     "minute": "37",
+     "team": "home"
+    },
+    {
+     "minute": "41",
+     "team": "home"
+    },
+    {
+     "minute": "43",
+     "team": "home"
+    },
+    {
+     "minute": "80",
+     "team": "home"
+    },
+    {
+     "minute": "25",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-sevilla-malaga",
+   "score": {
+    "home": 6,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "8",
+     "team": "home",
+     "player": "Vargas R."
+    },
+    {
+     "minute": "13",
+     "team": "away",
+     "player": "Salas K.",
+     "type": "og"
+    },
+    {
+     "minute": "30",
+     "team": "home",
+     "player": "Suazo G."
+    },
+    {
+     "minute": "50",
+     "team": "home",
+     "player": "Fofana Y."
+    },
+    {
+     "minute": "68",
+     "team": "home",
+     "player": "Vargas R."
+    },
+    {
+     "minute": "81",
+     "team": "home",
+     "player": "Fernandez P."
+    },
+    {
+     "minute": "85",
+     "team": "home",
+     "player": "Romero I."
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-07",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-07-ludogorets-razgrad-cherno-more",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "2",
+     "team": "home"
+    },
+    {
+     "minute": "16",
+     "team": "home"
+    },
+    {
+     "minute": "27",
+     "team": "home"
+    },
+    {
+     "minute": "39",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-zorya-lugansk-kudrivka",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "9",
+     "team": "home"
+    },
+    {
+     "minute": "88",
+     "team": "home"
+    },
+    {
+     "minute": "90+4",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-07",
+   "redCards": [
+    {
+     "minute": "8",
+     "team": "away",
+     "player": "Dumanyuk A.",
+     "type": "directa"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-rijeka-lokomotiva-zagreb",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "68",
+     "team": "home"
+    },
+    {
+     "minute": "72",
+     "team": "home"
+    },
+    {
+     "minute": "74",
+     "team": "away"
+    },
+    {
+     "minute": "90",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-viborg-s-nderjyske",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "11",
+     "team": "home"
+    },
+    {
+     "minute": "34",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-07"
+  }
+ ]
+}
