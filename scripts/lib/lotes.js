@@ -159,6 +159,15 @@ export function normalizeResult(raw, lotCreatedAt) {
     if (h + a > 0) problems.push(`${who}: los minutos de gol no coinciden con el marcador ${h}-${a}; se guardó el resultado sin minutos`);
     goals = [];
   }
+  // tarjetas rojas (opcional): [{minute, team:'home'|'away', player?, type?:'2a'|'directa'}]. Si el campo viene (aunque vacío) se considera registrado.
+  let redCards = [];
+  const redKnown = Array.isArray(raw.redCards);
+  for (const c of redKnown ? raw.redCards : []) {
+    const m = String(c && c.minute != null ? c.minute : '').replace(/['’′\s]/g, '');
+    if (!MIN_RE.test(m) || (c.team !== 'home' && c.team !== 'away')) { problems.push(`${who}: tarjeta roja inválida (minuto o equipo); se ignoró`); continue; }
+    redCards.push({ minute: m, team: c.team, player: str(c.player, 60) || null, type: ['2a', 'directa'].includes(c.type) ? c.type : null });
+  }
+  redCards.sort((x, y) => minuteVal(x.minute) - minuteVal(y.minute));
   // medio tiempo: el declarado en 'ht' ({home,away}) o, si no viene, el que sale de los minutos de gol (minuto base <= 45, incluye 45+x)
   let ht = null;
   const rh = raw.ht && typeof raw.ht === 'object' ? raw.ht : null;
@@ -171,7 +180,7 @@ export function normalizeResult(raw, lotCreatedAt) {
     ht = { home: first.filter((g) => g.team === 'home').length, away: first.filter((g) => g.team === 'away').length, from: 'goles' };
   }
   return {
-    result: { home: h, away: a, ht, goals, goalsKnown: h + a === 0 || goals.length > 0, source_url: url, source: url ? null : 'captura', source_date: isDate(raw.source_date) ? raw.source_date : null },
+    result: { home: h, away: a, ht, goals, goalsKnown: h + a === 0 || goals.length > 0, redCards, redCardsKnown: redKnown, source_url: url, source: url ? null : 'captura', source_date: isDate(raw.source_date) ? raw.source_date : null },
     problems,
   };
 }
