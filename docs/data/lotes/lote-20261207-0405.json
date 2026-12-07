@@ -1,0 +1,715 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-07T04:05:44Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-07T20:00:00Z",
+   "competition": "LaLiga",
+   "country": "España",
+   "home": "Sevilla",
+   "away": "Málaga",
+   "homeOdds": 1.46,
+   "probs": {
+    "home": 0.56,
+    "draw": 0.25,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Sevilla juega en casa (Ramón Sánchez-Pizjuán) el lunes 7 de dic a las 21:00 hora peninsular, equivalente a 20:00 UTC.",
+    "Elgoldigital dice que Sevilla llega con 4 días de descanso desde el partido de Copa del 3 de dic y que ninguno de los once previstos jugó ese partido.",
+    "Miguel Sierra (Sevilla) está lesionado de hombro y se estima su regreso a mediados de enero, según Asesorías Fantasy.",
+    "Solo encontré enfrentamientos de la temporada 2017/18 (Sevilla ganó 2-0 y 1-0); no los uso como referencia reciente.",
+    "Estimación propia; no se usaron cuotas. No encontré tabla ni forma reciente confiables con fecha."
+   ],
+   "warnings": [
+    "🔴 La fecha varía entre fuentes: LaLiga y Comuniate dicen domingo 6 dic 20:00; Elgoldigital y Gidstats dicen lunes 7 dic 20:00 UTC. Usé tu captura.",
+    "🔴 No pude verificar la tabla ni la forma reciente de ninguno de los dos equipos; las páginas se contradicen.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Miguel Sierra",
+     "status": "out",
+     "detail": "Luxación acromioclavicular de hombro derecho; regreso estimado mediados de enero",
+     "source_url": "https://asesoriasfantasy.com/?p=14182"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.elgoldigital.com/futbol/sevilla-fc/sevilla-malaga-posible-alineacion-garcia-plaza-laliga/",
+     "title": "elgoldigital.com"
+    },
+    {
+     "url": "https://asesoriasfantasy.com/?p=14182",
+     "title": "asesoriasfantasy.com"
+    },
+    {
+     "url": "https://gidstats.com/es/futbol/la-liga/2026-12-07-1570481-sevilla-malaga/",
+     "title": "gidstats.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-07T04:05:44Z"
+  },
+  {
+   "kickoff": "2026-12-07T17:00:00Z",
+   "competition": "Prva HNL",
+   "country": "Croacia",
+   "home": "Rijeka",
+   "away": "Lokomotiva Zagreb",
+   "homeOdds": 1.43,
+   "probs": {
+    "home": 0.55,
+    "draw": 0.26,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Foresportia (jornada 16) ubica a Rijeka 4º y a Lokomotiva 7º, con Elo de 1579 contra 1467.",
+    "Sportytrader lista a Rijeka perdiendo de visita: 0-1 en Osijek (28 nov), 1-3 en Istra (7 nov) y 1-2 en Dinamo Zagreb (27 oct).",
+    "El último duelo que encontré fue el 3 de mayo de 2026: Lokomotiva 0-3 Rijeka.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 La hora varía entre fuentes (Sportytrader 12:00; Foresportia lo pone el 5 dic). Usé tu captura.",
+    "🔴 La lista de resultados de Rijeka puede estar incompleta (faltan partidos entre el 7 y el 28 nov) y no pude ver la forma de Lokomotiva.",
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Osijek",
+      "score": "0-1",
+      "source_url": "https://www.sportytrader.com/resultat-direct/hnk-rijeka-lokomotiva-zagreb-8518664/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Istra 1961",
+      "score": "1-3",
+      "source_url": "https://www.sportytrader.com/resultat-direct/hnk-rijeka-lokomotiva-zagreb-8518664/",
+      "date": "2026-11-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Dinamo Zagreb",
+      "score": "1-2",
+      "source_url": "https://www.sportytrader.com/resultat-direct/hnk-rijeka-lokomotiva-zagreb-8518664/",
+      "date": "2026-10-27",
+      "venue": "A"
+     }
+    ],
+    "away": []
+   },
+   "h2h": [
+    {
+     "date": "2026-05-03",
+     "home": "Lokomotiva Zagreb",
+     "away": "Rijeka",
+     "score": "0-3",
+     "competition": "HNL",
+     "source_url": "https://www.sofascore.com/event/7836650/lineups/embed"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.sportytrader.com/resultat-direct/hnk-rijeka-lokomotiva-zagreb-8518664/",
+     "title": "sportytrader.com"
+    },
+    {
+     "url": "https://www.sofascore.com/event/7836650/lineups/embed",
+     "title": "sofascore.com"
+    },
+    {
+     "url": "https://www.foresportia.com/es/pronostico/croatia-hnl/hnk-rijeka-nk-lokomotiva-zagreb-2026-12-05/",
+     "title": "foresportia.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-07T04:05:44Z"
+  },
+  {
+   "kickoff": "2026-12-07T16:00:00Z",
+   "competition": "Parva Liga",
+   "country": "Bulgaria",
+   "home": "Ludogorets Razgrad",
+   "away": "Cherno More",
+   "homeOdds": 1.34,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.24,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Cherno More era 9º con 13 pts tras 14 jornadas (3 victorias, 4 empates, 7 derrotas; goles 14-22), según Sportiko.",
+    "Ludogorets empató 2-2 con CSKA 1948 en casa (7 nov), ganó 3-0 en Lokomotiv Plovdiv (31 oct) y perdió 0-2 en CSKA Sofia (26 oct).",
+    "Últimos duelos oficiales: Cherno More 2-3 Ludogorets (9 ago 2026) y Ludogorets 0-0 Cherno More (9 abr 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 La fecha varía entre fuentes: Starting11 dice sábado 5 dic y otras dicen lunes 7 dic a las 16:00 UTC. Usé tu captura.",
+    "🔴 No encontré la tabla actual de Ludogorets; la fila de su posición aparece sin nombre en la fuente.",
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "CSKA 1948",
+      "score": "2-2",
+      "source_url": "https://sportiko.ai/matches/118040-ludogorets-vs-cherno-more-varna",
+      "date": "2026-11-07",
+      "venue": "H"
+     },
+     {
+      "opponent": "Lokomotiv Plovdiv",
+      "score": "3-0",
+      "source_url": "https://sportiko.ai/matches/118040-ludogorets-vs-cherno-more-varna",
+      "date": "2026-10-31",
+      "venue": "A"
+     },
+     {
+      "opponent": "CSKA Sofia",
+      "score": "0-2",
+      "source_url": "https://footballpredictions.ai/football-predictions/ludogorets-vs-cherno-more-varna-predictions-tips-07-dec-2026/",
+      "date": "2026-10-26",
+      "venue": "A"
+     }
+    ],
+    "away": []
+   },
+   "h2h": [
+    {
+     "date": "2026-08-09",
+     "home": "Cherno More",
+     "away": "Ludogorets Razgrad",
+     "score": "2-3",
+     "competition": "Parva Liga",
+     "source_url": "https://ludogorets.com/en/news/?i=7610"
+    },
+    {
+     "date": "2026-04-09",
+     "home": "Ludogorets Razgrad",
+     "away": "Cherno More",
+     "score": "0-0",
+     "competition": "Parva Liga",
+     "source_url": "https://www.ludogorets.com/en/news/?c=4&i=7483"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://footballpredictions.ai/football-predictions/ludogorets-vs-cherno-more-varna-predictions-tips-07-dec-2026/",
+     "title": "footballpredictions.ai"
+    },
+    {
+     "url": "https://sportiko.ai/matches/118040-ludogorets-vs-cherno-more-varna",
+     "title": "sportiko.ai"
+    },
+    {
+     "url": "https://ludogorets.com/en/news/?i=7610",
+     "title": "ludogorets.com (9 ago 2026)"
+    },
+    {
+     "url": "https://www.ludogorets.com/en/news/?c=4&i=7483",
+     "title": "ludogorets.com (9 abr 2026)"
+    },
+    {
+     "url": "https://starting11.com/fixtures/ludogorets-vs-cherno-more-varna",
+     "title": "starting11.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-07T04:05:44Z"
+  },
+  {
+   "kickoff": "2026-12-07T18:00:00Z",
+   "competition": "Superliga",
+   "country": "Dinamarca",
+   "home": "Viborg",
+   "away": "Sønderjyske",
+   "homeOdds": 1.46,
+   "probs": {
+    "home": 0.54,
+    "draw": 0.25,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Kickoff.co.uk dice que Viborg es 3º tras 15 partidos y Sønderjyske 12º.",
+    "La misma fuente dice que Sønderjyske ha recibido 2 o más goles en 4 partidos seguidos de liga.",
+    "Los últimos duelos fueron parejos: 0-0 (7 ago 2026), 0-1 en Viborg (8 may 2026), 0-2 a favor de Viborg en Haderslev (12 abr 2026) y 2-2 (28 nov 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 No pude verificar los últimos resultados de Viborg con fechas y marcadores; solo la posición en tabla.",
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [
+    {
+     "date": "2026-08-07",
+     "home": "Sønderjyske",
+     "away": "Viborg",
+     "score": "0-0",
+     "competition": "Superliga",
+     "source_url": "https://www.footballwebpages.co.uk/match/2026-2027/danish-superliga/snderjyske/viborg/575634"
+    },
+    {
+     "date": "2026-05-08",
+     "home": "Viborg",
+     "away": "Sønderjyske",
+     "score": "0-1",
+     "competition": "Superliga",
+     "source_url": "https://starting11.com/fixtures/viborg-vs-sonderjyske"
+    },
+    {
+     "date": "2026-04-12",
+     "home": "Sønderjyske",
+     "away": "Viborg",
+     "score": "0-2",
+     "competition": "Superliga",
+     "source_url": "https://starting11.com/fixtures/viborg-vs-sonderjyske"
+    },
+    {
+     "date": "2025-11-28",
+     "home": "Sønderjyske",
+     "away": "Viborg",
+     "score": "2-2",
+     "competition": "Superliga",
+     "source_url": "https://starting11.com/fixtures/viborg-vs-sonderjyske"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.kickoff.co.uk/danish-superligaen-predictions-stats-odds/viborg-vs-sonderjyske/",
+     "title": "kickoff.co.uk"
+    },
+    {
+     "url": "https://starting11.com/fixtures/viborg-vs-sonderjyske",
+     "title": "starting11.com"
+    },
+    {
+     "url": "https://www.footballwebpages.co.uk/match/2026-2027/danish-superliga/snderjyske/viborg/575634",
+     "title": "footballwebpages.co.uk"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-07T04:05:44Z"
+  },
+  {
+   "kickoff": "2026-12-07T16:00:00Z",
+   "competition": "AFC Champions League Elite",
+   "country": "Arabia Saudita",
+   "home": "Al-Qadsiah",
+   "away": "Al Shamal",
+   "homeOdds": 1.34,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-0",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Es la jornada 6 de la fase de liga de la AFC Champions League Elite, en el Prince Mohammed Bin Fahd Stadium (Dammam).",
+    "Al-Qadsiah jugó contra Al-Nassr el 4 de dic por la liga saudí (resultado no encontrado) y tiene otro partido de liga 3 días después, por lo que Starting11 anticipa rotación.",
+    "Footballpredictions.ai marca la forma como G-G-G-G-E para Al-Qadsiah y G-E-G-E-G para Al Shamal, sin fechas ni marcadores.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Datos muy escasos: no pude verificar resultados recientes con fecha y marcador de ninguno de los dos equipos.",
+    "🔴 Posible rotación de titulares por el calendario; no hay alineaciones confirmadas.",
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://starting11.com/fixtures/al-qadisiyah-fc-vs-al-shamal",
+     "title": "starting11.com"
+    },
+    {
+     "url": "https://www.101greatgoals.com/?p=224989",
+     "title": "101greatgoals.com"
+    },
+    {
+     "url": "https://footballpredictions.ai/football-predictions/al-qadisiyah-fc-vs-al-shamal-predictions-tips-07-dec-2026/",
+     "title": "footballpredictions.ai"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-07T04:05:44Z"
+  },
+  {
+   "kickoff": "2026-12-07T18:15:00Z",
+   "competition": "AFC Champions League Elite",
+   "country": "Arabia Saudita",
+   "home": "Al-Hilal",
+   "away": "Al-Ain",
+   "homeOdds": 1.39,
+   "probs": {
+    "home": 0.64,
+    "draw": 0.21,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Al-Hilal era 1º en la liga saudí con 33 pts, 11 victorias y 1 derrota tras 12 partidos (Mixvale, 3 dic).",
+    "Ganó 3-1 en Al-Ettifaq (28 nov) y empató 2-2 con Neftchi Fargona en esta competición (23 nov).",
+    "En los últimos 13 duelos Al-Hilal ganó 7, hubo 2 empates y Al-Ain ganó 4 (Oddspedia). Los 3 últimos fueron partidos de muchos goles.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Starting11 avisa de rotación probable: Al-Hilal tiene partido de liga 3 días después. No hay alineaciones confirmadas.",
+    "🔴 No pude verificar la forma reciente de Al-Ain con fechas y marcadores.",
+    "No se encontraron bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Al-Ettifaq",
+      "score": "3-1",
+      "source_url": "https://www.mixvale.com.br/2026/12/03/al-hilal-vs-al-diriyah-league-leaders-host-ninth-placed-side/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Neftchi Fargona",
+      "score": "2-2",
+      "source_url": "https://www.mixvale.com.br/2026/12/03/al-hilal-vs-al-diriyah-league-leaders-host-ninth-placed-side/",
+      "date": "2026-11-23"
+     }
+    ],
+    "away": []
+   },
+   "h2h": [
+    {
+     "date": "2024-10-21",
+     "home": "Al-Ain",
+     "away": "Al-Hilal",
+     "score": "4-5",
+     "competition": "AFC Champions League Elite",
+     "source_url": "https://footballpredictions.ai/football-predictions/al-hilal-saudi-fc-vs-al-ain-predictions-tips-07-dec-2026/"
+    },
+    {
+     "date": "2024-04-23",
+     "home": "Al-Hilal",
+     "away": "Al-Ain",
+     "score": "2-1",
+     "competition": "AFC Champions League",
+     "source_url": "https://footballpredictions.ai/football-predictions/al-hilal-saudi-fc-vs-al-ain-predictions-tips-07-dec-2026/"
+    },
+    {
+     "date": "2024-04-17",
+     "home": "Al-Ain",
+     "away": "Al-Hilal",
+     "score": "4-2",
+     "competition": "AFC Champions League",
+     "source_url": "https://footballpredictions.ai/football-predictions/al-hilal-saudi-fc-vs-al-ain-predictions-tips-07-dec-2026/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.mixvale.com.br/2026/12/03/al-hilal-vs-al-diriyah-league-leaders-host-ninth-placed-side/",
+     "title": "mixvale.com.br"
+    },
+    {
+     "url": "https://footballpredictions.ai/football-predictions/al-hilal-saudi-fc-vs-al-ain-predictions-tips-07-dec-2026/",
+     "title": "footballpredictions.ai"
+    },
+    {
+     "url": "https://oddspedia.com/football/al-ain-al-hilal-riyadh-24286",
+     "title": "oddspedia.com"
+    },
+    {
+     "url": "https://starting11.com/fixtures/al-hilal-saudi-fc-vs-al-ain",
+     "title": "starting11.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-07T04:05:44Z"
+  },
+  {
+   "kickoff": "2026-12-07T18:15:00Z",
+   "competition": "AFC Champions League Elite",
+   "country": "Catar",
+   "home": "Al-Sadd",
+   "away": "Al Quwa Al Jawiya",
+   "homeOdds": 1.4,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Es la jornada 6 de la fase de liga de la AFC Champions League Elite, en el Jassim Bin Hamad Stadium (Doha).",
+    "The Stats Zone dice que Al Quwa Al Jawiya (Irak) empató 0-0 con Zakho en su liga, está en la mitad baja de esa tabla y ha ganado un par de partidos en esta competición.",
+    "No encontré la forma ni la posición actuales de Al-Sadd con fecha y fuente.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Datos muy escasos: no pude verificar resultados recientes con fecha y marcador de ninguno de los dos equipos.",
+    "No se encontraron bajas ni alineaciones confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.thestatszone.com/al-sadd-vs-al-quwa-al-jawiya-preview-prediction-2026-27-afc-champions-league-elite-league-stage-243887",
+     "title": "thestatszone.com"
+    },
+    {
+     "url": "https://sportscafe.in/football/live/international/afc-champions-league/sad-vs-al-quwa-al-jawiya-6728066/match-details",
+     "title": "sportscafe.in"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-07T04:05:44Z"
+  },
+  {
+   "kickoff": "2026-12-07T11:00:00Z",
+   "competition": "Premier League",
+   "country": "Ucrania",
+   "home": "Zorya Lugansk",
+   "away": "Kudrivka",
+   "homeOdds": 1.46,
+   "probs": {
+    "home": 0.52,
+    "draw": 0.28,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Sport.ua tiene la previa de Zorya–Kudrivka con fecha 7 de dic de 2026.",
+    "Zorya ganó 3-1 en Left Bank (12 oct), empató 0-0 en Shakhtar (24 oct) y 1-1 con Kryvbas en Copa (29 oct).",
+    "Sport.ua reporta solo 2 duelos recientes entre ambos en tiempo reglamentario: 1 victoria de Zorya y 1 empate.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 La fecha varía entre fuentes: Sport.ua dice 7 dic y Sporx dice sábado 5 dic. En Ucrania hay partidos movidos por alertas aéreas. Usé tu captura.",
+    "🔴 No encontré la forma ni las bajas de Kudrivka con fecha y fuente.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Left Bank",
+      "score": "3-1",
+      "source_url": "https://sport.ua/online/108540-zarya-lnz-2026-11-08",
+      "date": "2026-10-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Shakhtar Donetsk",
+      "score": "0-0",
+      "source_url": "https://sport.ua/online/108540-zarya-lnz-2026-11-08",
+      "date": "2026-10-24",
+      "venue": "A"
+     },
+     {
+      "opponent": "Kryvbas",
+      "score": "1-1",
+      "source_url": "https://sport.ua/online/108883-krivbass-kudrovka-2026-11-21",
+      "date": "2026-10-29",
+      "venue": "H"
+     }
+    ],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://sport.ua/online/108540-zarya-lnz-2026-11-08",
+     "title": "sport.ua (Zorya–LNZ)"
+    },
+    {
+     "url": "https://sport.ua/online/108883-krivbass-kudrovka-2026-11-21",
+     "title": "sport.ua (Kryvbas–Kudrivka)"
+    },
+    {
+     "url": "https://sport.ua/online/109651-zarya-kudrovka-2026-12-07",
+     "title": "sport.ua (Zorya–Kudrivka)"
+    },
+    {
+     "url": "https://sport.ua/uk/amp/news/912174-veres-kudrivka-prognoz-i-anons-na-match-chempionatu-ukraini",
+     "title": "sport.ua (Veres–Kudrivka)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-07T04:05:44Z"
+  }
+ ]
+}
