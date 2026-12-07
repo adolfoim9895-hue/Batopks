@@ -1,0 +1,785 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-07T04:25:44Z",
+ "results": [
+  {
+   "id": "2026-12-05-karpaty-lviv-obolon-kiev",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "42",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-fc-polissya-epicentr-dunaivtsi",
+   "score": {
+    "home": 6,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "3",
+     "team": "home"
+    },
+    {
+     "minute": "13",
+     "team": "home"
+    },
+    {
+     "minute": "18",
+     "team": "home"
+    },
+    {
+     "minute": "28",
+     "team": "home"
+    },
+    {
+     "minute": "45",
+     "team": "home"
+    },
+    {
+     "minute": "86",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-middlesbrough-derby",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "3",
+     "team": "away"
+    },
+    {
+     "minute": "88",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-torpedo-moscow-fc-chelyabinsk",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "45+1",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-pfk-sochi-leningradets",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "57",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-fc-nizhny-novgorod-fk-kamaz-naberezhnye",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "22",
+     "team": "home"
+    },
+    {
+     "minute": "36",
+     "team": "home"
+    },
+    {
+     "minute": "45+1",
+     "team": "home"
+    },
+    {
+     "minute": "66",
+     "team": "home"
+    },
+    {
+     "minute": "81",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-modena-arezzo",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "21",
+     "team": "home"
+    },
+    {
+     "minute": "58",
+     "team": "home"
+    },
+    {
+     "minute": "72",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-bayer-leverkusen-borussia-monchengladbach",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "4",
+     "team": "away"
+    },
+    {
+     "minute": "80",
+     "team": "home"
+    },
+    {
+     "minute": "89",
+     "team": "home"
+    },
+    {
+     "minute": "90+6",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-bournemouth-hull-city",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "29",
+     "team": "away"
+    },
+    {
+     "minute": "67",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-leeds-ipswich",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "4",
+     "team": "home"
+    },
+    {
+     "minute": "68",
+     "team": "away"
+    },
+    {
+     "minute": "90+1",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-estrella-roja-fk-zeleznicar-pancevo",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "17",
+     "team": "home"
+    },
+    {
+     "minute": "25",
+     "team": "home"
+    },
+    {
+     "minute": "75",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-al-sharjah-khor-fakkan",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "25",
+     "team": "home"
+    },
+    {
+     "minute": "43",
+     "team": "home"
+    },
+    {
+     "minute": "84",
+     "team": "away"
+    },
+    {
+     "minute": "90+5",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-mamelodi-sundowns-polokwane-city",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "7",
+     "team": "home"
+    },
+    {
+     "minute": "8",
+     "team": "home"
+    },
+    {
+     "minute": "87",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-apoel-nicosia-olympiakos-nicosia",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "38",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-lille-osc-auxerre",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "11",
+     "team": "away"
+    },
+    {
+     "minute": "67",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-ac-sparta-prague-mlada-boleslav",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "14",
+     "team": "away"
+    },
+    {
+     "minute": "23",
+     "team": "home"
+    },
+    {
+     "minute": "45+3",
+     "team": "home"
+    },
+    {
+     "minute": "54",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-as-monaco-angers",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "6",
+     "team": "away"
+    },
+    {
+     "minute": "25",
+     "team": "home"
+    },
+    {
+     "minute": "89",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-lens-le-havre",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "10",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-05-paris-fc-le-mans",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [],
+   "source": "captura",
+   "source_date": "2026-12-05",
+   "ht": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-05-napoli-lecce",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "10",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-05"
+  },
+  {
+   "id": "2026-12-06-midtjylland-silkeborg",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "9",
+     "team": "away"
+    },
+    {
+     "minute": "17",
+     "team": "home"
+    },
+    {
+     "minute": "23",
+     "team": "home"
+    },
+    {
+     "minute": "28",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-fc-nordsjaelland-lyngby",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [],
+   "source": "captura",
+   "source_date": "2026-12-06",
+   "ht": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-06-besiktas-jk-samsunspor",
+   "score": {
+    "home": 6,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "19",
+     "team": "home"
+    },
+    {
+     "minute": "53",
+     "team": "away"
+    },
+    {
+     "minute": "70",
+     "team": "home"
+    },
+    {
+     "minute": "73",
+     "team": "home"
+    },
+    {
+     "minute": "76",
+     "team": "away"
+    },
+    {
+     "minute": "83",
+     "team": "home"
+    },
+    {
+     "minute": "88",
+     "team": "home"
+    },
+    {
+     "minute": "90+1",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-genclerbirligi-sk-eyupspor",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [],
+   "source": "captura",
+   "source_date": "2026-12-06",
+   "ht": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-06-sc-heracles-emmen",
+   "score": {
+    "home": 7,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "16",
+     "team": "home"
+    },
+    {
+     "minute": "24",
+     "team": "home"
+    },
+    {
+     "minute": "27",
+     "team": "home"
+    },
+    {
+     "minute": "36",
+     "team": "home"
+    },
+    {
+     "minute": "59",
+     "team": "home"
+    },
+    {
+     "minute": "68",
+     "team": "home"
+    },
+    {
+     "minute": "71",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-ajax-utrecht",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "39",
+     "team": "home"
+    },
+    {
+     "minute": "45",
+     "team": "home"
+    },
+    {
+     "minute": "66",
+     "team": "home"
+    },
+    {
+     "minute": "78",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-st-gallen-grasshoppers",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "19",
+     "team": "home"
+    },
+    {
+     "minute": "38",
+     "team": "home"
+    },
+    {
+     "minute": "45+1",
+     "team": "home"
+    },
+    {
+     "minute": "76",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-panathinaikos-aris-thessaloniki",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "42",
+     "team": "home"
+    },
+    {
+     "minute": "72",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-nac-breda-volendam",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "56",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-vojvodina-novi-sad-novi-pazar",
+   "score": {
+    "home": 2,
+    "away": 3
+   },
+   "goals": [
+    {
+     "minute": "2",
+     "team": "away"
+    },
+    {
+     "minute": "17",
+     "team": "home"
+    },
+    {
+     "minute": "63",
+     "team": "away"
+    },
+    {
+     "minute": "71",
+     "team": "home"
+    },
+    {
+     "minute": "90+2",
+     "team": "away"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-trabzonspor-corum-fk",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "10",
+     "team": "home"
+    },
+    {
+     "minute": "24",
+     "team": "home"
+    },
+    {
+     "minute": "90+1",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-juventus-udinese-calcio",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "17",
+     "team": "home"
+    },
+    {
+     "minute": "51",
+     "team": "home"
+    },
+    {
+     "minute": "77",
+     "team": "home"
+    },
+    {
+     "minute": "80",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-alemannia-aachen-tsv-havelse",
+   "score": {
+    "home": 5,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "5",
+     "team": "home"
+    },
+    {
+     "minute": "29",
+     "team": "away"
+    },
+    {
+     "minute": "46",
+     "team": "home"
+    },
+    {
+     "minute": "61",
+     "team": "home"
+    },
+    {
+     "minute": "63",
+     "team": "home"
+    },
+    {
+     "minute": "75",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  },
+  {
+   "id": "2026-12-06-ac-milan-parma",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "83",
+     "team": "home"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-06"
+  }
+ ]
+}
