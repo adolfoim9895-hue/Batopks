@@ -184,6 +184,21 @@ test('Excel: .xlsx válido (zip con CRC correcto) con fecha, torneo, equipos, cu
   if (process.env.XLSX_OUT) writeFileSync(process.env.XLSX_OUT, bytes);
 });
 
+test('Excel: tarjetas rojas (registradas, ninguna y sin dato)', () => {
+  const RLX = loadRLX();
+  const lotA = lot('a.json', { createdAt: '2026-12-03T18:05:00Z', matches: [sampleMatch()] });
+  const res = clone(guide.ejemplo_lote_resultados);
+  res.results[0].redCards = [{ minute: '44', team: 'away', player: 'Jugador B', type: '2a' }];
+  const m = buildFromLotes([lotA, lot('r.json', res)], Date.parse('2026-12-06T00:00:00Z')).months['2026-12'];
+  const rows = RLX.matchesToRows(m, 'America/Tijuana');
+  assert.equal(rows[0][22], 'Tarjetas rojas local'); assert.equal(rows[0][23], 'Tarjetas rojas visita');
+  assert.equal(rows[1][22], 'Ninguna'); assert.equal(rows[1][23], "Jugador B 44' (2.ª amarilla)");
+  const res2 = clone(guide.ejemplo_lote_resultados);
+  const m2 = buildFromLotes([lotA, lot('r.json', res2)], Date.parse('2026-12-06T00:00:00Z')).months['2026-12'];
+  const rows2 = RLX.matchesToRows(m2, 'America/Tijuana');
+  assert.equal(rows2[1][22], ''); assert.equal(rows2[1][23], ''); // sin dato registrado: celda vacía
+});
+
 test('la app no contiene claves ni llamadas a APIs externas', () => {
   for (const f of ['../docs/app.js', '../docs/index.html', '../docs/xlsx.js']) {
     const t = readFileSync(new URL(f, import.meta.url), 'utf8');
