@@ -75,8 +75,8 @@
   }
 
   var HEAD = ['Fecha', 'Hora', 'Torneo', 'País', 'Local', 'Visita', 'Cuota local (antes del partido)', '% Local', '% Empate', '% Visita', 'Pronóstico', 'Marcador probable',
-    'Marcador final (90 min)', 'Marcador medio tiempo', 'Goles local (minutos)', 'Goles visita (minutos)', 'Secuencia de goles', 'Resultado real', 'Acierto', 'Estado', 'Analizado (UTC)', 'Origen del análisis'];
-  var WIDTHS = [12, 7, 26, 14, 22, 22, 16, 9, 9, 9, 18, 12, 14, 14, 22, 22, 34, 14, 9, 20, 18, 22];
+    'Marcador final (90 min)', 'Marcador medio tiempo', 'Goles local (minutos)', 'Goles visita (minutos)', 'Secuencia de goles', 'Resultado real', 'Acierto', 'Estado', 'Analizado (UTC)', 'Origen del análisis', 'Tarjetas rojas local', 'Tarjetas rojas visita'];
+  var WIDTHS = [12, 7, 26, 14, 22, 22, 16, 9, 9, 9, 18, 12, 14, 14, 22, 22, 34, 14, 9, 20, 18, 22, 24, 24];
 
   function matchesToRows(matches, tz) {
     var d = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' });
@@ -87,6 +87,7 @@
       var pick = !ok ? '' : m.favorite === 'home' ? 'Local' : m.favorite === 'away' ? 'Visita' : 'Empate';
       var real = r ? (r.home > r.away ? 'Local' : r.home < r.away ? 'Visita' : 'Empate') : '';
       var gl = function (team) { return r ? r.goals.filter(function (g) { return g.team === team; }).map(function (g) { return g.minute + "'" + (g.type === 'pen' ? ' (p)' : g.type === 'og' ? ' (e.p.c.)' : ''); }).join(', ') : ''; };
+      var rc = function (team) { if (!r || !r.redCardsKnown) return ''; var l = (r.redCards || []).filter(function (c) { return c.team === team; }); return l.length ? l.map(function (c) { return (c.player ? c.player + ' ' : '') + c.minute + "'" + (c.type === '2a' ? ' (2.ª amarilla)' : c.type === 'directa' ? ' (directa)' : ''); }).join(', ') : 'Ninguna'; };
       var seq = '';
       if (r && r.goals.length) { var h = 0, a = 0; seq = r.goals.map(function (g) { if (g.team === 'home') h++; else a++; return h + '-' + a + ' (' + g.minute + "')"; }).join(' · '); }
       var estado = !ok ? 'DATOS INSUFICIENTES' : r ? 'Jugado' : (Date.now() > Date.parse(m.kickoff) ? 'Esperando resultado' : 'Próximo');
@@ -98,6 +99,7 @@
         r ? r.home + '-' + r.away : '', r && r.ht ? r.ht.home + '-' + r.ht.away : '', gl('home'), gl('away'), seq, real,
         m.hit === true ? 'SÍ' : m.hit === false ? 'NO' : '', estado, (m.analyzedAt || '').slice(0, 16).replace('T', ' '),
         m.origin && m.origin !== 'claude' ? (m.origin === 'chatgpt' ? 'ChatGPT (sin fuentes)' : m.origin === 'claude-parcial' ? 'Claude (fuentes parciales)' : m.origin) : 'Claude (con fuentes)',
+        rc('home'), rc('away'),
       ]);
     });
     return rows;
