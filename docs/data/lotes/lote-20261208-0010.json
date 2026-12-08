@@ -1,0 +1,345 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-08T00:10:13Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-08T11:30:00Z",
+   "competition": "Serie B",
+   "country": "Italia",
+   "home": "Benevento",
+   "away": "Padova",
+   "homeOdds": 1.48,
+   "probs": {
+    "home": 0.46,
+    "draw": 0.28,
+    "away": 0.26
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "0-0",
+     "p": 0.08
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Benevento viene de perder 1-2 en Juve Stabia (5 dic) y 0-3 en Palermo (28 nov); antes ganó 5-0 en casa a Empoli (24 nov).",
+    "Padova no ha ganado en sus últimos 4 que encontré: 1-1 con Vicenza (5 dic), 0-3 en Modena (29 nov), 1-2 con Sampdoria (25 nov) y 1-1 en Arezzo (22 nov).",
+    "Benevento juega en casa (Ciro Vigorito); las fuentes coinciden en las 11:30 UTC (12:30 hora italiana).",
+    "Los únicos duelos previos que encontré son de 2018 y 2019 (1 victoria de Benevento y 1 empate), muy viejos para pesar.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Ambos equipos vienen de rachas malas y el local perdió sus dos últimos de visita; un empate o derrota local es muy posible.",
+    "🔴 No encontré bajas ni sanciones confirmadas de ninguno de los dos equipos, ni alineaciones.",
+    "Algunas páginas ponen la hora a las 20:00; usé las 11:30 UTC que coinciden con tu captura.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Juve Stabia",
+      "score": "1-2",
+      "source_url": "https://www.kickoff.co.uk/italian-serie-b-predictions-stats-odds/benevento-vs-calcio-padova/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Palermo",
+      "score": "0-3",
+      "source_url": "https://www.aiscore.com/team-arezzo/5xvkjoijelix793",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Empoli",
+      "score": "5-0",
+      "source_url": "https://www.tuttomercatoweb.com/serie-b/serie-b-finali-benevento-cesena-5-poker-palermo-venete-2297221",
+      "date": "2026-11-24",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sampdoria",
+      "score": "1-3",
+      "source_url": "https://www.kickoff.co.uk/italian-serie-b-predictions-stats-odds/benevento-vs-calcio-padova/",
+      "date": "2026-11-21",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Vicenza",
+      "score": "1-1",
+      "source_url": "https://www.kickoff.co.uk/italian-serie-b-predictions-stats-odds/benevento-vs-calcio-padova/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Modena",
+      "score": "0-3",
+      "source_url": "https://www.kickoff.co.uk/italian-serie-b-predictions-stats-odds/benevento-vs-calcio-padova/",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sampdoria",
+      "score": "1-2",
+      "source_url": "https://www.kickoff.co.uk/italian-serie-b-predictions-stats-odds/benevento-vs-calcio-padova/",
+      "date": "2026-11-25",
+      "venue": "H"
+     },
+     {
+      "opponent": "Arezzo",
+      "score": "1-1",
+      "source_url": "https://www.kickoff.co.uk/italian-serie-b-predictions-stats-odds/benevento-vs-calcio-padova/",
+      "date": "2026-11-22",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2019-05-05",
+     "home": "Benevento",
+     "away": "Padova",
+     "score": "3-3",
+     "competition": "Serie B",
+     "source_url": "https://starting11.com/fixtures/padova-vs-benevento"
+    },
+    {
+     "date": "2018-12-27",
+     "home": "Padova",
+     "away": "Benevento",
+     "score": "0-1",
+     "competition": "Serie B",
+     "source_url": "https://starting11.com/fixtures/padova-vs-benevento"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.kickoff.co.uk/italian-serie-b-predictions-stats-odds/benevento-vs-calcio-padova/",
+     "title": "kickoff.co.uk"
+    },
+    {
+     "url": "https://www.tuttomercatoweb.com/serie-b/serie-b-finali-benevento-cesena-5-poker-palermo-venete-2297221",
+     "title": "tuttomercatoweb.com"
+    },
+    {
+     "url": "https://www.aiscore.com/team-arezzo/5xvkjoijelix793",
+     "title": "aiscore.com"
+    },
+    {
+     "url": "https://www.betexplorer.com/football/team/benevento/rZhSxrse/",
+     "title": "betexplorer.com"
+    },
+    {
+     "url": "https://www.virgilio.it/sport/prossime-partite-calendario-padova/",
+     "title": "virgilio.it"
+    },
+    {
+     "url": "https://www.eurosport.it/calcio/squadre/padova-1/squadra.shtml",
+     "title": "eurosport.it"
+    },
+    {
+     "url": "https://starting11.com/fixtures/padova-vs-benevento",
+     "title": "starting11.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-08T00:10:13Z"
+  },
+  {
+   "kickoff": "2026-12-08T20:00:00Z",
+   "competition": "Championship",
+   "country": "Inglaterra",
+   "home": "Birmingham City",
+   "away": "Watford",
+   "homeOdds": 1.48,
+   "probs": {
+    "home": 0.55,
+    "draw": 0.25,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "0-0",
+     "p": 0.07
+    }
+   ],
+   "reasoning": [
+    "Watford suma 4 victorias, 4 empates y 11 derrotas en 19 jornadas (14 goles a favor, 30 en contra); Birmingham lleva 9-5-5, según Voetbalwedden.",
+    "Watford de visitante: 0 victorias, 2 empates y 7 derrotas, con 4 goles a favor y 18 en contra (Wikipedia, al 5 dic).",
+    "Watford no gana en sus últimos 5: perdió 1-2 con Millwall (5 dic), empató 0-0 en Derby, perdió 0-1 con Blackburn y 0-4 en Sheffield United.",
+    "Birmingham viene de perder 1-2 en Charlton (5 dic) y 2-4 con Bolton en casa (28 nov); ganó 2-0 en Burnley (25 nov).",
+    "En los últimos 5 duelos que listan, Watford ganó 4 (incluido 3-0 el 1 ene 2026); Birmingham ganó 2-1 en casa el 1 dic 2025.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Birmingham perdió 3 de sus últimos 4 partidos y encajó 4 goles en casa con Bolton; el favoritismo local no es tan sólido como sugiere la tabla.",
+    "🔴 No encontré bajas ni sanciones confirmadas de ninguno de los dos equipos, ni alineaciones.",
+    "Las páginas ponen la hora a las 19:45 o 20:00 GMT; usé las 20:00 UTC de tu captura.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Charlton Athletic",
+      "score": "1-2",
+      "source_url": "https://statz.ai/team/birmingham-city",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Bolton Wanderers",
+      "score": "2-4",
+      "source_url": "https://statz.ai/team/birmingham-city",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Burnley",
+      "score": "2-0",
+      "source_url": "https://statz.ai/team/birmingham-city",
+      "date": "2026-11-25",
+      "venue": "A"
+     },
+     {
+      "opponent": "Stoke City",
+      "score": "0-1",
+      "source_url": "https://statz.ai/team/birmingham-city",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Swansea City",
+      "score": "2-1",
+      "source_url": "https://statz.ai/team/birmingham-city",
+      "date": "2026-11-07",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Millwall",
+      "score": "1-2",
+      "source_url": "https://statz.ai/team/watford",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Derby County",
+      "score": "0-0",
+      "source_url": "https://statz.ai/team/watford",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Blackburn Rovers",
+      "score": "0-1",
+      "source_url": "https://statz.ai/team/watford",
+      "date": "2026-11-25",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sheffield United",
+      "score": "0-4",
+      "source_url": "https://statz.ai/team/watford",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Middlesbrough",
+      "score": "0-0",
+      "source_url": "https://statz.ai/team/watford",
+      "date": "2026-11-07",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-01-01",
+     "home": "Watford",
+     "away": "Birmingham City",
+     "score": "3-0",
+     "competition": "Championship",
+     "source_url": "https://www.voetbalwedden.net/wedstrijden/birmingham-city-watford/voorbeschouwing"
+    },
+    {
+     "date": "2025-12-01",
+     "home": "Birmingham City",
+     "away": "Watford",
+     "score": "2-1",
+     "competition": "Championship",
+     "source_url": "https://www.voetbalwedden.net/wedstrijden/birmingham-city-watford/voorbeschouwing"
+    },
+    {
+     "date": "2024-03-16",
+     "home": "Birmingham City",
+     "away": "Watford",
+     "score": "0-1",
+     "competition": "Championship",
+     "source_url": "https://www.voetbalwedden.net/wedstrijden/birmingham-city-watford/voorbeschouwing"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://statz.ai/team/birmingham-city",
+     "title": "statz.ai (Birmingham)"
+    },
+    {
+     "url": "https://statz.ai/team/watford",
+     "title": "statz.ai (Watford)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Watford_F.C._season",
+     "title": "wikipedia.org (Watford 2026-27)"
+    },
+    {
+     "url": "https://www.voetbalwedden.net/wedstrijden/birmingham-city-watford/voorbeschouwing",
+     "title": "voetbalwedden.net"
+    },
+    {
+     "url": "https://www.skysports.com/football/charlton-athletic-vs-birmingham-city/report/560718",
+     "title": "skysports.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-08T00:10:13Z"
+  }
+ ]
+}
