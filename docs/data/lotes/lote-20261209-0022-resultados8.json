@@ -1,0 +1,7 @@
+{"schema":2,"createdAt":"2026-12-09T00:22:47Z","results":[
+{"id":"2026-12-08-benevento-padova","score":{"home":3,"away":1},"ht":{"home":1,"away":1},
+ "goals":[{"minute":"27","team":"away","player":"Di Mariano"},{"minute":"41","team":"home","player":"Okereke"},{"minute":"52","team":"home","player":"Okereke"},{"minute":"70","team":"home","player":"Verdi"}],
+ "redCards":[],"source":"captura","source_date":"2026-12-08"},
+{"id":"2026-12-08-birmingham-city-watford","score":{"home":3,"away":3},"ht":{"home":2,"away":0},
+ "goals":[{"minute":"5","team":"home","player":"Priske"},{"minute":"42","team":"home","player":"Bird"},{"minute":"53","team":"away","player":"Bravo"},{"minute":"62","team":"away","player":"Kayembe"},{"minute":"71","team":"home","player":"Millar"},{"minute":"79","team":"away","player":"Kjerrumgaard"}],
+ "redCards":[],"source":"captura","source_date":"2026-12-08"}]}
