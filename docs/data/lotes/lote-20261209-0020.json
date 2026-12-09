@@ -1,0 +1,775 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-09T00:20:55Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-10T17:45:00Z",
+   "competition": "UEFA Europa League (jornada 6)",
+   "country": "Europa",
+   "home": "AZ Alkmaar",
+   "away": "Sturm Graz",
+   "homeOdds": 1.42,
+   "probs": {
+    "home": 0.55,
+    "draw": 0.24,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.06
+    }
+   ],
+   "reasoning": [
+    "AZ perdió 1-2 en casa con PSV (6 dic) y empató 1-1 con Zwolle (29 nov); ESPN lo muestra con 8 victorias, 3 empates y 4 derrotas (27 puntos) en la Eredivisie.",
+    "Sturm Graz ganó 1-0 a Austria Wien el 6 dic, su primer triunfo tras ocho partidos oficiales sin ganar, en el debut del entrenador interino Witamwas.",
+    "Antes de eso Sturm perdió 1-2 con WSG Tirol (29 nov), 0-1 en Altach (22 nov) y 3-4 con Salzburg (8 nov).",
+    "Es la jornada 6 de la fase de liga de la Europa League y AZ juega en casa a las 17:45 UTC (18:45 hora de Austria).",
+    "No encontré cara a cara reciente entre ambos.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Sturm cambió de entrenador esta semana y rompió su racha negativa; puede salir con más energía de lo que muestra su forma previa.",
+    "🔴 No encontré bajas, sanciones ni alineaciones confirmadas de ninguno de los dos equipos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "PSV Eindhoven",
+      "score": "1-2",
+      "source_url": "https://www.espn.ph/football/match/_/gameId/401875527/psv-eindhoven-az-alkmaar",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "PEC Zwolle",
+      "score": "1-1",
+      "source_url": "https://www.aiscore.com/team-az-alkmaar/yzrkn6iwpyhnqle",
+      "date": "2026-11-29"
+     },
+     {
+      "opponent": "Juventus",
+      "score": "1-2",
+      "source_url": "https://www.aiscore.com/zht/team-az/yzrkn6iwpyhnqle",
+      "date": "2026-11-05",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Austria Wien",
+      "score": "1-0",
+      "source_url": "https://www.derstandard.at/story/3000000352881/sturm-graz-beendet-niederlagenserie-mit-heimsieg-gegen-die-austria",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "WSG Tirol",
+      "score": "1-2",
+      "source_url": "https://sksturm.at/en",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Altach",
+      "score": "0-1",
+      "source_url": "https://www.bundesliga.at/de/team/sk-puntigamer-sturm-graz/6505/spielplan",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Red Bull Salzburg",
+      "score": "3-4",
+      "source_url": "https://www.bundesliga.at/de/team/sk-puntigamer-sturm-graz/6505/spielplan",
+      "date": "2026-11-08",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.espn.ph/football/match/_/gameId/401875527/psv-eindhoven-az-alkmaar",
+     "title": "espn.ph (AZ-PSV)"
+    },
+    {
+     "url": "https://www.aiscore.com/team-az-alkmaar/yzrkn6iwpyhnqle",
+     "title": "aiscore.com (AZ)"
+    },
+    {
+     "url": "https://www.aiscore.com/zht/team-az/yzrkn6iwpyhnqle",
+     "title": "aiscore.com (AZ-Juventus)"
+    },
+    {
+     "url": "https://www.fotmob.com/teams/10229",
+     "title": "fotmob.com (AZ)"
+    },
+    {
+     "url": "https://www.derstandard.at/story/3000000352881/sturm-graz-beendet-niederlagenserie-mit-heimsieg-gegen-die-austria",
+     "title": "derstandard.at"
+    },
+    {
+     "url": "https://sksturm.at/en",
+     "title": "sksturm.at"
+    },
+    {
+     "url": "https://www.bundesliga.at/de/team/sk-puntigamer-sturm-graz/6505/spielplan",
+     "title": "bundesliga.at"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-09T00:20:55Z"
+  },
+  {
+   "kickoff": "2026-12-10T20:00:00Z",
+   "competition": "UEFA Europa League (jornada 6)",
+   "country": "Europa",
+   "home": "Bournemouth",
+   "away": "Viktoria Plzeň",
+   "homeOdds": 1.24,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.23,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Bournemouth lidera la fase de liga de la Europa League con 15 puntos de 5 victorias; Plzeň es 19.º con 6 puntos.",
+    "Bournemouth perdió 0-2 en casa con Hull el 5 dic, que cortó una racha de 12 partidos sin perder, y empató 0-0 con Brighton el 2 dic.",
+    "Bafodé Diakité está suspendido tras la roja en Vigo (26 nov); una fuente dice que Bournemouth tiene nueve jugadores fuera y Plzeň dos.",
+    "Plzeň venció 4-0 a Benfica (26 nov) y 1-0 en Lillestrøm (5 nov); perdió 0-3 en Zlín por la copa (2 dic) y ganó 3-2 a Teplice (6 dic).",
+    "No encontré cara a cara reciente.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Bournemouth llega con muchas bajas (nueve según una fuente) y sin Diakité; Plzeň ganó sus dos últimos partidos de Europa League.",
+    "🔴 La lista de bajas viene de vistas previas y no detalla el motivo de cada una.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Hull City",
+      "score": "0-2",
+      "source_url": "https://www.espn.co.uk/football/report/_/gameId/401879216",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Brighton",
+      "score": "0-0",
+      "source_url": "https://www.espn.com/soccer/report/_/gameId/401879223",
+      "date": "2026-12-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Celta Vigo",
+      "score": "2-1",
+      "source_url": "https://www.winonbetonline.com/bournemouth-perfect-europa-league-record/",
+      "date": "2026-11-26",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Teplice",
+      "score": "3-2",
+      "source_url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/482907/online-zbrojovka-hraje-v-liberci-artis-proti-sigme-slovacko-hosti-jablonec.html",
+      "date": "2026-12-06"
+     },
+     {
+      "opponent": "Zlín (copa)",
+      "score": "0-3",
+      "source_url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/482937/online-plzen-teplice-domaci-chteji-napravit-vybuch-v-poharu-bude-opet-prestrelka.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Benfica",
+      "score": "4-0",
+      "source_url": "https://thesportsencounter.com/2026/11/26/europa-league-bournemouth-milan-plzen-benfica-comebacks/",
+      "date": "2026-11-26"
+     },
+     {
+      "opponent": "Sparta Praga",
+      "score": "1-1",
+      "source_url": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/viktoria-plzen-sparta-praha-1095815/",
+      "date": "2026-11-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Lillestrøm",
+      "score": "1-0",
+      "source_url": "https://www.eurofotbal.cz/kluby/cesko/viktoria-plzen/zapasy/",
+      "date": "2026-11-05",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Alex Tóth",
+     "status": "out",
+     "detail": "Listado como baja en la vista previa; no detalla el motivo",
+     "source_url": "https://www.whoscored.com/matches/2029653/preview/europe-europa-league-2026-2027-bournemouth-viktoria-plzen"
+    },
+    {
+     "team": "home",
+     "player": "Juanlu Sánchez",
+     "status": "out",
+     "detail": "Listado como baja en la vista previa; no detalla el motivo",
+     "source_url": "https://www.whoscored.com/matches/2029653/preview/europe-europa-league-2026-2027-bournemouth-viktoria-plzen"
+    },
+    {
+     "team": "home",
+     "player": "Julián Araujo",
+     "status": "out",
+     "detail": "Listado como baja en la vista previa; no detalla el motivo",
+     "source_url": "https://www.whoscored.com/matches/2029653/preview/europe-europa-league-2026-2027-bournemouth-viktoria-plzen"
+    }
+   ],
+   "suspensions": [
+    {
+     "team": "home",
+     "player": "Bafodé Diakité",
+     "status": "out",
+     "detail": "Suspendido tras expulsión directa en Celta Vigo-Bournemouth (26 nov)",
+     "source_url": "https://www.whoscored.com/matches/2029653/preview/europe-europa-league-2026-2027-bournemouth-viktoria-plzen"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.espn.co.uk/football/report/_/gameId/401879216",
+     "title": "espn.co.uk (Bournemouth-Hull)"
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879223",
+     "title": "espn.com (Bournemouth-Brighton)"
+    },
+    {
+     "url": "https://www.winonbetonline.com/bournemouth-perfect-europa-league-record/",
+     "title": "winonbetonline.com"
+    },
+    {
+     "url": "https://theplayoffs.news/en/afc-bournemouth-vs-viktoria-plzen-prediction-europa-league/",
+     "title": "theplayoffs.news"
+    },
+    {
+     "url": "https://footballwhispers.com/blog/bournemouth-vs-viktoria-plzen-prediction-10-12-2026/",
+     "title": "footballwhispers.com"
+    },
+    {
+     "url": "https://www.whoscored.com/matches/2029653/preview/europe-europa-league-2026-2027-bournemouth-viktoria-plzen",
+     "title": "whoscored.com"
+    },
+    {
+     "url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/482907/online-zbrojovka-hraje-v-liberci-artis-proti-sigme-slovacko-hosti-jablonec.html",
+     "title": "isport.blesk.cz (Chance Liga 17)"
+    },
+    {
+     "url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/482937/online-plzen-teplice-domaci-chteji-napravit-vybuch-v-poharu-bude-opet-prestrelka.html",
+     "title": "isport.blesk.cz (Plzeň-Teplice)"
+    },
+    {
+     "url": "https://www.eurofotbal.cz/kluby/cesko/viktoria-plzen/zapasy/",
+     "title": "eurofotbal.cz"
+    },
+    {
+     "url": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/viktoria-plzen-sparta-praha-1095815/",
+     "title": "eurofotbal.cz (Plzeň-Sparta)"
+    },
+    {
+     "url": "https://thesportsencounter.com/2026/11/26/europa-league-bournemouth-milan-plzen-benfica-comebacks/",
+     "title": "thesportsencounter.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-09T00:20:55Z"
+  },
+  {
+   "kickoff": "2026-12-10T17:45:00Z",
+   "competition": "UEFA Conference League (jornada 6)",
+   "country": "Europa",
+   "home": "Trabzonspor",
+   "away": "Jablonec",
+   "homeOdds": 1.47,
+   "probs": {
+    "home": 0.55,
+    "draw": 0.25,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "0-0",
+     "p": 0.07
+    }
+   ],
+   "reasoning": [
+    "Trabzonspor ganó 1-0 en Göztepe (30 nov), 2-1 en CSKA Sofia (26 nov, Conference) y 1-0 a Eyüpspor (22 nov); perdió 0-1 en casa con Friburgo (5 nov).",
+    "Jablonec ganó 2-1 en Slovácko (5 dic) y 1-0 a Pardubice (29 nov), y empató 0-0 con Mladá Boleslav (8 nov); es 7.º de la Chance Liga con 27 puntos.",
+    "En esta Conference League Jablonec empató 0-0 con Brighton (22 oct) y perdió 2-3 en Friburgo (15 oct).",
+    "Mi lista de Trabzonspor llega hasta el 30 nov, que es la fecha de actualización de la página.",
+    "No encontré cara a cara reciente ni bajas confirmadas.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Puede faltar algún partido de Trabzonspor de comienzos de diciembre: la fuente se actualizó el 30 nov.",
+    "🔴 No encontré bajas, sanciones ni alineaciones confirmadas; la lista de lesionados de Trabzonspor que vi es de octubre y no la usé.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Göztepe",
+      "score": "1-0",
+      "source_url": "https://statz.ai/team/trabzonspor/goals",
+      "date": "2026-11-30",
+      "venue": "A"
+     },
+     {
+      "opponent": "CSKA Sofia",
+      "score": "2-1",
+      "source_url": "https://statz.ai/team/trabzonspor/goals",
+      "date": "2026-11-26",
+      "venue": "A"
+     },
+     {
+      "opponent": "Eyüpspor",
+      "score": "1-0",
+      "source_url": "https://statz.ai/team/trabzonspor/goals",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Alanyaspor",
+      "score": "2-0",
+      "source_url": "https://statz.ai/team/trabzonspor/goals",
+      "date": "2026-11-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "SC Freiburg",
+      "score": "0-1",
+      "source_url": "https://statz.ai/team/trabzonspor/goals",
+      "date": "2026-11-05",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Slovácko",
+      "score": "2-1",
+      "source_url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/482907/online-zbrojovka-hraje-v-liberci-artis-proti-sigme-slovacko-hosti-jablonec.html",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Pardubice",
+      "score": "1-0",
+      "source_url": "https://fotbalovetipy.cz/zapas/fk-jablonec-pardubice-2026-11-29/",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Mladá Boleslav",
+      "score": "0-0",
+      "source_url": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/fk-jablonec-fk-mlada-boleslav-1095811/",
+      "date": "2026-11-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Brighton",
+      "score": "0-0",
+      "source_url": "https://statz.ai/team/jablonec/goals",
+      "date": "2026-10-22",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://statz.ai/team/trabzonspor/goals",
+     "title": "statz.ai (Trabzonspor)"
+    },
+    {
+     "url": "https://statz.ai/team/jablonec/goals",
+     "title": "statz.ai (Jablonec)"
+    },
+    {
+     "url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/482907/online-zbrojovka-hraje-v-liberci-artis-proti-sigme-slovacko-hosti-jablonec.html",
+     "title": "isport.blesk.cz"
+    },
+    {
+     "url": "https://fotbalovetipy.cz/zapas/fk-jablonec-pardubice-2026-11-29/",
+     "title": "fotbalovetipy.cz"
+    },
+    {
+     "url": "https://www.eurofotbal.cz/chance-liga/2026-2027/reportaz/fk-jablonec-fk-mlada-boleslav-1095811/",
+     "title": "eurofotbal.cz"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-09T00:20:55Z"
+  },
+  {
+   "kickoff": "2026-12-10T20:00:00Z",
+   "competition": "UEFA Conference League (jornada 6)",
+   "country": "Europa",
+   "home": "Hearts",
+   "away": "Borac Banja Luka",
+   "homeOdds": 1.46,
+   "probs": {
+    "home": 0.53,
+    "draw": 0.25,
+    "away": 0.22
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.06
+    }
+   ],
+   "reasoning": [
+    "Hearts ganó 5-0 en St Mirren (5 dic) y 4-1 a Aberdeen (2 dic); son cuatro triunfos seguidos en la liga escocesa y es 3.º.",
+    "En la Conference League Hearts perdió 2-3 en casa con Monaco (26 nov); también aparece una derrota 1-3 con Thun, sin fecha confirmada.",
+    "Borac ganó 1-0 a Široki Brijeg (6 dic), empató 1-1 en Zrinjski (2 dic), ganó 3-2 a Sarajevo (29 nov) y perdió 2-3 con Atalanta en Banja Luka (26 nov).",
+    "Borac era 2.º de la liga bosnia con 37 puntos tras 14 partidos, según una página del 3 dic.",
+    "No encontré cara a cara reciente ni bajas confirmadas.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Borac llega en buen momento en su liga y casi remonta a Atalanta; el empate o la sorpresa visitante no son remotos.",
+    "🔴 No encontré bajas, sanciones ni alineaciones confirmadas de ninguno de los dos equipos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "St Mirren",
+      "score": "5-0",
+      "source_url": "https://www.heartsfc.co.uk/blogs/news/match-report-st-mirren-0-5-hearts",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Aberdeen",
+      "score": "4-1",
+      "source_url": "https://www.heartsfc.co.uk/blogs/news/match-report-hearts-4-1-aberdeen",
+      "date": "2026-12-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Monaco",
+      "score": "2-3",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915811/as-monaco-heart-of-midlothian",
+      "date": "2026-11-26",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Široki Brijeg",
+      "score": "1-0",
+      "source_url": "https://www.futbol24.com/team/Bosnia/Borac-Banja-Luka",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Zrinjski Mostar",
+      "score": "1-1",
+      "source_url": "https://www.fotmob.com/teams/10116/overview/borac-banja-luka",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "FK Sarajevo",
+      "score": "3-2",
+      "source_url": "https://www.futbol24.com/team/Bosnia/Borac-Banja-Luka",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Atalanta",
+      "score": "2-3",
+      "source_url": "https://www.futbol24.com/team/Bosnia/Borac-Banja-Luka",
+      "date": "2026-11-26",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.heartsfc.co.uk/blogs/news/match-report-st-mirren-0-5-hearts",
+     "title": "heartsfc.co.uk (St Mirren)"
+    },
+    {
+     "url": "https://www.heartsfc.co.uk/blogs/news/match-report-hearts-4-1-aberdeen",
+     "title": "heartsfc.co.uk (Aberdeen)"
+    },
+    {
+     "url": "https://www.skysports.com/football/st-mirren-vs-hearts/report/558434",
+     "title": "skysports.com"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401915811/as-monaco-heart-of-midlothian",
+     "title": "espn.com (Hearts-Monaco)"
+    },
+    {
+     "url": "https://www.futbol24.com/team/Bosnia/Borac-Banja-Luka",
+     "title": "futbol24.com (Borac)"
+    },
+    {
+     "url": "https://www.fotmob.com/teams/10116/overview/borac-banja-luka",
+     "title": "fotmob.com (Borac)"
+    },
+    {
+     "url": "https://www.telefootball.net/SG/Zrinjski-FK-Borac-Banja-Luka-2026-12-03-687266.html",
+     "title": "telefootball.net"
+    },
+    {
+     "url": "https://www.uefa.com/uefaconferenceleague/",
+     "title": "uefa.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-09T00:20:55Z"
+  },
+  {
+   "kickoff": "2026-12-10T20:00:00Z",
+   "competition": "UEFA Conference League (jornada 6)",
+   "country": "Europa",
+   "home": "Brighton",
+   "away": "AS Monaco",
+   "homeOdds": 1.48,
+   "probs": {
+    "home": 0.43,
+    "draw": 0.28,
+    "away": 0.29
+   },
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "0-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-2",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Brighton lleva cuatro partidos de liga sin ganar ni marcar: 0-0 en Forest (5 dic), 0-0 en Bournemouth (2 dic) y 0-2 en Hull (22 nov).",
+    "En la Conference League Brighton ganó 4-0 a Craiova (26 nov) y no ha concedido goles en seis partidos del torneo, según Vavel.",
+    "Monaco ganó 2-1 a Angers (5 dic), 3-2 en Hearts (26 nov) y 2-0 a Nordsjælland (5 nov); empató 1-1 en Le Mans (8 nov).",
+    "Monaco ganó sus cuatro partidos de Conference League (12 puntos) y es 3.º en la Ligue 1 tras vencer a Angers.",
+    "No encontré cara a cara reciente ni bajas confirmadas.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Monaco llega con pleno de victorias en Conference y en buen momento; Brighton atraviesa una sequía de goles en la liga.",
+    "🔴 No encontré bajas, sanciones ni alineaciones confirmadas de ninguno de los dos equipos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Nottingham Forest",
+      "score": "0-0",
+      "source_url": "https://www.espn.co.uk/football/match/_/gameId/401878747",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Bournemouth",
+      "score": "0-0",
+      "source_url": "https://www.espn.com/soccer/report/_/gameId/401879223",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Universitatea Craiova",
+      "score": "4-0",
+      "source_url": "https://www.espn.com/soccer/report/_/gameId/401915814",
+      "date": "2026-11-26",
+      "venue": "H"
+     },
+     {
+      "opponent": "Hull City",
+      "score": "0-2",
+      "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Brighton_%26_Hove_Albion_F.C._season",
+      "date": "2026-11-22",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Angers",
+      "score": "2-1",
+      "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-as-monaco-angers-sco-monaco-arrache-la-victoire-et-monte-sur-le-podium-548083.html",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Hearts",
+      "score": "3-2",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401915811/as-monaco-heart-of-midlothian",
+      "date": "2026-11-26",
+      "venue": "A"
+     },
+     {
+      "opponent": "Le Mans",
+      "score": "1-1",
+      "source_url": "https://www.aiscore.com/zht/team-nice/0m2q15i35nfm76x",
+      "date": "2026-11-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Nordsjælland",
+      "score": "2-0",
+      "source_url": "https://www.nigfooty.com/2026/11/monaco-maintain-perfect-conference.html",
+      "date": "2026-11-05",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401878747",
+     "title": "espn.co.uk (Forest-Brighton)"
+    },
+    {
+     "url": "https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/8973032358761543232",
+     "title": "skysports.com"
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879223",
+     "title": "espn.com (Bournemouth-Brighton)"
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401915814",
+     "title": "espn.com (Brighton-Craiova)"
+    },
+    {
+     "url": "https://www.vavel.com/en/football/2026/11/26/brighton-hove-albion/1280893-brighton-rout-romanian-champions-for-conference-league-statement.html",
+     "title": "vavel.com"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Brighton_%26_Hove_Albion_F.C._season",
+     "title": "wikipedia.org (Brighton 2026-27)"
+    },
+    {
+     "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-as-monaco-angers-sco-monaco-arrache-la-victoire-et-monte-sur-le-podium-548083.html",
+     "title": "madeinfoot.ouest-france.fr"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401915811/as-monaco-heart-of-midlothian",
+     "title": "espn.com (Hearts-Monaco)"
+    },
+    {
+     "url": "https://www.aiscore.com/zht/team-nice/0m2q15i35nfm76x",
+     "title": "aiscore.com (Monaco)"
+    },
+    {
+     "url": "https://www.nigfooty.com/2026/11/monaco-maintain-perfect-conference.html",
+     "title": "nigfooty.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-09T00:20:55Z"
+  }
+ ]
+}
