@@ -1,0 +1,555 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-10T02:59:29Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-11T19:00:00Z",
+   "competition": "Eerste Divisie (Keuken Kampioen Divisie)",
+   "country": "Países Bajos",
+   "home": "SC Heracles",
+   "away": "Volendam",
+   "homeOdds": 1.3,
+   "probs": {
+    "home": 0.67,
+    "draw": 0.19,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "3-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Heracles lidera la Eerste Divisie con 45 puntos en 18 partidos (14 victorias, 3 empates, 1 derrota, diferencia +38); Volendam es 8.º con 25 puntos en 17 (8 victorias, 8 derrotas).",
+    "Heracles ganó 7-0 a Emmen (6 dic), empató 4-4 en Jong Ajax (27 nov), ganó 2-1 a Jong PSV (20 nov) y 2-1 en Dordrecht (14 nov) y 5-1 a Roda (6 nov).",
+    "Volendam ganó 1-0 en NAC Breda (6 dic), pero perdió 1-2 con Jong Ajax (20 nov), 1-3 en Roda (14 nov) y 1-2 con De Graafschap (30 oct).",
+    "Los últimos dos cruces fueron en la Eredivisie: Heracles 0-2 Volendam (26 abr 2026) y Volendam 3-0 Heracles (25 oct 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Tabla y resultados salen de una sola página (wincomparator) que no marca la temporada; las fechas sí corresponden a 2026-27.",
+    "🔴 No encontré bajas, sanciones ni alineaciones confirmadas de ninguno de los dos equipos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Emmen",
+      "score": "7-0",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Jong Ajax",
+      "score": "4-4",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Jong PSV",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-11-20",
+      "venue": "H"
+     },
+     {
+      "opponent": "Dordrecht",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-11-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "Roda JC",
+      "score": "5-1",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-11-06",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "NAC Breda",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Jong Ajax",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-11-20",
+      "venue": "H"
+     },
+     {
+      "opponent": "Roda JC",
+      "score": "1-3",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-11-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "Helmond Sport",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-11-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "De Graafschap",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+      "date": "2026-10-30",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-04-26",
+     "home": "Heracles",
+     "away": "Volendam",
+     "score": "0-2",
+     "competition": "Eredivisie",
+     "source_url": "https://www.fcupdate.nl/voetbalcompetities/nederland/keuken-kampioen-divisie/programma-uitslagen/2026-2027/heracles-almelo-volendam-11-12"
+    },
+    {
+     "date": "2025-10-25",
+     "home": "Volendam",
+     "away": "Heracles",
+     "score": "3-0",
+     "competition": "Eredivisie",
+     "source_url": "https://www.fcupdate.nl/voetbalcompetities/nederland/keuken-kampioen-divisie/programma-uitslagen/2026-2027/heracles-almelo-volendam-11-12"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/heracles-volendam-8534363/",
+     "title": "wincomparator.com (Heracles-Volendam)"
+    },
+    {
+     "url": "https://www.fcupdate.nl/voetbalcompetities/nederland/keuken-kampioen-divisie/programma-uitslagen/2026-2027/heracles-almelo-volendam-11-12",
+     "title": "fcupdate.nl (Heracles-Volendam)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-10T02:59:29Z"
+  },
+  {
+   "kickoff": "2026-12-11T18:00:00Z",
+   "competition": "Superliga de Rumania",
+   "country": "Rumania",
+   "home": "FC Universitatea Cluj",
+   "away": "CFR Cluj",
+   "homeOdds": 1.43,
+   "probs": {
+    "home": 0.47,
+    "draw": 0.28,
+    "away": 0.25
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-1",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    },
+    {
+     "score": "0-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "U Cluj ganó 4-1 en Botoșani (6 dic) tras caer 0-1 en casa con Sepsi (27 nov); antes ganó 3-2 en Farul (20 nov), empató 0-0 en Csikszereda (7 nov) y ganó 1-0 a FCSB (2 nov).",
+    "U Cluj era 5.º con 29 puntos tras 17 partidos, antes de golear a Botoșani.",
+    "CFR Cluj perdió 0-1 en casa con Rapid (5 dic), empató 0-0 en Voluntari (28 nov), ganó 3-2 a Oțelul (21 nov) y empató 0-0 con Craiova (8 nov); es 9.º con 23 puntos en 18 partidos.",
+    "Último cruce de liga: CFR 3-2 U Cluj (7 feb 2026); antes CFR 1-0 (25 abr 2026) y U Cluj 2-1 (16 mar 2026). El 8 oct 2026 U Cluj ganó 3-1 en Gruia.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Es un derbi: los clásicos de Cluj suelen salir parejos y con goles; U Cluj perdió su último partido en casa (0-1 con Sepsi).",
+    "🔴 CFR tiene lesionados: Șfaiț y Păun podrían perderse los partidos de 2026 y el portero Vâlceanu es duda (fuente del 28 nov).",
+    "🔴 No encontré alineaciones ni bajas confirmadas de U Cluj.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Botoșani",
+      "score": "4-1",
+      "source_url": "https://lpf.ro/statistici/3730",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sepsi OSK",
+      "score": "0-1",
+      "source_url": "https://lpf.ro/statistici/3722",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Farul Constanța",
+      "score": "3-2",
+      "source_url": "https://www.sportytrader.com/resultat-direct/fc-botosani-universitatea-cluj-8580110/",
+      "date": "2026-11-20",
+      "venue": "A"
+     },
+     {
+      "opponent": "Csikszereda",
+      "score": "0-0",
+      "source_url": "https://www.sportytrader.com/resultat-direct/fc-botosani-universitatea-cluj-8580110/",
+      "date": "2026-11-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "FCSB",
+      "score": "1-0",
+      "source_url": "https://www.sportytrader.com/resultat-direct/fc-botosani-universitatea-cluj-8580110/",
+      "date": "2026-11-02",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Rapid București",
+      "score": "0-1",
+      "source_url": "https://www.sport.ro/liga-1/cum-arata-clasamentul-superligii-dupa-ce-rapid-a-invins-o-in-gruia-pe-cfr-cluj.html",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Voluntari",
+      "score": "0-0",
+      "source_url": "https://www.flashscore.ro/stiri/fotbal-superliga-atacul-cfr-ului-a-inghetat-la-voluntari-remiza-alba-pentru-echipa-lui-sumudica/CIxfW1FU/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Oțelul Galați",
+      "score": "3-2",
+      "source_url": "https://oddspedia.com/football/cfr-cluj-otelul-galati-100033",
+      "date": "2026-11-21",
+      "venue": "H"
+     },
+     {
+      "opponent": "Universitatea Craiova",
+      "score": "0-0",
+      "source_url": "https://www.flashscore.ro/stiri/fotbal-superliga-cfr-cluj-scapa-neinvinsa-univ-craiova-nu-a-gasit-poarta-si-pleaca-din-gruia-cu-un-punct/WfiysBHG/",
+      "date": "2026-11-08",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-10-08",
+     "home": "CFR Cluj",
+     "away": "FC Universitatea Cluj",
+     "score": "1-3",
+     "competition": "Superliga",
+     "source_url": "https://www.flashscore.ro/stiri/fotbal-superliga-cfr-cluj-scapa-neinvinsa-univ-craiova-nu-a-gasit-poarta-si-pleaca-din-gruia-cu-un-punct/WfiysBHG/"
+    },
+    {
+     "date": "2026-04-25",
+     "home": "CFR Cluj",
+     "away": "FC Universitatea Cluj",
+     "score": "1-0",
+     "competition": "Superliga",
+     "source_url": "https://lpf.ro/statistici/3476"
+    },
+    {
+     "date": "2026-03-16",
+     "home": "FC Universitatea Cluj",
+     "away": "CFR Cluj",
+     "score": "2-1",
+     "competition": "Superliga",
+     "source_url": "https://lpf.ro/statistici/3476"
+    },
+    {
+     "date": "2026-02-07",
+     "home": "CFR Cluj",
+     "away": "FC Universitatea Cluj",
+     "score": "3-2",
+     "competition": "Superliga",
+     "source_url": "https://lpf.ro/statistici/3476"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Alexandru Sfait",
+     "status": "doubtful",
+     "detail": "Lesionado; riesgo de perderse los partidos que quedan de 2026",
+     "source_url": "https://www.flashscore.ro/stiri/fotbal-superliga-atacul-cfr-ului-a-inghetat-la-voluntari-remiza-alba-pentru-echipa-lui-sumudica/CIxfW1FU/"
+    },
+    {
+     "team": "away",
+     "player": "Adrian Păun",
+     "status": "doubtful",
+     "detail": "Lesionado; riesgo de perderse los partidos que quedan de 2026",
+     "source_url": "https://www.flashscore.ro/stiri/fotbal-superliga-atacul-cfr-ului-a-inghetat-la-voluntari-remiza-alba-pentru-echipa-lui-sumudica/CIxfW1FU/"
+    },
+    {
+     "team": "away",
+     "player": "Octavian Vâlceanu",
+     "status": "doubtful",
+     "detail": "Portero; lesión en el calentamiento antes del partido del 21 nov",
+     "source_url": "https://www.flashscore.ro/stiri/fotbal-superliga-atacul-cfr-ului-a-inghetat-la-voluntari-remiza-alba-pentru-echipa-lui-sumudica/CIxfW1FU/"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://lpf.ro/statistici/3730",
+     "title": "lpf.ro (Botoșani-U Cluj)"
+    },
+    {
+     "url": "https://lpf.ro/statistici/3722",
+     "title": "lpf.ro (U Cluj-Sepsi)"
+    },
+    {
+     "url": "https://www.sportytrader.com/resultat-direct/fc-botosani-universitatea-cluj-8580110/",
+     "title": "sportytrader.com (U Cluj)"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/romanian-superliga/botosani-vs-universitatea-cluj_game_263931.html",
+     "title": "sportsmole.co.uk (Botoșani-U Cluj)"
+    },
+    {
+     "url": "https://www.sport.ro/liga-1/cum-arata-clasamentul-superligii-dupa-ce-rapid-a-invins-o-in-gruia-pe-cfr-cluj.html",
+     "title": "sport.ro (etapa 18)"
+    },
+    {
+     "url": "https://oddspedia.com/football/cfr-cluj-otelul-galati-100033",
+     "title": "oddspedia.com (CFR-Oțelul)"
+    },
+    {
+     "url": "https://www.flashscore.ro/stiri/fotbal-superliga-atacul-cfr-ului-a-inghetat-la-voluntari-remiza-alba-pentru-echipa-lui-sumudica/CIxfW1FU/",
+     "title": "flashscore.ro (Voluntari-CFR)"
+    },
+    {
+     "url": "https://www.flashscore.ro/stiri/fotbal-superliga-cfr-cluj-scapa-neinvinsa-univ-craiova-nu-a-gasit-poarta-si-pleaca-din-gruia-cu-un-punct/WfiysBHG/",
+     "title": "flashscore.ro (CFR-Craiova)"
+    },
+    {
+     "url": "https://lpf.ro/statistici/3476",
+     "title": "lpf.ro (cruces CFR-U Cluj)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-10T02:59:29Z"
+  },
+  {
+   "kickoff": "2026-12-11T11:40:00Z",
+   "competition": "Saudi Pro League (jornada 15)",
+   "country": "Arabia Saudita",
+   "home": "Al-Qadsiah",
+   "away": "Al Fateh SC",
+   "homeOdds": 1.24,
+   "probs": {
+    "home": 0.7,
+    "draw": 0.19,
+    "away": 0.11
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "3-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Al-Qadsiah ganó 3-2 a Al Shamal en la Champions League Elite (7 dic), perdió 0-1 en Al-Nassr (4 dic), ganó 2-0 a Al-Fayha (27 nov) y 5-1 en Shabab Al-Ahli (24 nov).",
+    "Una página lo da con 4 victorias y 1 derrota en sus últimos 5 partidos, con 16 goles a favor y 4 en contra.",
+    "Al Fateh perdió 1-3 en Al-Fayha (5 dic), ganó 1-0 a Al Riyadh (26 nov) y perdió 0-2 con Al Hilal (31 oct).",
+    "Al Fateh era 16.º con 9 puntos en 13 partidos (2 victorias, 3 empates, 8 derrotas) antes de la jornada 14.",
+    "Cruces recientes: Al-Qadsiah 1-1 Al Fateh (7 feb 2026), Al Fateh 0-1 Al-Qadsiah (27 sep 2025), 1-1 (1 feb 2025) y Al-Qadsiah 3-0 (23 ago 2024).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Al-Qadsiah juega mucho: Champions Elite el 7 dic y Nassr el 4 dic; una fuente lista otro partido el 10 dic (vs Al Khaleej) que no pude confirmar. Posible rotación.",
+    "🔴 No encontré bajas, sanciones ni alineaciones confirmadas de ninguno de los dos equipos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Al Shamal (Champions Elite)",
+      "score": "3-2",
+      "source_url": "https://www.ysscores.com/en/news/14116511/al-qadsiah-edge-al-shamal-3-2-in-afc-champions-league-elite",
+      "date": "2026-12-07",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Nassr",
+      "score": "0-1",
+      "source_url": "https://101greatgoals.com/match-reports/al-nassr-1-0-al-qadsiah-ronaldo-report-result-goals/",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Fayha",
+      "score": "2-0",
+      "source_url": "https://foot-africa.com/en/match/al-fateh-vs-al-qadasiya/",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Shabab Al-Ahli (Champions Elite)",
+      "score": "5-1",
+      "source_url": "https://foot-africa.com/en/match/al-fateh-vs-al-qadasiya/",
+      "date": "2026-11-24",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Al-Fayha",
+      "score": "1-3",
+      "source_url": "https://www.ysscores.com/en/news/14114349/al-fayha-turn-the-tables-on-al-fateh-with-a-three-goal-win-in-the-saudi-pro-league",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al Riyadh",
+      "score": "1-0",
+      "source_url": "https://foot-africa.com/en/match/al-fateh-vs-al-kholood/",
+      "date": "2026-11-26",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al Hilal",
+      "score": "0-2",
+      "source_url": "https://foot-africa.com/en/match/al-fateh-vs-al-kholood/",
+      "date": "2026-10-31",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-02-07",
+     "home": "Al-Qadsiah",
+     "away": "Al Fateh SC",
+     "score": "1-1",
+     "competition": "Saudi Pro League",
+     "source_url": "https://starting11.com/es/fixtures/al-qadisiyah-fc-vs-al-fateh"
+    },
+    {
+     "date": "2025-09-27",
+     "home": "Al Fateh SC",
+     "away": "Al-Qadsiah",
+     "score": "0-1",
+     "competition": "Saudi Pro League",
+     "source_url": "https://starting11.com/es/fixtures/al-qadisiyah-fc-vs-al-fateh"
+    },
+    {
+     "date": "2025-02-01",
+     "home": "Al Fateh SC",
+     "away": "Al-Qadsiah",
+     "score": "1-1",
+     "competition": "Saudi Pro League",
+     "source_url": "https://starting11.com/es/fixtures/al-qadisiyah-fc-vs-al-fateh"
+    },
+    {
+     "date": "2024-08-23",
+     "home": "Al-Qadsiah",
+     "away": "Al Fateh SC",
+     "score": "3-0",
+     "competition": "Saudi Pro League",
+     "source_url": "https://starting11.com/es/fixtures/al-qadisiyah-fc-vs-al-fateh"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.ysscores.com/en/news/14116511/al-qadsiah-edge-al-shamal-3-2-in-afc-champions-league-elite",
+     "title": "ysscores.com (Al-Qadsiah-Al Shamal)"
+    },
+    {
+     "url": "https://101greatgoals.com/match-reports/al-nassr-1-0-al-qadsiah-ronaldo-report-result-goals/",
+     "title": "101greatgoals.com (Al Nassr-Al Qadsiah)"
+    },
+    {
+     "url": "https://www.101greatgoals.com/?p=225191",
+     "title": "101greatgoals.com (tabla y calendario)"
+    },
+    {
+     "url": "https://worldsoccertalk.com/amp/news/al-nassr-vs-al-qadsiah-lineups-for-the-2026-27-saudi-pro-league-match",
+     "title": "worldsoccertalk.com"
+    },
+    {
+     "url": "https://foot-africa.com/en/match/al-fateh-vs-al-qadasiya/",
+     "title": "foot-africa.com (Al Qadsiah)"
+    },
+    {
+     "url": "https://foot-africa.com/en/match/al-fateh-vs-al-kholood/",
+     "title": "foot-africa.com (Al Fateh)"
+    },
+    {
+     "url": "https://www.ysscores.com/en/news/14114349/al-fayha-turn-the-tables-on-al-fateh-with-a-three-goal-win-in-the-saudi-pro-league",
+     "title": "ysscores.com (Al-Fayha-Al Fateh)"
+    },
+    {
+     "url": "https://starting11.com/es/fixtures/al-qadisiyah-fc-vs-al-fateh",
+     "title": "starting11.com (cruces)"
+    },
+    {
+     "url": "https://www.oddscalendar.com/football/saudi-arabia/saudi-pro-league/al-qadisiyah-fc-vs-al-fateh/1603105",
+     "title": "oddscalendar.com"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-10T02:59:29Z"
+  }
+ ]
+}
