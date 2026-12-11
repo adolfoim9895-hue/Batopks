@@ -1,0 +1,1330 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-11T22:03:22Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-13T19:00:00Z",
+   "competition": "Eredivisie (jornada 16)",
+   "country": "Países Bajos",
+   "home": "Ajax",
+   "away": "Cambuur",
+   "homeOdds": 1.38,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.21,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Ajax es 2.º con 32 puntos en 15 partidos (9-5-1); Cambuur es 9.º con 19 (5-4-6).",
+    "Ajax ganó 4-0 a Utrecht (6 dic); en octubre ganó 5-2 en Groningen, 2-1 en Sparta y 1-0 al AZ, y 6-1 en Midtjylland (Conference, 5 nov).",
+    "Cambuur perdió 1-2 en Heerenveen (6 dic), empató 2-2 con Sparta (28 nov), ganó 3-2 en Utrecht (21 nov), perdió 2-5 con PSV (8 nov) y ganó 4-0 a Go Ahead Eagles (31 oct).",
+    "Cambuur marca mucho y recibe mucho: en 5 partidos hizo 12 goles y recibió 10.",
+    "Ajax ganó los últimos cruces en liga (5-0 y 4-0 en 2022-23).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Ajax jugó Conference League el jueves 10 dic; no encontré el resultado ni si habrá rotaciones.",
+    "🔴 Cambuur suele marcar: ambos anotan es bastante probable.",
+    "🔴 No encontré bajas ni sanciones confirmadas de ninguno de los dos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "FC Utrecht",
+      "score": "4-0",
+      "source_url": "https://www.footballwebpages.co.uk/match/2026-2027/dutch-eredivisie/ajax/fc-utrecht/570775",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Midtjylland (Conference)",
+      "score": "6-1",
+      "source_url": "https://www.fotmob.com/en-GB/teams/8593/overview",
+      "date": "2026-11-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "AZ Alkmaar",
+      "score": "1-0",
+      "source_url": "https://www.fotmob.com/en-GB/teams/8593/overview",
+      "date": "2026-10-31",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sparta Rotterdam",
+      "score": "2-1",
+      "source_url": "https://www.fotmob.com/en-GB/teams/8593/overview",
+      "date": "2026-10-25",
+      "venue": "A"
+     },
+     {
+      "opponent": "FC Groningen",
+      "score": "5-2",
+      "source_url": "https://www.fotmob.com/en-GB/teams/8593/overview",
+      "date": "2026-10-18",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Heerenveen",
+      "score": "1-2",
+      "source_url": "https://www.footballwebpages.co.uk/match/2026-2027/dutch-eredivisie/sc-heerenveen/sc-cambuur/570780",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sparta Rotterdam",
+      "score": "2-2",
+      "source_url": "https://www.betshoot.com/football/19714649-SC-Cambuur-vs-Feyenoord-prediction/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "FC Utrecht",
+      "score": "3-2",
+      "source_url": "https://www.betshoot.com/football/19714649-SC-Cambuur-vs-Feyenoord-prediction/",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "PSV",
+      "score": "2-5",
+      "source_url": "https://www.betshoot.com/football/19714649-SC-Cambuur-vs-Feyenoord-prediction/",
+      "date": "2026-11-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Go Ahead Eagles",
+      "score": "4-0",
+      "source_url": "https://www.betshoot.com/football/19714649-SC-Cambuur-vs-Feyenoord-prediction/",
+      "date": "2026-10-31",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2023-02-05",
+     "home": "Cambuur",
+     "away": "Ajax",
+     "score": "0-5",
+     "competition": "Eredivisie",
+     "source_url": "https://sportsmole.co.uk/football/cambuur/preview/preview-cambuur-vs-ajax-prediction-team-news-lineups_505820.html"
+    },
+    {
+     "date": "2022-09-03",
+     "home": "Ajax",
+     "away": "Cambuur",
+     "score": "4-0",
+     "competition": "Eredivisie",
+     "source_url": "https://www.sportsmole.co.uk/football/eredivisie/ajax-vs-cambuur_game_156059.html"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.footballwebpages.co.uk/match/2026-2027/dutch-eredivisie/ajax/fc-utrecht/570775",
+     "title": "footballwebpages (Ajax 4-0 Utrecht)"
+    },
+    {
+     "url": "https://www.fotmob.com/en-GB/teams/8593/overview",
+     "title": "fotmob (Ajax)"
+    },
+    {
+     "url": "https://www.footballwebpages.co.uk/match/2026-2027/dutch-eredivisie/sc-heerenveen/sc-cambuur/570780",
+     "title": "footballwebpages (Heerenveen 2-1 Cambuur)"
+    },
+    {
+     "url": "https://www.betshoot.com/football/19714649-SC-Cambuur-vs-Feyenoord-prediction/",
+     "title": "betshoot (Cambuur)"
+    },
+    {
+     "url": "https://www.kickoff.co.uk/dutch-eredivisie-predictions-stats-odds/ajax-vs-cambuur/",
+     "title": "kickoff.co.uk (Ajax-Cambuur)"
+    },
+    {
+     "url": "https://sportsmole.co.uk/football/cambuur/preview/preview-cambuur-vs-ajax-prediction-team-news-lineups_505820.html",
+     "title": "sportsmole (Cambuur 0-5 Ajax)"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/eredivisie/ajax-vs-cambuur_game_156059.html",
+     "title": "sportsmole (Ajax 4-0 Cambuur)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T22:03:22Z"
+  },
+  {
+   "kickoff": "2026-12-13T17:00:00Z",
+   "competition": "Chance Liga (jornada 18)",
+   "country": "Chequia",
+   "home": "Slavia Praga",
+   "away": "Slovan Liberec",
+   "homeOdds": 1.5,
+   "probs": {
+    "home": 0.56,
+    "draw": 0.25,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.06
+    }
+   ],
+   "reasoning": [
+    "Es el 1.º contra el 2.º: Slavia suma 43 puntos en 17 partidos (13-4-0, invicto en liga) y Liberec 34 (10-4-3).",
+    "Slavia ganó 5-3 en Bayern (Champions, 8 dic), 1-0 en Pardubice (4 dic), 3-2 a Ostrava (29 nov) y 2-0 en Olomouc (21 nov).",
+    "Liberec empató 0-0 con Brno (5 dic), ganó 3-1 a Ostrava (2 dic), empató 2-2 en Teplice (28 nov) y ganó 3-1 en Sparta (22 nov).",
+    "Cruces cerrados: 1-1 (ago 2026), Slavia 2-1 (may 2026), 1-0 (feb 2026) y 1-1 (sep 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Rival de nivel: Liberec es 2.º y viene de ganar en casa de Sparta. Los cruces suelen ser por un gol o empate.",
+    "🔴 Slavia jugó Champions el martes en Múnich; posible desgaste.",
+    "🔴 La página lista ausentes (Igoh, Chaloupek, Provod, Sturm, Moses, Ouanda) sin decir de qué equipo; no los usé.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Bayern Múnich (Champions)",
+      "score": "5-3",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-12-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Pardubice",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Baník Ostrava",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Villarreal (Champions)",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-11-25",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sigma Olomouc",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-11-21",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "1. FC Brno",
+      "score": "0-0",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Baník Ostrava",
+      "score": "3-1",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-12-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Teplice",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sparta Praga",
+      "score": "3-1",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Bohemians 1905",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+      "date": "2026-11-07",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-16",
+     "home": "Slovan Liberec",
+     "away": "Slavia Praga",
+     "score": "1-1",
+     "competition": "Chance Liga",
+     "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/"
+    },
+    {
+     "date": "2026-05-02",
+     "home": "Slovan Liberec",
+     "away": "Slavia Praga",
+     "score": "1-2",
+     "competition": "Chance Liga",
+     "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/"
+    },
+    {
+     "date": "2026-02-21",
+     "home": "Slavia Praga",
+     "away": "Slovan Liberec",
+     "score": "1-0",
+     "competition": "Chance Liga",
+     "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/"
+    },
+    {
+     "date": "2025-09-21",
+     "home": "Slovan Liberec",
+     "away": "Slavia Praga",
+     "score": "1-1",
+     "competition": "Chance Liga",
+     "source_url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/slavia-prague-slovan-liberec-8641128/",
+     "title": "wincomparator.com (Slavia-Liberec)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T22:03:22Z"
+  },
+  {
+   "kickoff": "2026-12-13T12:00:00Z",
+   "competition": "Premier League de Azerbaiyán (jornada 15)",
+   "country": "Azerbaiyán",
+   "home": "FK Qarabag",
+   "away": "Zira",
+   "homeOdds": 1.36,
+   "probs": {
+    "home": 0.55,
+    "draw": 0.27,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "0-0",
+     "p": 0.07
+    }
+   ],
+   "reasoning": [
+    "Qarabag (4.º, 26 pts en 13, 7-5-1) ganó 2-1 en Araz (7 dic), 3-2 en Sumgayit por la Copa (2 dic) y 4-2 a Sumgayit (29 nov); empató 0-0 en Kapaz (22 nov) y perdió 0-1 con Turan Tovuz (6 nov).",
+    "Zira (6.º, 20 pts en 14, 5-5-4) perdió 0-1 con Sabah (4 dic), ganó 2-0 en Karvan (Copa, 1 dic), perdió 0-1 en Neftchi (27 nov), empató 2-2 en Imisli (20 nov) y ganó 2-1 a Gabala (7 nov).",
+    "Los dos últimos cruces terminaron 1-1 (13 sep 2026 y 6 dic 2025, ambos en Zira).",
+    "Qarabag ha empatado mucho esta temporada (5 en 13) y no juega competición europea.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Qarabag no está tan dominante como otros años: varios 0-0 y una derrota en casa con Turan Tovuz.",
+    "🔴 Zira le sacó empate en los últimos dos cruces.",
+    "🔴 No encontré bajas confirmadas con fecha. Los resultados de wincomparator no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Araz Nakhchivan",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/araz-nakhchivan-karabakh-8704495/",
+      "date": "2026-12-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sumgayit (Copa)",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/araz-nakhchivan-karabakh-8704495/",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sumgayit",
+      "score": "4-2",
+      "source_url": "https://www.wincomparator.com/predictions/araz-nakhchivan-karabakh-8704495/",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Kapaz",
+      "score": "0-0",
+      "source_url": "https://www.wincomparator.com/predictions/araz-nakhchivan-karabakh-8704495/",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Turan Tovuz",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/araz-nakhchivan-karabakh-8704495/",
+      "date": "2026-11-06",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Sabah",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/zira-sabah-8704494",
+      "date": "2026-12-04",
+      "venue": "H"
+     },
+     {
+      "opponent": "Karvan Yevlakh (Copa)",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/zira-sabah-8704494",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Neftchi",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/zira-sabah-8704494",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Imisli",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/zira-sabah-8704494",
+      "date": "2026-11-20",
+      "venue": "A"
+     },
+     {
+      "opponent": "Gabala",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/zira-sabah-8704494",
+      "date": "2026-11-07",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-09-13",
+     "home": "Zira",
+     "away": "FK Qarabag",
+     "score": "1-1",
+     "competition": "Premier League Azerbaiyán",
+     "source_url": "https://www.wincomparator.com/nl/voorspellingen-tips/zira-qarabag-fk-8791521/"
+    },
+    {
+     "date": "2025-12-06",
+     "home": "Zira",
+     "away": "FK Qarabag",
+     "score": "1-1",
+     "competition": "Premier League Azerbaiyán",
+     "source_url": "https://www.fotmob.com/it/matches/qarabag-fk-vs-zira/26rp86b1"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/araz-nakhchivan-karabakh-8704495/",
+     "title": "wincomparator.com (Araz-Qarabag)"
+    },
+    {
+     "url": "https://www.wincomparator.com/predictions/zira-sabah-8704494",
+     "title": "wincomparator.com (Zira-Sabah)"
+    },
+    {
+     "url": "https://www.wincomparator.com/nl/voorspellingen-tips/zira-qarabag-fk-8791521/",
+     "title": "wincomparator.com (Zira-Qarabag sep 2026)"
+    },
+    {
+     "url": "https://www.fotmob.com/it/matches/qarabag-fk-vs-zira/26rp86b1",
+     "title": "fotmob (Zira-Qarabag dic 2025)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T22:03:22Z"
+  },
+  {
+   "kickoff": "2026-12-13T16:00:00Z",
+   "competition": "Bundesliga Austria (jornada 16)",
+   "country": "Austria",
+   "home": "Linzer ASK",
+   "away": "FK Austria Viena",
+   "homeOdds": 1.43,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.23,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "LASK es 3.º con 32 puntos en 15 (10-2-3); Austria Viena es 9.º con 14 (4-2-9).",
+    "LASK empató 2-2 con Fenerbahçe en Champions (9 dic), ganó 1-0 en Rapid (5 dic), empató 1-1 en Salzburgo (29 nov) y ganó 2-1 a Hartberg (21 nov).",
+    "Austria Viena perdió 0-1 en Sturm (6 dic), pero ganó 4-1 al WAC (28 nov) y 1-0 a Salzburgo (22 nov); antes 1-1 en Wattens y 0-2 con Rapid.",
+    "LASK ganó los últimos tres cruces: 2-0 (ago 2026), 3-0 (may 2026) y 4-1 (abr 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 LASK jugó Champions el miércoles 9 dic; posible rotación.",
+    "🔴 Austria Viena le ganó a Salzburgo hace tres semanas; no es un rival débil en casa grande.",
+    "🔴 Única baja listada: A. Andrade, probablemente de LASK (la página no lo dice claro). Los resultados de wincomparator no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Fenerbahçe (Champions)",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Rapid Viena",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Salzburgo",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "Bodø/Glimt (Champions)",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-11-24",
+      "venue": "A"
+     },
+     {
+      "opponent": "Hartberg",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-11-21",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Sturm Graz",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Wolfsberger AC",
+      "score": "4-1",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Salzburgo",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "WSG Tirol",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-11-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Rapid Viena",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+      "date": "2026-11-01",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-09",
+     "home": "FK Austria Viena",
+     "away": "Linzer ASK",
+     "score": "0-2",
+     "competition": "Bundesliga Austria",
+     "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/"
+    },
+    {
+     "date": "2026-05-17",
+     "home": "FK Austria Viena",
+     "away": "Linzer ASK",
+     "score": "0-3",
+     "competition": "Bundesliga Austria",
+     "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/"
+    },
+    {
+     "date": "2026-04-05",
+     "home": "Linzer ASK",
+     "away": "FK Austria Viena",
+     "score": "4-1",
+     "competition": "Bundesliga Austria",
+     "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/"
+    },
+    {
+     "date": "2026-03-01",
+     "home": "FK Austria Viena",
+     "away": "Linzer ASK",
+     "score": "2-2",
+     "competition": "Bundesliga Austria",
+     "source_url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/lask-linz-austria-vienna-8575039/",
+     "title": "wincomparator.com (LASK-Austria Viena)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T22:03:22Z"
+  },
+  {
+   "kickoff": "2026-12-13T13:30:00Z",
+   "competition": "Bundesliga Austria (jornada 16)",
+   "country": "Austria",
+   "home": "Salzburgo",
+   "away": "Wolfsberger AC",
+   "homeOdds": 1.23,
+   "probs": {
+    "home": 0.7,
+    "draw": 0.18,
+    "away": 0.12
+   },
+   "scores": [
+    {
+     "score": "3-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "4-1",
+     "p": 0.07
+    }
+   ],
+   "reasoning": [
+    "Salzburgo es 2.º con 34 puntos en 15 (10-4-1, +28); WAC es 12.º y último con 9 (2-3-10, -18).",
+    "Salzburgo ganó 1-0 al Sparta Praga en Europa League (10 dic), 6-1 en Altach (4 dic), empató 1-1 con LASK (29 nov) y ganó 2-0 al Ararat (26 nov).",
+    "WAC goleó 5-1 a Lustenau (6 dic), pero antes perdió 1-4 en Austria Viena, 1-2 con Ried y 0-6 en Rapid.",
+    "Cruces: 1-1 (ago 2026), Salzburgo 1-0 en Copa (feb 2026), 2-1 (dic 2025) y 3-1 (sep 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Salzburgo jugó Europa League el jueves 10 dic; solo tiene dos días de descanso.",
+    "🔴 WAC viene de golear 5-1 y le sacó empate a Salzburgo en agosto.",
+    "🔴 La página no lista bajas ni sanciones. Los resultados de wincomparator no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Sparta Praga (Europa League)",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-12-10",
+      "venue": "H"
+     },
+     {
+      "opponent": "Altach",
+      "score": "6-1",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "LASK",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Ararat-Armenia (Europa League)",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-11-26",
+      "venue": "H"
+     },
+     {
+      "opponent": "Austria Viena",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-11-22",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Austria Lustenau",
+      "score": "5-1",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Austria Viena",
+      "score": "1-4",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ried",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Rapid Viena",
+      "score": "0-6",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-11-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sturm Graz",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+      "date": "2026-11-01",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-09",
+     "home": "Wolfsberger AC",
+     "away": "Salzburgo",
+     "score": "1-1",
+     "competition": "Bundesliga Austria",
+     "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/"
+    },
+    {
+     "date": "2026-02-01",
+     "home": "Wolfsberger AC",
+     "away": "Salzburgo",
+     "score": "0-1",
+     "competition": "Copa de Austria",
+     "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/"
+    },
+    {
+     "date": "2025-12-14",
+     "home": "Salzburgo",
+     "away": "Wolfsberger AC",
+     "score": "2-1",
+     "competition": "Bundesliga Austria",
+     "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/"
+    },
+    {
+     "date": "2025-09-13",
+     "home": "Wolfsberger AC",
+     "away": "Salzburgo",
+     "score": "1-3",
+     "competition": "Bundesliga Austria",
+     "source_url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/salzburg-wolfsberger-8575038/",
+     "title": "wincomparator.com (Salzburgo-WAC)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T22:03:22Z"
+  },
+  {
+   "kickoff": "2026-12-13T16:30:00Z",
+   "competition": "Serie C (jornada 18)",
+   "country": "Italia",
+   "home": "Spezia",
+   "away": "Guidonia Montecelio 1937",
+   "homeOdds": 1.39,
+   "probs": {
+    "home": 0.5,
+    "draw": 0.29,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "0-0",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Es el 1.º contra el 3.º de su grupo: Spezia suma 42 puntos en 17 (13-3-1) y Guidonia 30 (8-6-3).",
+    "Spezia perdió sus dos últimos: 0-1 en Forlì (5 dic) y 0-2 en Campobasso por la Copa (8 dic). Antes ganó 2-1 a Pineto, empató 1-1 en Torres y ganó 3-0 a Vado.",
+    "Guidonia llega en racha: ganó 5-1 en Vado (6 dic), 3-0 a Campobasso (28 nov), 2-1 en Grosseto (23 nov) y 2-1 en Sambenedettese (8 nov).",
+    "En casa Spezia ganó 2-1 a Pineto, 3-0 a Vado y 2-1 a Livorno; solo empató con Latina.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Spezia viene de dos derrotas seguidas y Guidonia de cinco partidos sin perder; el favoritismo es menor de lo que parece.",
+    "🔴 La página no lista cruces previos ni bajas.",
+    "🔴 Los resultados de wincomparator no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Campobasso (Copa Lega Pro)",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-12-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Forlì",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Pineto",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Torres",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Vado",
+      "score": "3-0",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-11-15",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Vado",
+      "score": "5-1",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Campobasso",
+      "score": "3-0",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Grosseto",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-11-23",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ostiamare",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-11-15",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sambenedettese",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+      "date": "2026-11-08",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/spezia-nuova-monterosi-8691856/",
+     "title": "wincomparator.com (Spezia-Guidonia)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T22:03:22Z"
+  },
+  {
+   "kickoff": "2026-12-13T13:00:00Z",
+   "competition": "LaLiga (jornada 16)",
+   "country": "España",
+   "home": "Atlético de Madrid",
+   "away": "Valencia",
+   "homeOdds": 1.34,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Atlético es 3.º con 34 puntos en 16 (11-1-4); Valencia es 15.º con 16 en 15 (4-4-7).",
+    "Atlético empató 1-1 en PSV (Champions, 9 dic) y perdió sus dos últimos de liga: 5-6 con Betis (6 dic) y 1-2 en Barcelona (2 dic). Antes ganó 3-2 en Elche y 3-0 en Getafe.",
+    "Valencia ganó 3-0 en Getafe (6 dic) y 2-0 en Jaén por la Copa (3 dic); antes empató 1-1 con Osasuna y ganó 1-0 en Rayo.",
+    "Atlético ganó los últimos cinco cruces: 2-0 (may 2026), 2-1 (dic 2025), 3-0, 3-0 y 2-0.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Atlético recibió 8 goles en sus últimos dos de liga y jugó Champions el miércoles.",
+    "🔴 Las páginas no coinciden en la hora (13:00, 16:00 y 19:00 UTC); usé la de tu captura (13:00 UTC).",
+    "🔴 La página lista ausentes (Romero, Sorloth, Lookman, Vázquez, G. Rodríguez, Dieng, Canós, D. López) sin decir de qué equipo; no los usé. Los resultados de wincomparator no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "PSV (Champions)",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-12-09",
+      "venue": "A"
+     },
+     {
+      "opponent": "Real Betis",
+      "score": "5-6",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Barcelona",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Elche",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Getafe",
+      "score": "3-0",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-11-22",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Getafe",
+      "score": "3-0",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Real Jaén (Copa)",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-12-03",
+      "venue": "A"
+     },
+     {
+      "opponent": "Osasuna",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Rayo Vallecano",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Real Madrid",
+      "score": "0-3",
+      "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+      "date": "2026-11-07",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-05-02",
+     "home": "Valencia",
+     "away": "Atlético de Madrid",
+     "score": "0-2",
+     "competition": "LaLiga",
+     "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/"
+    },
+    {
+     "date": "2025-12-13",
+     "home": "Atlético de Madrid",
+     "away": "Valencia",
+     "score": "2-1",
+     "competition": "LaLiga",
+     "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/"
+    },
+    {
+     "date": "2025-02-22",
+     "home": "Valencia",
+     "away": "Atlético de Madrid",
+     "score": "0-3",
+     "competition": "LaLiga",
+     "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/"
+    },
+    {
+     "date": "2024-09-15",
+     "home": "Atlético de Madrid",
+     "away": "Valencia",
+     "score": "3-0",
+     "competition": "LaLiga",
+     "source_url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/atletico-madrid-valencia-8586564/",
+     "title": "wincomparator.com (Atlético-Valencia)"
+    },
+    {
+     "url": "https://sportiko.ai/matches/107432-atletico-madrid-vs-valencia",
+     "title": "sportiko.ai (Atlético-Valencia)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T22:03:22Z"
+  },
+  {
+   "kickoff": "2026-12-13T14:00:00Z",
+   "competition": "Serie A (jornada 15)",
+   "country": "Italia",
+   "home": "Inter",
+   "away": "Torino",
+   "homeOdds": 1.26,
+   "probs": {
+    "home": 0.66,
+    "draw": 0.2,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "3-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Inter es 3.º con 33 puntos en 14 (10-3-1); Torino es 13.º con 15 (4-3-7).",
+    "Inter perdió 1-2 en Dortmund (Champions, 9 dic), empató 4-4 en Frosinone (5 dic), ganó 1-0 y 4-0 a Genoa (1 y 28 nov) y 2-0 al Stuttgart (25 nov).",
+    "Torino lleva cinco sin ganar: 2-2 en Genoa (6 dic), 1-2 con Lazio, 0-1 en Napoli, 1-1 con Lecce y 0-2 en Frosinone.",
+    "Cruces: Torino 2-2 Inter (abr 2026), Inter 2-1 en Copa (feb 2026), 5-0 (ago 2025) y 2-0 (may 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Inter recibió 6 goles en sus dos últimos partidos y jugó Champions el miércoles.",
+    "🔴 La página lista ausentes (Bastoni, Carlos Augusto, Calhanoglu, Zielinski, Thuram y otros) sin decir de qué equipo ni el motivo; no los usé, pero si son de Inter es importante. Revisa la alineación.",
+    "🔴 Los resultados de wincomparator no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Borussia Dortmund (Champions)",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-12-09",
+      "venue": "A"
+     },
+     {
+      "opponent": "Frosinone",
+      "score": "4-4",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Genoa (Copa)",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Genoa",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Stuttgart (Champions)",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-11-25",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Genoa",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Lazio",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Napoli",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Lecce",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-11-07",
+      "venue": "H"
+     },
+     {
+      "opponent": "Frosinone",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+      "date": "2026-11-01",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-04-26",
+     "home": "Torino",
+     "away": "Inter",
+     "score": "2-2",
+     "competition": "Serie A",
+     "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/"
+    },
+    {
+     "date": "2026-02-04",
+     "home": "Inter",
+     "away": "Torino",
+     "score": "2-1",
+     "competition": "Copa Italia",
+     "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/"
+    },
+    {
+     "date": "2025-08-25",
+     "home": "Inter",
+     "away": "Torino",
+     "score": "5-0",
+     "competition": "Serie A",
+     "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/"
+    },
+    {
+     "date": "2025-05-11",
+     "home": "Torino",
+     "away": "Inter",
+     "score": "0-2",
+     "competition": "Serie A",
+     "source_url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/inter-milan-turin-8522236/",
+     "title": "wincomparator.com (Inter-Torino)"
+    },
+    {
+     "url": "https://gainblers.com/us/bets/football/italy/serie-a/inter-torino/",
+     "title": "gainblers.com (Inter-Torino)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T22:03:22Z"
+  }
+ ]
+}
