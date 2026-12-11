@@ -1,0 +1,1834 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-11T01:01:25Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-12T15:00:00Z",
+   "competition": "Championship (jornada 21)",
+   "country": "Inglaterra",
+   "home": "Wolves",
+   "away": "Millwall",
+   "homeOdds": 1.48,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.24,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Wolves es líder del Championship con 41 puntos en 20 partidos (12 victorias, 5 empates, 3 derrotas, diferencia +16); Millwall es 17.º con 22 puntos (6-4-10, diferencia -6).",
+    "Wolves ganó 1-0 a QPR (8 dic), 4-1 a Southampton (5 dic), empató 0-0 en Lincoln (28 nov), ganó 3-0 a Derby (24 nov) y 2-1 a Charlton (21 nov).",
+    "Millwall empató 2-2 con Sheffield United (8 dic), ganó 2-1 a Watford (5 dic), perdió 0-1 con Burnley (28 nov), 1-2 con Stoke (25 nov) y 0-1 con QPR (21 nov).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 La página no lista cruces directos previos de Wolves y Millwall, así que no hay historial en este análisis.",
+    "🔴 Lista ausentes (Djiga, Bellegarde, Jiménez, Marshall, Osei-Tutu, Leonard, Luongo, Crama) sin decir de qué equipo; no los usé.",
+    "🔴 La página tiene la fecha 05/12 pero incluye resultados del 8 dic, y los resultados no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "QPR",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-12-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Southampton",
+      "score": "4-1",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Lincoln City",
+      "score": "0-0",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Derby County",
+      "score": "3-0",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-11-24",
+      "venue": "H"
+     },
+     {
+      "opponent": "Charlton Athletic",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-11-21",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Sheffield United",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Watford",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Burnley",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Stoke City",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-11-25",
+      "venue": "A"
+     },
+     {
+      "opponent": "QPR",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+      "date": "2026-11-21",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/wolves-millwall-8574164/",
+     "title": "wincomparator.com (Wolves-Millwall)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T15:00:00Z",
+   "competition": "Championship",
+   "country": "Inglaterra",
+   "home": "West Ham",
+   "away": "Bristol City",
+   "homeOdds": 1.46,
+   "probs": {
+    "home": 0.5,
+    "draw": 0.27,
+    "away": 0.23
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "0-1",
+     "p": 0.06
+    }
+   ],
+   "reasoning": [
+    "West Ham es 12.º con 28 puntos en 20 partidos (7-7-6, diferencia +12); Bristol City es 19.º con 19 puntos en 19 (5-4-10, diferencia -13).",
+    "West Ham perdió 0-2 con Middlesbrough (8 dic), empató 1-1 en Sheffield United (4 dic), ganó 1-0 a Stoke (28 nov), perdió 0-1 en Portsmouth (24 nov) y empató 1-1 con Preston (21 nov).",
+    "Bristol City perdió 2-4 con Swansea (5 dic), 0-1 en West Brom (28 nov), empató 1-1 con Wrexham (24 nov), perdió 0-2 en Middlesbrough (21 nov) y 0-5 con Norwich (7 nov).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 West Ham viene de perder en casa 0-2 con Middlesbrough; no es un favorito en racha.",
+    "🔴 Los únicos cruces que listó la página son de FA Cup en enero de 2024; no hay cruces de liga recientes.",
+    "🔴 Lista ausentes (Lamadrid, Eile, McNally) sin decir de qué equipo; no los usé. Los resultados no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Middlesbrough",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sheffield United",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Stoke City",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Portsmouth",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-11-24",
+      "venue": "A"
+     },
+     {
+      "opponent": "Preston North End",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-11-21",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Swansea City",
+      "score": "2-4",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "West Bromwich Albion",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Wrexham",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-11-24",
+      "venue": "H"
+     },
+     {
+      "opponent": "Middlesbrough",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Norwich City",
+      "score": "0-5",
+      "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+      "date": "2026-11-07",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2024-01-16",
+     "home": "Bristol City",
+     "away": "West Ham",
+     "score": "1-0",
+     "competition": "FA Cup",
+     "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/"
+    },
+    {
+     "date": "2024-01-07",
+     "home": "West Ham",
+     "away": "Bristol City",
+     "score": "1-1",
+     "competition": "FA Cup",
+     "source_url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/west-ham-bristol-city-8574163/",
+     "title": "wincomparator.com (West Ham-Bristol City)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T17:30:00Z",
+   "competition": "Saudi Pro League (jornada 15)",
+   "country": "Arabia Saudita",
+   "home": "Al Nassr Riyadh",
+   "away": "Al Shabab Riyadh",
+   "homeOdds": 1.45,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.24,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Al Nassr ganó 1-0 a Al-Qadsiah (4 dic, gol de Ronaldo en el 2.º tiempo), ganó 6-2 en Pakhtakor (Champions Asia, 2 nov), 5-3 a Al Kholood (29 oct), 3-1 en Al-Faisaly (23 oct) y 1-0 a Neom (20 oct).",
+    "Al Shabab ganó 1-0 a Al-Ettifaq el 3 dic (gol de Carrasco, jornada 14). Antes: 6-1 a Al Ahli (30 oct), 3-1 en Al Fateh (22 oct), empató 2-2 con Al-Faisaly (19 oct), ganó 3-0 a Al-Taawoun (11 oct) y empató 0-0 con Al-Fayha (12 sep).",
+    "Cruces recientes: Al Shabab 2-4 Al Nassr (7 may 2026), Al Nassr 3-2 Al Shabab (17 ene 2026), 2-2 (7 mar 2025) y Al Shabab 1-2 Al Nassr (18 oct 2024); Al Nassr ganó los últimos dos.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Los resultados de Al Shabab que pude verificar con fecha son de octubre (más el 1-0 del 3 dic sin sede confirmada); hay un hueco en noviembre.",
+    "🔴 Los dos equipos son de Riad; las páginas coinciden en el King Saud University Stadium como sede de Al Nassr.",
+    "🔴 No encontré bajas, sanciones ni alineaciones confirmadas de ninguno de los dos equipos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Al-Qadsiah",
+      "score": "1-0",
+      "source_url": "https://101greatgoals.com/match-reports/al-nassr-1-0-al-qadsiah-ronaldo-report-result-goals/",
+      "date": "2026-12-04",
+      "venue": "H"
+     },
+     {
+      "opponent": "Pakhtakor (Champions Asia)",
+      "score": "6-2",
+      "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+      "date": "2026-11-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al Kholood",
+      "score": "5-3",
+      "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+      "date": "2026-10-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Faisaly",
+      "score": "3-1",
+      "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+      "date": "2026-10-23",
+      "venue": "A"
+     },
+     {
+      "opponent": "Neom SC",
+      "score": "1-0",
+      "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+      "date": "2026-10-20",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Al Ahli",
+      "score": "6-1",
+      "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+      "date": "2026-10-30",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al Fateh",
+      "score": "3-1",
+      "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+      "date": "2026-10-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Faisaly",
+      "score": "2-2",
+      "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+      "date": "2026-10-19",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Taawoun",
+      "score": "3-0",
+      "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+      "date": "2026-10-11",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Fayha",
+      "score": "0-0",
+      "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+      "date": "2026-09-12",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-05-07",
+     "home": "Al Shabab",
+     "away": "Al Nassr",
+     "score": "2-4",
+     "competition": "Saudi Pro League",
+     "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/"
+    },
+    {
+     "date": "2026-01-17",
+     "home": "Al Nassr",
+     "away": "Al Shabab",
+     "score": "3-2",
+     "competition": "Saudi Pro League",
+     "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/"
+    },
+    {
+     "date": "2025-03-07",
+     "home": "Al Nassr",
+     "away": "Al Shabab",
+     "score": "2-2",
+     "competition": "Saudi Pro League",
+     "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/"
+    },
+    {
+     "date": "2024-10-18",
+     "home": "Al Shabab",
+     "away": "Al Nassr",
+     "score": "1-2",
+     "competition": "Saudi Pro League",
+     "source_url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://foot-africa.com/en/match/al-nassr-fc-vs-al-shabab/",
+     "title": "foot-africa.com (Al Nassr-Al Shabab)"
+    },
+    {
+     "url": "https://101greatgoals.com/match-reports/al-nassr-1-0-al-qadsiah-ronaldo-report-result-goals/",
+     "title": "101greatgoals.com (Al Nassr 1-0 Al-Qadsiah)"
+    },
+    {
+     "url": "https://www.ysscores.com/en/news/14112999/carrasco-leads-al-shabab-to-thrilling-win-over-al-ettifaq",
+     "title": "ysscores.com (Al Shabab 1-0 Al-Ettifaq)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T19:30:00Z",
+   "competition": "Super League Suiza (jornada 17)",
+   "country": "Suiza",
+   "home": "Young Boys",
+   "away": "FC Lausanne-Sport",
+   "homeOdds": 1.39,
+   "probs": {
+    "home": 0.66,
+    "draw": 0.22,
+    "away": 0.12
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Young Boys es 2.º con 37 puntos en 16 partidos (11-4-1, diferencia +19); Lausanne es 12.º con 10 puntos (1 victoria, 7 empates, 8 derrotas, diferencia -11).",
+    "Young Boys ganó 1-0 en Vaduz (5 dic), 4-0 a Basilea en Copa (2 dic), 1-0 en Sion (29 nov), 3-2 a Thun (21 nov) y 3-2 en Lucerna (7 nov).",
+    "Lausanne empató 2-2 con Sion (6 dic), ganó 5-1 a Grasshopper en Copa (1 dic), empató 0-0 en Servette (28 nov), 2-2 con Vaduz (22 nov) y 1-1 en Grasshopper (7 nov).",
+    "Cruces: Lausanne 2-2 Young Boys (8 ago 2026), Lausanne 0-2 Young Boys (15 mar 2026), Young Boys 1-3 Lausanne (17 ene 2026) y Lausanne 5-0 Young Boys (5 oct 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Una página (oddspedia) lista el partido en Lausanne; wincomparator, sportschau y foresportia lo ponen en el Wankdorf de Berna y tu captura tiene a Young Boys de local.",
+    "🔴 Lausanne ha empatado 7 de 16 partidos: el empate pesa más de lo normal.",
+    "🔴 La página lista un solo ausente (S. Cordova) sin decir de qué equipo; no lo usé. Los resultados no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "FC Vaduz",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "FC Basel (Copa)",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-12-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "FC Sion",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "FC Thun",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-11-21",
+      "venue": "H"
+     },
+     {
+      "opponent": "FC Luzern",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "FC Sion",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Grasshopper (Copa)",
+      "score": "5-1",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Servette",
+      "score": "0-0",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "FC Vaduz",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Grasshopper",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-08",
+     "home": "FC Lausanne-Sport",
+     "away": "Young Boys",
+     "score": "2-2",
+     "competition": "Super League",
+     "source_url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/"
+    },
+    {
+     "date": "2026-03-15",
+     "home": "FC Lausanne-Sport",
+     "away": "Young Boys",
+     "score": "0-2",
+     "competition": "Super League",
+     "source_url": "https://www.sportschau.de/live-und-ergebnisse/fussball/schweiz-super-league/ma12134086/bsc-young-boys_fc-lausanne-sport/info"
+    },
+    {
+     "date": "2026-01-17",
+     "home": "Young Boys",
+     "away": "FC Lausanne-Sport",
+     "score": "1-3",
+     "competition": "Super League",
+     "source_url": "https://www.sportschau.de/live-und-ergebnisse/fussball/schweiz-super-league/ma12134086/bsc-young-boys_fc-lausanne-sport/info"
+    },
+    {
+     "date": "2025-10-05",
+     "home": "FC Lausanne-Sport",
+     "away": "Young Boys",
+     "score": "5-0",
+     "competition": "Super League",
+     "source_url": "https://www.sportschau.de/live-und-ergebnisse/fussball/schweiz-super-league/ma12134086/bsc-young-boys_fc-lausanne-sport/info"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/young-boys-bern-lausanne-sport-8806626/",
+     "title": "wincomparator.com (Young Boys-Lausanne)"
+    },
+    {
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/schweiz-super-league/ma12134086/bsc-young-boys_fc-lausanne-sport/info",
+     "title": "sportschau.de (cruces)"
+    },
+    {
+     "url": "https://www.foresportia.com/en/prediction/superligue/bsc-young-boys-fc-lausanne-sport-2026-12-12/",
+     "title": "foresportia.com (Young Boys-Lausanne)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T18:00:00Z",
+   "competition": "Superliga de Rumania (etapa 19)",
+   "country": "Rumania",
+   "home": "FCSB",
+   "away": "Sepsi OSK",
+   "homeOdds": 1.37,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.25,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "0-0",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "FCSB es 7.º con 28 puntos en 18 partidos (8-4-6, diferencia +3); Sepsi es 11.º con 21 puntos (5-6-7, diferencia -12).",
+    "FCSB ganó 2-0 en Farul (4 dic), 4-0 a Csikszereda en Copa (1 dic) y 2-0 a Csikszereda en liga (28 nov), empató 0-0 en Argeș (22 nov) y perdió 0-1 con Corvinul (7 nov).",
+    "Sepsi perdió 0-2 con Corvinul (7 dic) y 1-2 en Petrolul en Copa (1 dic), ganó 1-0 en U Cluj (27 nov), perdió 1-3 con Rapid (23 nov) y ganó 2-1 a Voluntari (8 nov).",
+    "Cruces: Sepsi 0-0 FCSB (10 ago 2026), FCSB 3-0 Sepsi (9 feb 2025) y Sepsi 0-1 FCSB (29 sep 2024).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 FCSB perdió en casa con Corvinul y fuera con U Cluj en noviembre; el favoritismo no es holgado.",
+    "🔴 La página no lista bajas ni sanciones de ninguno de los dos equipos. Los resultados no traen año salvo en esta página, que sí lo marca (2026).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Farul Constanța",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Csikszereda (Copa)",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Csikszereda",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Argeș",
+      "score": "0-0",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Corvinul Hunedoara",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-11-07",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Corvinul Hunedoara",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-12-07",
+      "venue": "H"
+     },
+     {
+      "opponent": "Petrolul (Copa)",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Universitatea Cluj",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Rapid București",
+      "score": "1-3",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-11-23",
+      "venue": "H"
+     },
+     {
+      "opponent": "Voluntari",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+      "date": "2026-11-08",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-10",
+     "home": "Sepsi OSK",
+     "away": "FCSB",
+     "score": "0-0",
+     "competition": "Superliga",
+     "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/"
+    },
+    {
+     "date": "2025-02-09",
+     "home": "FCSB",
+     "away": "Sepsi OSK",
+     "score": "3-0",
+     "competition": "Superliga",
+     "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/"
+    },
+    {
+     "date": "2024-09-29",
+     "home": "Sepsi OSK",
+     "away": "FCSB",
+     "score": "0-1",
+     "competition": "Superliga",
+     "source_url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/fotbal-club-fcsb-sepsi-osk-sfantu-gheorghe-8580069/",
+     "title": "wincomparator.com (FCSB-Sepsi)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T18:30:00Z",
+   "competition": "Bundesliga Austria (jornada 16)",
+   "country": "Austria",
+   "home": "SK Rapid Viena",
+   "away": "SV Ried",
+   "homeOdds": 1.3,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "No pude verificar 3 resultados recientes con fecha 2026-27 para cada equipo (las páginas solo daban rachas WWWWW/DDWWW sin partidos).",
+   "reasoning": [],
+   "warnings": [
+    "🔴 Solo hay datos sueltos: lesionados de Rapid (Schöller, Marcelin, Ndzie, Nunoo) y de Ried (Goiginger) en fotmob, y el último cruce Ried 3-0 Rapid (mayo 2026). No alcanza para estimar.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T12:00:00Z",
+   "competition": "2. Bundesliga (jornada 15)",
+   "country": "Alemania",
+   "home": "Hertha Berlín",
+   "away": "SV Darmstadt 98",
+   "homeOdds": 1.35,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.23,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Hertha lidera la 2. Bundesliga con 38 puntos en 14 partidos (12 victorias, 2 empates, sin derrotas, diferencia +24); Darmstadt es 13.º con 15 puntos (4-3-7, diferencia -11).",
+    "Hertha empató 3-3 en Hannover (5 dic), ganó 4-0 a Karlsruhe (28 nov), 4-0 en Cottbus (22 nov) y 2-1 a Wolfsburgo (7 nov); perdió 1-6 en Bayern por la Copa (1 dic).",
+    "Darmstadt ganó 1-0 a Braunschweig (6 dic) y 2-1 en Gladbach por la Copa (1 dic), perdió 0-2 en Bochum (27 nov), ganó 3-1 a Heidenheim (20 nov) y perdió 0-2 en Núremberg (7 nov).",
+    "Cruces: Hertha 2-2 Darmstadt (1 feb 2026), Darmstadt 0-0 Hertha (24 ago 2025), Hertha 1-1 (12 abr 2025) y Darmstadt 3-1 Hertha (9 nov 2024); sin victoria de Hertha en los últimos cuatro.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Aunque Hertha va invicta, no ganó ninguno de los últimos cuatro cruces con Darmstadt (3 empates y 1 derrota).",
+    "🔴 Una página de bundesliga.com muestra el partido el 13 dic; las demás fuentes lo ponen el sábado 12 dic.",
+    "🔴 Lista ausentes (Brunst, Duijvestijn, Verkooijen, Marseiler) sin decir de qué equipo; no los usé. Los resultados no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Hannover 96",
+      "score": "3-3",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Karlsruher SC",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Energie Cottbus",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "VfL Wolfsburg",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-11-07",
+      "venue": "H"
+     },
+     {
+      "opponent": "1. FC Kaiserslautern",
+      "score": "3-0",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-10-31",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Eintracht Braunschweig",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Bochum",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Heidenheim",
+      "score": "3-1",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-11-20",
+      "venue": "H"
+     },
+     {
+      "opponent": "1. FC Núremberg",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-11-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Magdeburg",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+      "date": "2026-10-31",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-02-01",
+     "home": "Hertha Berlín",
+     "away": "SV Darmstadt 98",
+     "score": "2-2",
+     "competition": "2. Bundesliga",
+     "source_url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195208/hertha-bsc_sv-darmstadt-98/info"
+    },
+    {
+     "date": "2025-08-24",
+     "home": "SV Darmstadt 98",
+     "away": "Hertha Berlín",
+     "score": "0-0",
+     "competition": "2. Bundesliga",
+     "source_url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195208/hertha-bsc_sv-darmstadt-98/info"
+    },
+    {
+     "date": "2025-04-12",
+     "home": "Hertha Berlín",
+     "away": "SV Darmstadt 98",
+     "score": "1-1",
+     "competition": "2. Bundesliga",
+     "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/"
+    },
+    {
+     "date": "2024-11-09",
+     "home": "SV Darmstadt 98",
+     "away": "Hertha Berlín",
+     "score": "3-1",
+     "competition": "2. Bundesliga",
+     "source_url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/herta-berlin-darmstadt-8596336/",
+     "title": "wincomparator.com (Hertha-Darmstadt)"
+    },
+    {
+     "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195208/hertha-bsc_sv-darmstadt-98/info",
+     "title": "sportschau.de (cruces)"
+    },
+    {
+     "url": "https://dailysports.net/stat/football/darmstadt-vs-hertha-berlin/",
+     "title": "dailysports.net (Hertha-Darmstadt)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T15:00:00Z",
+   "competition": "League One (jornada 19)",
+   "country": "Inglaterra",
+   "home": "Bradford City",
+   "away": "AFC Wimbledon",
+   "homeOdds": 1.49,
+   "probs": {
+    "home": 0.52,
+    "draw": 0.28,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "0-0",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Bradford es 5.º con 28 puntos en 17 partidos (7-7-3, diferencia +5); AFC Wimbledon es 17.º con 20 puntos (5-5-7, diferencia -12).",
+    "Bradford ganó 4-2 a Nottingham Forest (EFL Trophy, 8 dic) y 2-0 en Wimborne (FA Cup, 4 dic), empató 1-1 con MK Dons (1 dic) y 2-2 en Wycombe (28 nov), y ganó 3-0 a Barnsley (24 nov).",
+    "Wimbledon empató 1-1 en Notts County (1 dic), ganó 2-0 a Barnsley (28 nov) y 1-0 a Blackpool (14 nov), y perdió 1-4 en Leyton Orient (21 nov) y 1-2 en Crewe por la Copa (7 nov).",
+    "Windrawwin: Bradford ha recibido solo 13 goles (los menos de la League One) y Wimbledon ha marcado los menos de la categoría; Wimbledon ha ganado 1 de 9 partidos de visita.",
+    "Cruces: Wimbledon 3-1 Bradford (21 feb 2026) y Bradford 3-2 Wimbledon (30 ago 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Bradford empata mucho (7 empates en 17); el empate pesa más de lo normal.",
+    "🔴 Dos de los últimos partidos de Bradford fueron de copa (EFL Trophy y FA Cup), probablemente con rotaciones; no lo pude confirmar.",
+    "🔴 La página no lista bajas ni sanciones. Los resultados no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Nottingham Forest (EFL Trophy)",
+      "score": "4-2",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Wimborne Town (FA Cup)",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "MK Dons",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Wycombe Wanderers",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Barnsley",
+      "score": "3-0",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-11-24",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Notts County",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Barnsley",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Leyton Orient",
+      "score": "1-4",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Blackpool",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-11-14",
+      "venue": "H"
+     },
+     {
+      "opponent": "Crewe Alexandra (FA Cup)",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-02-21",
+     "home": "AFC Wimbledon",
+     "away": "Bradford City",
+     "score": "3-1",
+     "competition": "League One",
+     "source_url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/"
+    },
+    {
+     "date": "2025-08-30",
+     "home": "Bradford City",
+     "away": "AFC Wimbledon",
+     "score": "3-2",
+     "competition": "League One",
+     "source_url": "https://www.sportsmole.co.uk/football/league-one/bradford-city-vs-afc-wimbledon_game_227671.html"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/bradford-city-afc-wimbledon-8573733/",
+     "title": "wincomparator.com (Bradford-Wimbledon)"
+    },
+    {
+     "url": "https://www.windrawwin.com/us/picks/england-league-one/bradford-v-afc-wimbledon/880323/",
+     "title": "windrawwin.com (Bradford-Wimbledon)"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/league-one/bradford-city-vs-afc-wimbledon_game_227671.html",
+     "title": "sportsmole.co.uk (Bradford 3-2 Wimbledon)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T15:00:00Z",
+   "competition": "League One (jornada 19)",
+   "country": "Inglaterra",
+   "home": "Huddersfield Town",
+   "away": "Leyton Orient",
+   "homeOdds": 1.49,
+   "probs": {
+    "home": 0.52,
+    "draw": 0.26,
+    "away": 0.22
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    }
+   ],
+   "reasoning": [
+    "Huddersfield es 2.º con 35 puntos en 17 partidos (10-5-2, diferencia +17); Leyton Orient es 9.º con 26 puntos en 16 (8-2-6, diferencia +10).",
+    "Huddersfield ganó 3-0 a Newcastle (EFL Trophy, 8 dic), 1-0 a Stevenage (1 dic) y 3-2 en Doncaster (26 nov), y perdió 0-1 con Leicester (21 nov).",
+    "Orient empató 2-2 en Port Vale por la FA Cup (5 dic), ganó 2-1 a Peterborough (1 dic), 2-1 en Stockport (28 nov) y 4-1 a Wimbledon (21 nov).",
+    "Cruces: Orient 1-2 Huddersfield (6 abr 2026), Huddersfield 3-0 Orient (2 ago 2025), Huddersfield 1-4 Orient (3 may 2025) y Orient 0-2 Huddersfield (26 nov 2024).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Orient viene en buena forma (3 victorias en sus últimos 4 partidos de liga y copa, con 2-2 en Port Vale); no es un rival fácil para Huddersfield.",
+    "🔴 La página no lista bajas ni sanciones. Los resultados no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Newcastle United (EFL Trophy)",
+      "score": "3-0",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Stevenage",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Doncaster Rovers",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-11-26",
+      "venue": "A"
+     },
+     {
+      "opponent": "Leicester City",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-11-21",
+      "venue": "H"
+     },
+     {
+      "opponent": "Liverpool (EFL Trophy)",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-11-10",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Port Vale (FA Cup)",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Peterborough United",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Stockport County",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "AFC Wimbledon",
+      "score": "4-1",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-11-21",
+      "venue": "H"
+     },
+     {
+      "opponent": "Barnet (EFL Trophy)",
+      "score": "2-4",
+      "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+      "date": "2026-11-10",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-04-06",
+     "home": "Leyton Orient",
+     "away": "Huddersfield Town",
+     "score": "1-2",
+     "competition": "League One",
+     "source_url": "https://www.sportsmole.co.uk/football/huddersfield-town/league-one-promotion-race/preview/leyton-orient-vs-huddersfield-prediction-team-news-lineups_595121.html"
+    },
+    {
+     "date": "2025-08-02",
+     "home": "Huddersfield Town",
+     "away": "Leyton Orient",
+     "score": "3-0",
+     "competition": "League One",
+     "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/"
+    },
+    {
+     "date": "2025-05-03",
+     "home": "Huddersfield Town",
+     "away": "Leyton Orient",
+     "score": "1-4",
+     "competition": "League One",
+     "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/"
+    },
+    {
+     "date": "2024-11-26",
+     "home": "Leyton Orient",
+     "away": "Huddersfield Town",
+     "score": "0-2",
+     "competition": "League One",
+     "source_url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/huddersfield-town-leyton-orient-8573736/",
+     "title": "wincomparator.com (Huddersfield-Orient)"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/huddersfield-town/league-one-promotion-race/preview/leyton-orient-vs-huddersfield-prediction-team-news-lineups_595121.html",
+     "title": "sportsmole.co.uk (Orient-Huddersfield)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T16:15:00Z",
+   "competition": "Ligue 1 (jornada 14)",
+   "country": "Francia",
+   "home": "PSG",
+   "away": "Paris FC",
+   "homeOdds": 1.44,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.24,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "PSG lidera la Ligue 1 con 32 puntos en 13 partidos (10-2-1, diferencia +17); Paris FC es 3.º con 24 puntos (7-3-3, diferencia +10).",
+    "PSG empató 1-1 en Aston Villa en Champions (8 dic), ganó 2-0 en Toulouse (4 dic), 2-0 a Lorient (28 nov), empató 2-2 con Roma en Champions (25 nov) y ganó 3-2 en Niza (21 nov).",
+    "Paris FC empató 0-0 con Le Mans (5 dic), perdió 0-1 en Brest (27 nov), ganó 4-0 a Angers (22 nov), 1-0 en Auxerre (7 nov) y 3-1 a Mónaco (1 nov).",
+    "Cruces: Paris FC 2-1 PSG (17 may 2026), PSG 0-1 Paris FC (Copa de Francia, 12 ene 2026) y PSG 2-1 Paris FC (4 ene 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Paris FC ya le ganó a PSG dos veces en 2026 (liga en mayo y Copa en enero); no es un rival que PSG venza con facilidad.",
+    "🔴 La página lista ausentes (Longoni, Ruiz, Kvaratskhelia, Doué) sin decir de qué equipo ni el motivo; no los usé como bajas.",
+    "🔴 PSG jugó Champions el 8 dic fuera de casa; no encontré la alineación probable. Los resultados no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Aston Villa (Champions)",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+      "date": "2026-12-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Toulouse",
+      "score": "2-0",
+      "source_url": "https://www.sportsmole.co.uk/football/toulouse/preview/toulouse-vs-psg-prediction-team-news-lineups_610307.html",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Lorient",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Roma (Champions)",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+      "date": "2026-11-25",
+      "venue": "H"
+     },
+     {
+      "opponent": "Niza",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+      "date": "2026-11-21",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Le Mans",
+      "score": "0-0",
+      "source_url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Brest",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Angers",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Auxerre",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+      "date": "2026-11-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Mónaco",
+      "score": "3-1",
+      "source_url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+      "date": "2026-11-01",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-05-17",
+     "home": "Paris FC",
+     "away": "PSG",
+     "score": "2-1",
+     "competition": "Ligue 1",
+     "source_url": "https://ratingbet.com/football/match/paris-fc-2-vs-paris-saint-germain-2/"
+    },
+    {
+     "date": "2026-01-12",
+     "home": "PSG",
+     "away": "Paris FC",
+     "score": "0-1",
+     "competition": "Copa de Francia",
+     "source_url": "https://ratingbet.com/football/match/paris-fc-2-vs-paris-saint-germain-2/"
+    },
+    {
+     "date": "2026-01-04",
+     "home": "PSG",
+     "away": "Paris FC",
+     "score": "2-1",
+     "competition": "Ligue 1",
+     "source_url": "https://ratingbet.com/football/match/paris-fc-2-vs-paris-saint-germain-2/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/psg-paris-fc-8532525/",
+     "title": "wincomparator.com (PSG-Paris FC)"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/toulouse/preview/toulouse-vs-psg-prediction-team-news-lineups_610307.html",
+     "title": "sportsmole.co.uk (Toulouse-PSG)"
+    },
+    {
+     "url": "https://ratingbet.com/football/match/paris-fc-2-vs-paris-saint-germain-2/",
+     "title": "ratingbet.com (PSG-Paris FC)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T14:30:00Z",
+   "competition": "Bundesliga (jornada 13)",
+   "country": "Alemania",
+   "home": "VfB Stuttgart",
+   "away": "Union Berlín",
+   "homeOdds": 1.41,
+   "probs": {
+    "home": 0.52,
+    "draw": 0.26,
+    "away": 0.22
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Stuttgart es 12.º con 14 puntos en 12 partidos (4-2-6, diferencia -3); Union Berlín es 17.º con 7 puntos (1-4-7, diferencia -20).",
+    "Stuttgart perdió 0-1 con Lille en Champions (9 dic), 2-5 en Elversberg (6 dic), ganó 2-1 a Dynamo Dresde por la Copa (1 dic), empató 2-2 con Frankfurt (28 nov) y perdió 0-2 en Inter (25 nov).",
+    "Union perdió 1-2 con Hamburgo (5 dic), 1-2 en Mainz (28 nov), 1-5 con Leipzig (21 nov), 0-2 en Friburgo (8 nov) y empató 1-1 con Colonia (1 nov).",
+    "Cruces: Stuttgart 1-1 Union (18 ene 2026), Union 2-1 Stuttgart (23 ago 2025) y Union 4-4 Stuttgart (19 abr 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Stuttgart viene de dos derrotas seguidas (2-5 en Elversberg y 0-1 con Lille) y de jugar Champions entre semana; no está en su mejor momento.",
+    "🔴 Lista ausentes (Chabot, Spalt, Uduokhai, Juranovic, Nsoki, Markgraf, Khedira) sin decir de qué equipo; no los usé.",
+    "🔴 Los resultados no traen año; los asumí de 2026-27. Union lleva 7 partidos sin ganar.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Lille (Champions)",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Elversberg",
+      "score": "2-5",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Dynamo Dresde (Copa)",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Eintracht Frankfurt",
+      "score": "2-2",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Inter (Champions)",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-11-25",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Hamburgo",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Mainz 05",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "RB Leipzig",
+      "score": "1-5",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-11-21",
+      "venue": "H"
+     },
+     {
+      "opponent": "Friburgo",
+      "score": "0-2",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-11-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Colonia",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+      "date": "2026-11-01",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-01-18",
+     "home": "VfB Stuttgart",
+     "away": "Union Berlín",
+     "score": "1-1",
+     "competition": "Bundesliga",
+     "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/"
+    },
+    {
+     "date": "2025-08-23",
+     "home": "Union Berlín",
+     "away": "VfB Stuttgart",
+     "score": "2-1",
+     "competition": "Bundesliga",
+     "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/"
+    },
+    {
+     "date": "2025-04-19",
+     "home": "Union Berlín",
+     "away": "VfB Stuttgart",
+     "score": "4-4",
+     "competition": "Bundesliga",
+     "source_url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/stuttgart-union-berlin-8596092/",
+     "title": "wincomparator.com (Stuttgart-Union)"
+    },
+    {
+     "url": "https://www.foresportia.com/en/prediction/bundesliga/vfb-stuttgart-1-fc-union-berlin-2026-12-12/",
+     "title": "foresportia.com (Stuttgart-Union)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  },
+  {
+   "kickoff": "2026-12-12T20:00:00Z",
+   "competition": "LaLiga (jornada 16)",
+   "country": "España",
+   "home": "Real Betis",
+   "away": "Racing Santander",
+   "homeOdds": 1.42,
+   "probs": {
+    "home": 0.54,
+    "draw": 0.25,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Betis es 4.º con 30 puntos en 15 partidos (9-3-3, diferencia +5); Racing es 10.º con 20 puntos (6-2-7, diferencia -11).",
+    "Betis empató 0-0 con Como en Champions (9 dic), ganó 6-5 en el Atlético (6 dic), 3-1 en Extremadura por la Copa (1 dic), perdió 0-1 con Rayo (28 nov) y ganó 2-0 en Slovan Bratislava (24 nov).",
+    "Racing perdió 1-2 con La Coruña (5 dic) y 1-3 en Reus por la Copa (1 dic), ganó 3-1 en Levante (27 nov), 3-2 a Real Sociedad (22 nov) y 2-1 en Málaga (7 nov).",
+    "Gidstats: en sus últimos cinco partidos Betis suma 12 goles a favor y 8 en contra, con 3 victorias, 1 empate y 1 derrota.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Betis recibe muchos goles (8 en cinco partidos, 5 en el Atlético) y jugó Champions el 9 dic; Racing marca (3 goles en dos de sus últimos cuatro de liga).",
+    "🔴 Algunas páginas ponen el partido el 13 dic (por ejemplo foresportia y sporza); usé el sábado 12 dic a las 20:00 UTC de tu captura.",
+    "🔴 Lista ausentes (Bellerín, Lo Celso, Mantilla, Gueye, García) sin decir de qué equipo; no los usé. Los cruces directos que hay son de 2012 y 2018; no son útiles.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Como (Champions)",
+      "score": "0-0",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Atlético de Madrid",
+      "score": "6-5",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "CD Extremadura (Copa)",
+      "score": "3-1",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Rayo Vallecano",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Slovan Bratislava (Champions)",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-11-24",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Deportivo La Coruña",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Reus (Copa)",
+      "score": "1-3",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Levante",
+      "score": "3-1",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Real Sociedad",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Málaga",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2018-12-06",
+     "home": "Real Betis",
+     "away": "Racing Santander",
+     "score": "4-0",
+     "competition": "Copa del Rey",
+     "source_url": "https://starting11.com/es/fixtures/real-betis-vs-racing-santander"
+    },
+    {
+     "date": "2018-11-01",
+     "home": "Racing Santander",
+     "away": "Real Betis",
+     "score": "0-1",
+     "competition": "Copa del Rey",
+     "source_url": "https://starting11.com/es/fixtures/real-betis-vs-racing-santander"
+    },
+    {
+     "date": "2012-03-25",
+     "home": "Real Betis",
+     "away": "Racing Santander",
+     "score": "1-1",
+     "competition": "LaLiga",
+     "source_url": "https://starting11.com/es/fixtures/real-betis-vs-racing-santander"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/betis-racing-santander-8586565/",
+     "title": "wincomparator.com (Betis-Racing)"
+    },
+    {
+     "url": "https://gidstats.com/es/futbol/la-liga/2026-12-12-1570484-real-betis-racing-santander/",
+     "title": "gidstats.com (Betis-Racing)"
+    },
+    {
+     "url": "https://starting11.com/es/fixtures/real-betis-vs-racing-santander",
+     "title": "starting11.com (Betis-Racing)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-11T01:01:25Z"
+  }
+ ]
+}
