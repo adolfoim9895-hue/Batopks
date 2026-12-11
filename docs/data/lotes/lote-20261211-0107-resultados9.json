@@ -1,0 +1,155 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-11T01:05:57Z",
+ "results": [
+  {
+   "id": "2026-12-10-az-alkmaar-sturm-graz",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "82",
+     "team": "home",
+     "player": "Bendegúz Kovács"
+    }
+   ],
+   "redCards": [
+    {
+     "minute": "51",
+     "team": "home",
+     "player": "Ro-Zangelo Daal",
+     "type": "2a"
+    }
+   ],
+   "source_url": "https://www.laola1.at/de/red/fussball/europa-league/spielbericht/sturm-geht-gegen-alkmaar-in-ueberzahl-baden/",
+   "source_date": "2026-12-10"
+  },
+  {
+   "id": "2026-12-10-trabzonspor-jablonec",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "34",
+     "team": "home",
+     "player": "Paul Onuachu"
+    },
+    {
+     "minute": "90+1",
+     "team": "home",
+     "player": "Fabinho",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://www.espn.co.uk/football/match/_/gameId/401915796",
+   "source_date": "2026-12-10"
+  },
+  {
+   "id": "2026-12-10-bournemouth-viktoria-plzen",
+   "score": {
+    "home": 2,
+    "away": 3
+   },
+   "ht": {
+    "home": 2,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "7",
+     "team": "home",
+     "player": "Junior Kroupi"
+    },
+    {
+     "minute": "17",
+     "team": "away",
+     "player": "Christophe Kabongo"
+    },
+    {
+     "minute": "40",
+     "team": "home",
+     "player": "Amine Adli"
+    },
+    {
+     "minute": "46",
+     "team": "away",
+     "player": "Filip Prebsl"
+    },
+    {
+     "minute": "66",
+     "team": "away",
+     "player": "Tobiás Paliscák"
+    }
+   ],
+   "source_url": "https://aroundprague.cz/en/news/sport/who-won-bournemouth-vs-viktoria-plzen-plzen-beat-bournemouth-3-2-after-twice",
+   "source_date": "2026-12-10"
+  },
+  {
+   "id": "2026-12-10-hearts-borac-banja-luka",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "90+3",
+     "team": "home",
+     "player": "Josh McPake"
+    }
+   ],
+   "source_url": "https://www.vavel.com/en/football/2026/12/10/1283104-hearts-vs-borac-banja-luka-live-latest-score-goals-and-europa-conference-league-updates.html",
+   "source_date": "2026-12-10"
+  },
+  {
+   "id": "2026-12-10-brighton-as-monaco",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "6",
+     "team": "home",
+     "player": "Ibrahim Osman"
+    },
+    {
+     "minute": "54",
+     "team": "home",
+     "player": "Yasin Ayari"
+    },
+    {
+     "minute": "73",
+     "team": "away",
+     "player": "Edan Diop"
+    },
+    {
+     "minute": "75",
+     "team": "away",
+     "player": "Edan Diop"
+    }
+   ],
+   "source_url": "https://www.espn.co.uk/football/match/_/gameId/401915732",
+   "source_date": "2026-12-10"
+  }
+ ]
+}
