@@ -1,0 +1,451 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-12T23:16:18Z",
+ "results": [
+  {
+   "id": "2026-12-11-al-qadsiah-al-fateh-sc",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "27",
+     "team": "home",
+     "player": "Mateo Retegui"
+    },
+    {
+     "minute": "40",
+     "team": "away",
+     "player": "Mourad Batna"
+    },
+    {
+     "minute": "90",
+     "team": "home",
+     "player": "Mohammed Hamad Al-Qahtani"
+    }
+   ],
+   "source_url": "https://www.sofascore.com/football/match/al-qadsiah-al-fateh/yvxsCvx#id:17530848",
+   "source_date": "2026-12-11"
+  },
+  {
+   "id": "2026-12-11-fc-universitatea-cluj-cfr-cluj",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "41",
+     "team": "home",
+     "player": "Florent Poulolo"
+    },
+    {
+     "minute": "67",
+     "team": "home",
+     "player": "Dorin Codrea"
+    }
+   ],
+   "source_url": "https://www.flashscore.co.uk/match/football/cfr-cluj-4KfIhq7B/u-cluj-Us6gkXaT/",
+   "source_date": "2026-12-11"
+  },
+  {
+   "id": "2026-12-11-sc-heracles-volendam",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "ht": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "17",
+     "team": "home",
+     "player": "Maurice Wrusch"
+    },
+    {
+     "minute": "26",
+     "team": "home",
+     "player": "Damon Mirani"
+    },
+    {
+     "minute": "33",
+     "team": "home",
+     "player": "Chafik Abbas"
+    },
+    {
+     "minute": "80",
+     "team": "home",
+     "player": "David Tomić"
+    }
+   ],
+   "source_url": "https://www.flashscore.com/match/football/fc-volendam-6VbkuOqa/heracles-bB3JbZpA/",
+   "source_date": "2026-12-11"
+  },
+  {
+   "id": "2026-12-12-hertha-berlin-sv-darmstadt-98",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "5",
+     "team": "home",
+     "player": "Jón Dagur Thorsteinsson"
+    },
+    {
+     "minute": "44",
+     "team": "away",
+     "player": "Merveille Papela"
+    }
+   ],
+   "source_url": "https://sport.sky.de/fussball/hertha-bsc-vs-darmstadt/spielbericht/563744",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-vfb-stuttgart-union-berlin",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "37",
+     "team": "home",
+     "player": "Chris Führich"
+    },
+    {
+     "minute": "65",
+     "team": "home",
+     "player": "Bilal El Khannouss"
+    },
+    {
+     "minute": "75",
+     "team": "away",
+     "player": "Tom Rothe"
+    }
+   ],
+   "source_url": "https://sport.sky.de/fussball/stuttgart-vs-union-berlin/live/7365092304075504232",
+   "source_date": "2026-12-12",
+   "redCards": [
+    {
+     "minute": "36",
+     "team": "away",
+     "player": "Derrick Köhn",
+     "type": "2a"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-wolves-millwall",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "56",
+     "team": "home",
+     "player": "Fer López"
+    },
+    {
+     "minute": "58",
+     "team": "away",
+     "player": "Mark Sykes"
+    }
+   ],
+   "source_url": "https://www.espn.com/soccer/match/_/gameId/401880089",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-west-ham-bristol-city",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "70",
+     "team": "home",
+     "player": "Divine Mukasa"
+    },
+    {
+     "minute": "77",
+     "team": "home",
+     "player": "Pablo Felipe"
+    }
+   ],
+   "source_url": "https://www.espn.com/soccer/match/_/gameId/401880090/bristol-city-west-ham-united",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-bradford-city-afc-wimbledon",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "11",
+     "team": "home",
+     "player": "Adam Phillips"
+    },
+    {
+     "minute": "48",
+     "team": "home",
+     "player": "Will Swan"
+    },
+    {
+     "minute": "58",
+     "team": "away",
+     "player": "Jayden Stockley"
+    }
+   ],
+   "source_url": "https://www.bradfordcityafc.com/news/2026/december/12/bantams-victorious-over-afc-wimbledon",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-huddersfield-town-leyton-orient",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "12",
+     "team": "home",
+     "player": "Joe Low"
+    }
+   ],
+   "source_url": "https://www.playmakerstats.com/match/2026-12-12-huddersfield-town-leyton-orient/12261869",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-psg-paris-fc",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "10",
+     "team": "home",
+     "player": "Vitinha",
+     "type": "pen"
+    },
+    {
+     "minute": "42",
+     "team": "home",
+     "player": "Quentin Ndjantou"
+    }
+   ],
+   "source_url": "https://www.psg.fr/matchs/football-masculin/20262027/paris-vs-pfc-2026-12-12",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-al-nassr-riyadh-al-shabab-riyadh",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "28",
+     "team": "away",
+     "player": "Daniel Podence"
+    },
+    {
+     "minute": "58",
+     "team": "home",
+     "player": "Cristiano Ronaldo"
+    },
+    {
+     "minute": "84",
+     "team": "home",
+     "player": "Samú Costa"
+    }
+   ],
+   "source_url": "https://www.flashscore.com/match/football/al-nassr-h4I89ZuE/al-shabab-Gzqmz0ya/",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-fcsb-sepsi-osk",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "ht": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "5",
+     "team": "home",
+     "player": "Risto Radunović",
+     "type": "pen"
+    },
+    {
+     "minute": "23",
+     "team": "home",
+     "player": "Arnold Garita"
+    },
+    {
+     "minute": "33",
+     "team": "home",
+     "player": "Andre Duarte"
+    }
+   ],
+   "source_url": "https://www.clasicradio.ro/fcsb-invinge-sepsi-osk-cu-3-0-in-etapa-19-a-superligii/",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-sk-rapid-viena-sv-ried",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "17",
+     "team": "home",
+     "player": "Petter Nosa Dahl"
+    },
+    {
+     "minute": "32",
+     "team": "home",
+     "player": "Ercan Kara"
+    },
+    {
+     "minute": "65",
+     "team": "home",
+     "player": "Ercan Kara"
+    },
+    {
+     "minute": "69",
+     "team": "home",
+     "player": "Petter Nosa Dahl"
+    }
+   ],
+   "source_url": "https://sport.orf.at/stories/3166230/",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-young-boys-fc-lausanne-sport",
+   "score": {
+    "home": 5,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "44",
+     "team": "home",
+     "player": "Samuel Essende"
+    },
+    {
+     "minute": "50",
+     "team": "home",
+     "player": "Samuel Essende"
+    },
+    {
+     "minute": "57",
+     "team": "home",
+     "player": "Moritz Jenz"
+    },
+    {
+     "minute": "59",
+     "team": "home",
+     "player": "Samuel Essende"
+    },
+    {
+     "minute": "71",
+     "team": "home",
+     "player": "Karim Sow",
+     "type": "og"
+    },
+    {
+     "minute": "77",
+     "team": "away"
+    }
+   ],
+   "source_url": "https://www.srf.ch/sport/resultcenter/live/football/1844988",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-12-real-betis-racing-santander",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "30",
+     "team": "away",
+     "player": "Yassir Zabiri"
+    },
+    {
+     "minute": "66",
+     "team": "home",
+     "player": "Isco"
+    }
+   ],
+   "source_url": "https://zona.palmsbet.pe/football/match/fb-m-548392",
+   "source_date": "2026-12-12"
+  }
+ ]
+}
