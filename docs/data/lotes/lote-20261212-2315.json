@@ -1,0 +1,770 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-12T23:13:20Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-14T19:45:00Z",
+   "competition": "Serie A (jornada 15)",
+   "country": "Italia",
+   "home": "Juventus",
+   "away": "Monza",
+   "homeOdds": 1.44,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.23,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Juventus es 7.º con 24 puntos; Monza es 14.º con 13.",
+    "Juventus ganó 4-0 a Udinese (6 dic), perdió 0-3 en Como (29 nov), ganó 4-0 a Venezia (22 nov), empató 2-2 en Fiorentina (8 nov) y ganó 2-0 al Napoli (1 nov).",
+    "Monza ganó 2-0 a Como (5 dic) y 3-0 a Fiorentina (23 nov), pero perdió 0-4 en Roma, 0-1 con Atalanta y 1-2 en Bologna.",
+    "En casa Juventus ganó sus tres últimos partidos de liga sin recibir gol (4-0, 4-0 y 2-0).",
+    "Cruces: Juventus ganó los últimos cuatro (2-0, 2-1, 2-0 y 2-1 entre 2023 y 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Bajas de Juventus según forebet: K. Thuram (rodilla), K. Yildiz (pie) y M. Locatelli (menisco). Son titulares.",
+    "🔴 Monza viene de ganar dos de sus tres últimos en casa y Juventus perdió 0-3 en su último partido fuera.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Udinese",
+      "score": "4-0",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Como",
+      "score": "0-3",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "Venezia",
+      "score": "4-0",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Fiorentina",
+      "score": "2-2",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-11-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Napoli",
+      "score": "2-0",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-11-01",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Como",
+      "score": "2-0",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Roma",
+      "score": "0-4",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "Fiorentina",
+      "score": "3-0",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-11-23",
+      "venue": "H"
+     },
+     {
+      "opponent": "Atalanta",
+      "score": "0-1",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-11-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Bologna",
+      "score": "1-2",
+      "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+      "date": "2026-10-31",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2025-04-27",
+     "home": "Juventus",
+     "away": "Monza",
+     "score": "2-0",
+     "competition": "Serie A",
+     "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/"
+    },
+    {
+     "date": "2024-12-22",
+     "home": "Monza",
+     "away": "Juventus",
+     "score": "1-2",
+     "competition": "Serie A",
+     "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/"
+    },
+    {
+     "date": "2024-05-25",
+     "home": "Juventus",
+     "away": "Monza",
+     "score": "2-0",
+     "competition": "Serie A",
+     "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/"
+    },
+    {
+     "date": "2023-12-01",
+     "home": "Monza",
+     "away": "Juventus",
+     "score": "1-2",
+     "competition": "Serie A",
+     "source_url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "K. Thuram",
+     "status": "out",
+     "detail": "operación de rodilla, hasta 01/01/2027",
+     "source_url": "https://www.forebet.com/en/football/matches/juventus-monza-2496633",
+     "source_date": "2026-12-12"
+    },
+    {
+     "team": "home",
+     "player": "K. Yildiz",
+     "status": "out",
+     "detail": "fractura en el pie, hasta 31/12/2026",
+     "source_url": "https://www.forebet.com/en/football/matches/juventus-monza-2496633",
+     "source_date": "2026-12-12"
+    },
+    {
+     "team": "home",
+     "player": "M. Locatelli",
+     "status": "out",
+     "detail": "lesión de menisco, hasta 07/01/2027",
+     "source_url": "https://www.forebet.com/en/football/matches/juventus-monza-2496633",
+     "source_date": "2026-12-12"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://gainblers.com/us/bets/football/italy/serie-a/juventus-monza/",
+     "title": "gainblers.com (Juventus-Monza)"
+    },
+    {
+     "url": "https://www.forebet.com/en/football/matches/juventus-monza-2496633",
+     "title": "forebet.com (Juventus-Monza)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-12T23:13:20Z"
+  },
+  {
+   "kickoff": "2026-12-14T20:15:00Z",
+   "competition": "Liga Portugal (jornada 14)",
+   "country": "Portugal",
+   "home": "Benfica",
+   "away": "SC Braga",
+   "homeOdds": 1.45,
+   "probs": {
+    "home": 0.54,
+    "draw": 0.26,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Benfica es 2.º con 34 puntos en 13 (11-1-1, +28); Braga es 7.º con 21 (6-3-4).",
+    "Benfica ganó 6-1 al OFI Creta (Europa League, 10 dic), 4-0 en Nacional (5 dic) y 4-0 a Famalicão (30 nov); perdió 0-4 en Plzeň (26 nov).",
+    "Braga perdió 0-1 en Brann (Conference, 10 dic), ganó 3-2 a Arouca (5 dic), empató 1-1 en Casa Pia (30 nov) y ganó 4-0 al KuPS (26 nov).",
+    "Benfica no le gana a Braga en los últimos cuatro cruces: 2-2 (may 2026), 1-3 en Copa de la Liga (ene 2026), 2-2 (dic 2025) y 1-1 (may 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Braga no ha perdido con Benfica en los últimos cuatro cruces (3 empates y 1 victoria).",
+    "🔴 La página lista 12 ausentes (Araujo, Barreiro, Ríos, Ivanović, Wind y otros) sin decir de qué equipo; varios parecen de Benfica. No los usé.",
+    "🔴 Los dos jugaron en Europa el jueves 10 dic. Los resultados de wincomparator no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "OFI Creta (Europa League)",
+      "score": "6-1",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-12-10",
+      "venue": "H"
+     },
+     {
+      "opponent": "Nacional",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Famalicão",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-11-30",
+      "venue": "H"
+     },
+     {
+      "opponent": "Viktoria Plzeň (Europa League)",
+      "score": "0-4",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-11-26",
+      "venue": "A"
+     },
+     {
+      "opponent": "Torreense (Copa)",
+      "score": "3-1",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-11-22",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Brann (Conference)",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-12-10",
+      "venue": "A"
+     },
+     {
+      "opponent": "Arouca",
+      "score": "3-2",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Casa Pia",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-11-30",
+      "venue": "A"
+     },
+     {
+      "opponent": "KuPS (Conference)",
+      "score": "4-0",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-11-26",
+      "venue": "H"
+     },
+     {
+      "opponent": "Vitória Guimarães (Copa)",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+      "date": "2026-11-21",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-05-11",
+     "home": "Benfica",
+     "away": "SC Braga",
+     "score": "2-2",
+     "competition": "Liga Portugal",
+     "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/"
+    },
+    {
+     "date": "2026-01-07",
+     "home": "Benfica",
+     "away": "SC Braga",
+     "score": "1-3",
+     "competition": "Copa de la Liga",
+     "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/"
+    },
+    {
+     "date": "2025-12-28",
+     "home": "SC Braga",
+     "away": "Benfica",
+     "score": "2-2",
+     "competition": "Liga Portugal",
+     "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/"
+    },
+    {
+     "date": "2025-05-17",
+     "home": "SC Braga",
+     "away": "Benfica",
+     "score": "1-1",
+     "competition": "Liga Portugal",
+     "source_url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/benfica-lisbon-sporting-braga-8597797/",
+     "title": "wincomparator.com (Benfica-Braga)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-12T23:13:20Z"
+  },
+  {
+   "kickoff": "2026-12-14T13:00:00Z",
+   "competition": "Premier League de Azerbaiyán",
+   "country": "Azerbaiyán",
+   "home": "Turan Tovuz",
+   "away": "Araz PFK",
+   "homeOdds": 1.3,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "Solo pude verificar con fecha un resultado reciente de Turan (1-0 en Qarabag, 6 nov 2026); no llego a 3.",
+   "reasoning": [],
+   "warnings": [
+    "🔴 Araz es último con 4 puntos en 14 partidos (0-4-10) y perdió 1-2 con Qarabag (7 dic) y 1-3 con Neftchi (22 nov), pero de Turan no hay datos suficientes.",
+    "🔴 Varias páginas ponen este partido el domingo 13 dic a las 16:00 UTC; tu captura dice lunes 05:00 (13:00 UTC). Revisa la fecha.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-12T23:13:20Z"
+  },
+  {
+   "kickoff": "2026-12-14T15:15:00Z",
+   "competition": "Premier League de Azerbaiyán (jornada 15)",
+   "country": "Azerbaiyán",
+   "home": "Neftchi Bakú",
+   "away": "Imisli FK",
+   "homeOdds": 1.27,
+   "probs": {
+    "home": 0.64,
+    "draw": 0.21,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Neftchi es líder con 30 puntos en 13 partidos (9-3-1).",
+    "Neftchi ganó 2-0 en Safa (7 dic), 3-0 a Safa en Copa (2 dic), 1-0 a Zira (27 nov), 3-1 en Araz (22 nov) y 1-0 a Kapaz (6 nov).",
+    "Imisli empató 1-1 en Sabah (1 dic), perdió 1-3 con Safa (27 nov), empató 2-2 con Zira (20 nov) y 0-0 con Sumgayit (8 nov), y perdió 0-1 en Kapaz (1 nov).",
+    "Cruces: Imisli 2-3 Neftchi (11 sep 2026), Neftchi 6-0 (mar 2026) e Imisli ganó 3-2 en Bakú (nov 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Neftchi gana pero por poco: tres de sus últimas cinco victorias fueron 1-0.",
+    "🔴 No encontré bajas ni sanciones de ninguno de los dos. El resultado de Imisli del 5 dic (con Gabala) no lo encontré.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Safa",
+      "score": "2-0",
+      "source_url": "https://www.wincomparator.com/predictions/safa-neftchi-8704493/",
+      "date": "2026-12-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Safa (Copa)",
+      "score": "3-0",
+      "source_url": "https://www.soccervital.com/safa-baku-vs-neftchi-baku-soccer-prediction-jggaag8j9.html",
+      "date": "2026-12-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Zira",
+      "score": "1-0",
+      "source_url": "https://www.soccervital.com/safa-baku-vs-neftchi-baku-soccer-prediction-jggaag8j9.html",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Araz",
+      "score": "3-1",
+      "source_url": "https://www.soccervital.com/safa-baku-vs-neftchi-baku-soccer-prediction-jggaag8j9.html",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Kapaz",
+      "score": "1-0",
+      "source_url": "https://www.soccervital.com/safa-baku-vs-neftchi-baku-soccer-prediction-jggaag8j9.html",
+      "date": "2026-11-06",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Sabah",
+      "score": "1-1",
+      "source_url": "https://www.soccervital.com/imisli-fk-vs-qabala-soccer-prediction-jggaagagg.html",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Safa",
+      "score": "1-3",
+      "source_url": "https://www.soccervital.com/imisli-fk-vs-qabala-soccer-prediction-jggaagagg.html",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Zira",
+      "score": "2-2",
+      "source_url": "https://www.soccervital.com/imisli-fk-vs-qabala-soccer-prediction-jggaagagg.html",
+      "date": "2026-11-20",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sumgayit",
+      "score": "0-0",
+      "source_url": "https://www.soccervital.com/imisli-fk-vs-safa-baku-soccer-prediction-jgga2829g.html",
+      "date": "2026-11-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Kapaz",
+      "score": "0-1",
+      "source_url": "https://www.soccervital.com/imisli-fk-vs-safa-baku-soccer-prediction-jgga2829g.html",
+      "date": "2026-11-01",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-09-11",
+     "home": "Imisli FK",
+     "away": "Neftchi Bakú",
+     "score": "2-3",
+     "competition": "Premier League Azerbaiyán",
+     "source_url": "https://starting11.com/fixtures/neftchi-baku-vs-imisli-fk"
+    },
+    {
+     "date": "2026-03-20",
+     "home": "Neftchi Bakú",
+     "away": "Imisli FK",
+     "score": "6-0",
+     "competition": "Premier League Azerbaiyán",
+     "source_url": "https://starting11.com/fixtures/neftchi-baku-vs-imisli-fk"
+    },
+    {
+     "date": "2025-11-23",
+     "home": "Neftchi Bakú",
+     "away": "Imisli FK",
+     "score": "2-3",
+     "competition": "Premier League Azerbaiyán",
+     "source_url": "https://starting11.com/fixtures/neftchi-baku-vs-imisli-fk"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/safa-neftchi-8704493/",
+     "title": "wincomparator.com (Safa-Neftchi)"
+    },
+    {
+     "url": "https://www.soccervital.com/safa-baku-vs-neftchi-baku-soccer-prediction-jggaag8j9.html",
+     "title": "soccervital (Safa-Neftchi)"
+    },
+    {
+     "url": "https://www.soccervital.com/imisli-fk-vs-qabala-soccer-prediction-jggaagagg.html",
+     "title": "soccervital (Imisli-Gabala)"
+    },
+    {
+     "url": "https://www.soccervital.com/imisli-fk-vs-safa-baku-soccer-prediction-jgga2829g.html",
+     "title": "soccervital (Imisli-Safa)"
+    },
+    {
+     "url": "https://starting11.com/fixtures/neftchi-baku-vs-imisli-fk",
+     "title": "starting11 (Neftchi-Imisli)"
+    },
+    {
+     "url": "https://www.voetbalwedden.net/wedstrijden/fk-neftchi-imisli-fk",
+     "title": "voetbalwedden (Neftchi-Imisli)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-12T23:13:20Z"
+  },
+  {
+   "kickoff": "2026-12-14T18:30:00Z",
+   "competition": "NB I Hungría (jornada 17)",
+   "country": "Hungría",
+   "home": "Ferencváros",
+   "away": "Puskás Akadémia",
+   "homeOdds": 1.44,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.23,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Ferencváros es líder con 32 puntos en 16 (9-5-2); Puskás es 4.º con 25 (8-1-7).",
+    "Ferencváros perdió 1-2 en Lech Poznań (Europa League, 10 dic), pero ganó 3-0 y 1-0 al Honvéd (6 y 3 dic) y 1-0 al ZTE (29 nov).",
+    "Puskás perdió 2-4 con Vasas (6 dic), empató 3-3 en Paks (29 nov) y perdió 1-2 con MTK (21 nov): suma tres partidos sin ganar.",
+    "Ferencváros ganó los últimos tres cruces, todos 2-1 (ago 2026, abr 2026 y nov 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Ferencváros jugó Europa League el jueves y perdió 1-3 en casa con Győr hace tres semanas.",
+    "🔴 Las páginas no coinciden en la hora (12 dic 16:00 y 14 dic 13:30); usé la de tu captura (lunes 18:30 UTC).",
+    "🔴 La página no lista bajas. Los resultados de wincomparator no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Lech Poznań (Europa League)",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-12-10",
+      "venue": "A"
+     },
+     {
+      "opponent": "Budapest Honvéd",
+      "score": "3-0",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Budapest Honvéd",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-12-03",
+      "venue": "H"
+     },
+     {
+      "opponent": "Zalaegerszeg",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Celje (Europa League)",
+      "score": "0-0",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-11-26",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Vasas",
+      "score": "2-4",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Paks",
+      "score": "3-3",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "MTK Budapest",
+      "score": "1-2",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-11-21",
+      "venue": "H"
+     },
+     {
+      "opponent": "Kisvárda",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-11-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Debrecen",
+      "score": "1-3",
+      "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+      "date": "2026-11-01",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-30",
+     "home": "Puskás Akadémia",
+     "away": "Ferencváros",
+     "score": "1-2",
+     "competition": "NB I",
+     "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/"
+    },
+    {
+     "date": "2026-04-14",
+     "home": "Ferencváros",
+     "away": "Puskás Akadémia",
+     "score": "2-1",
+     "competition": "NB I",
+     "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/"
+    },
+    {
+     "date": "2025-11-30",
+     "home": "Puskás Akadémia",
+     "away": "Ferencváros",
+     "score": "1-2",
+     "competition": "NB I",
+     "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/"
+    },
+    {
+     "date": "2025-08-16",
+     "home": "Ferencváros",
+     "away": "Puskás Akadémia",
+     "score": "1-2",
+     "competition": "NB I",
+     "source_url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/ferencvarosi-tc-puskas-akademia-8568128/",
+     "title": "wincomparator.com (Ferencváros-Puskás)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-12T23:13:20Z"
+  },
+  {
+   "kickoff": "2026-12-14T16:00:00Z",
+   "competition": "Premier League de Ucrania",
+   "country": "Ucrania",
+   "home": "Karpaty Lviv",
+   "away": "Kryvbas Kryvyi Rih",
+   "homeOdds": 1.45,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "No encontré resultados recientes con fecha de esta temporada para ninguno de los dos; solo la tabla y el 1-4 de Karpaty en Kryvyi Rih (1 ago 2026).",
+   "reasoning": [],
+   "warnings": [
+    "🔴 Según la tabla de soccervital, Karpaty es 4.º (29 pts en 15) y Kryvbas 15.º (11 pts en 14), pero sin partidos fechados no se puede estimar.",
+    "🔴 Varias páginas ponen este partido el sábado 12 dic a las 16:00; tu captura dice lunes 08:00. Revisa si lo movieron.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-12T23:13:20Z"
+  }
+ ]
+}
