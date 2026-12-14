@@ -1,0 +1,350 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-14T18:55:47Z",
+ "results": [
+  {
+   "id": "2026-12-13-fk-qarabag-zira",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "45",
+     "team": "home",
+     "player": "Renaldo Cephas"
+    },
+    {
+     "minute": "59",
+     "team": "home",
+     "player": "Taofeek Ismaheel"
+    }
+   ],
+   "source_url": "https://m.dongqiudi.com/en/live/4595666",
+   "source_date": "2026-12-13"
+  },
+  {
+   "id": "2026-12-13-atletico-de-madrid-valencia",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "ht": {
+    "home": 2,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "18",
+     "team": "home",
+     "player": "Copete",
+     "type": "og"
+    },
+    {
+     "minute": "29",
+     "team": "away",
+     "player": "Umar Sadiq"
+    },
+    {
+     "minute": "34",
+     "team": "home",
+     "player": "Alejandro Grimaldo"
+    },
+    {
+     "minute": "44",
+     "team": "away",
+     "player": "Arnaut Danjuma"
+    }
+   ],
+   "redCards": [
+    {
+     "minute": "87",
+     "team": "away",
+     "player": "Hugo Duro"
+    }
+   ],
+   "source_url": "https://www.espn.co.uk/football/match/_/gameId/401882776/valencia-atletico-madrid",
+   "source_date": "2026-12-13"
+  },
+  {
+   "id": "2026-12-13-salzburgo-wolfsberger-ac",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "11",
+     "team": "away",
+     "player": "Karim Konaté",
+     "type": "og"
+    },
+    {
+     "minute": "24",
+     "team": "away",
+     "player": "Marco Sulzner"
+    },
+    {
+     "minute": "43",
+     "team": "home",
+     "player": "Anrie Chase"
+    },
+    {
+     "minute": "65",
+     "team": "home",
+     "player": "Valentin Zabransky"
+    }
+   ],
+   "source_url": "https://www.skysportaustria.at/remis-gegen-wac-salzburg-laesst-gegen-schlusslicht-punkte-liegen/",
+   "source_date": "2026-12-13"
+  },
+  {
+   "id": "2026-12-13-inter-torino",
+   "score": {
+    "home": 3,
+    "away": 3
+   },
+   "ht": {
+    "home": 1,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "8",
+     "team": "away",
+     "player": "Ché Adams"
+    },
+    {
+     "minute": "14",
+     "team": "home",
+     "player": "Nicolò Barella"
+    },
+    {
+     "minute": "29",
+     "team": "away",
+     "player": "Rolando Mandragora"
+    },
+    {
+     "minute": "50",
+     "team": "home",
+     "player": "Lautaro Martínez"
+    },
+    {
+     "minute": "60",
+     "team": "away",
+     "player": "Giovanni Simeone"
+    },
+    {
+     "minute": "89",
+     "team": "home",
+     "player": "Lautaro Martínez"
+    }
+   ],
+   "source_url": "https://www.tntsports.co.uk/football/serie-a/2026-2027/internazionale-torino_mtc21874060/live.shtml",
+   "source_date": "2026-12-13"
+  },
+  {
+   "id": "2026-12-13-linzer-ask-fk-austria-viena",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "61",
+     "team": "away",
+     "player": "Johannes Eggestein"
+    },
+    {
+     "minute": "66",
+     "team": "home",
+     "player": "Sasa Kalajdzic"
+    },
+    {
+     "minute": "71",
+     "team": "home",
+     "player": "Sasa Kalajdzic"
+    },
+    {
+     "minute": "90",
+     "team": "home",
+     "player": "Kasper Jørgensen"
+    },
+    {
+     "minute": "90+5",
+     "team": "home",
+     "player": "Moses Usor"
+    }
+   ],
+   "source_url": "https://www.skysportaustria.at/mediathek/highlights-lask-austria-wien-16-runde/",
+   "source_date": "2026-12-13"
+  },
+  {
+   "id": "2026-12-13-spezia-guidonia-montecelio-1937",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "30",
+     "team": "away",
+     "player": "Eetu Vertainen"
+    },
+    {
+     "minute": "67",
+     "team": "home",
+     "player": "Denis Cazzadori"
+    },
+    {
+     "minute": "71",
+     "team": "home",
+     "player": "Carmelo Limonelli"
+    },
+    {
+     "minute": "78",
+     "team": "away",
+     "player": "Andrea Errico"
+    },
+    {
+     "minute": "90+4",
+     "team": "home",
+     "player": "Simone Mazzocchi"
+    }
+   ],
+   "source_url": "https://oddspedia.com/football/spezia-nuova-monterosi-2067146",
+   "source_date": "2026-12-13"
+  },
+  {
+   "id": "2026-12-13-slavia-praga-slovan-liberec",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "7",
+     "team": "away",
+     "player": "Petr Juliš"
+    },
+    {
+     "minute": "35",
+     "team": "away",
+     "player": "Fallou Faye"
+    },
+    {
+     "minute": "45+3",
+     "team": "home",
+     "player": "Mubarak Suleiman"
+    }
+   ],
+   "source_url": "https://www.onlajny.com/match/index/date/2026-12-13/id/533914",
+   "source_date": "2026-12-13"
+  },
+  {
+   "id": "2026-12-13-ajax-cambuur",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "14",
+     "team": "home",
+     "player": "Julian Brandt"
+    },
+    {
+     "minute": "47",
+     "team": "away",
+     "player": "Morgan Costarelli"
+    },
+    {
+     "minute": "79",
+     "team": "home",
+     "player": "Oliver Edvardsen"
+    }
+   ],
+   "source_url": "https://heynatively.com/news/ajax-2026-12-14",
+   "source_date": "2026-12-13"
+  },
+  {
+   "id": "2026-12-14-neftchi-baku-imisli-fk",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "31",
+     "team": "home",
+     "player": "Breno Almeida"
+    }
+   ],
+   "source_url": "https://www.365scores.com/football/match/premier-league-5618/imisli-fk-neftchi-baku-5425-78392-5618",
+   "source_date": "2026-12-14"
+  },
+  {
+   "id": "2026-12-14-karpaty-lviv-kryvbas-kryvyi-rih",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "3",
+     "team": "away",
+     "player": "Kamenskyi"
+    },
+    {
+     "minute": "66",
+     "team": "home",
+     "player": "Fellipe"
+    },
+    {
+     "minute": "90",
+     "team": "away",
+     "player": "Rivas"
+    },
+    {
+     "minute": "90+5",
+     "team": "home",
+     "player": "Diedov"
+    }
+   ],
+   "source_url": "https://fckarpaty.org.ua/news/premier-liga-karpati-krivbas-22-zvit/",
+   "source_date": "2026-12-14"
+  }
+ ]
+}
