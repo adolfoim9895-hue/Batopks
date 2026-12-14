@@ -1,0 +1,200 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-14T18:50:18Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-16T08:30:00Z",
+   "competition": "Super League Indonesia",
+   "country": "Indonesia",
+   "home": "Persija Jakarta",
+   "away": "Madura United",
+   "homeOdds": 1.24,
+   "probs": {
+    "home": 0.56,
+    "draw": 0.25,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Persija es 2.º con 29 puntos en 14; Madura United es 4.º con 24 en 14: es un partido entre equipos de arriba.",
+    "Persija ganó 3-0 a Bali United (12 dic), perdió 0-1 en Isenmulang (8 dic), empató 0-0 en Bhayangkara (4 dic) y goleó 5-1 a Garudayaksa y 7-0 a Sumsel en casa.",
+    "Madura ganó 2-0 a Bali United (8 dic), empató 1-1 en Dewa United (4 dic), ganó 5-2 en Persijap por Copa (1 dic), empató 2-2 con Java United (28 nov) y perdió 0-1 en Garudayaksa (20 nov).",
+    "Cruces recientes: Persija 2-0 (ene 2026), Madura 0-1 Persija (oct 2025) y Madura 1-0 (abr 2025); historial muy parejo.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Madura United es 4.º y en el historial ganó tantos cruces como Persija; la cuota parece demasiado baja para el rival.",
+    "🔴 Persija perdió hace una semana en casa de un equipo de media tabla (0-1 en Isenmulang).",
+    "🔴 No encontré bajas ni el resultado de Madura del 12 dic. Los resultados de soccervital no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Bali United",
+      "score": "3-0",
+      "source_url": "https://www.soccervital.com/persija-vs-bali-united-soccer-prediction-jggaaja4j.html",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "Isenmulang Kalteng",
+      "score": "0-1",
+      "source_url": "https://www.soccervital.com/persija-vs-bali-united-soccer-prediction-jggaaja4j.html",
+      "date": "2026-12-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Bhayangkara FC",
+      "score": "0-0",
+      "source_url": "https://www.soccervital.com/persija-vs-bali-united-soccer-prediction-jggaaja4j.html",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Garudayaksa",
+      "score": "5-1",
+      "source_url": "https://www.soccervital.com/persija-vs-bali-united-soccer-prediction-jggaaja4j.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sumsel United",
+      "score": "7-0",
+      "source_url": "https://www.soccervital.com/persija-vs-bali-united-soccer-prediction-jggaaja4j.html",
+      "date": "2026-11-24",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Bali United",
+      "score": "2-0",
+      "source_url": "https://www.soccervital.com/persija-vs-bali-united-soccer-prediction-jggaaja4j.html",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Dewa United",
+      "score": "1-1",
+      "source_url": "https://www.soccervital.com/persepam-madura-utd-vs-bali-united-soccer-prediction-jggaag6j8.html",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Persijap (Copa)",
+      "score": "5-2",
+      "source_url": "https://www.soccervital.com/persepam-madura-utd-vs-bali-united-soccer-prediction-jggaag6j8.html",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Java United",
+      "score": "2-2",
+      "source_url": "https://www.soccervital.com/persepam-madura-utd-vs-bali-united-soccer-prediction-jggaag6j8.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Garudayaksa",
+      "score": "0-1",
+      "source_url": "https://www.soccervital.com/persepam-madura-utd-vs-bali-united-soccer-prediction-jggaag6j8.html",
+      "date": "2026-11-20",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-01-23",
+     "home": "Persija Jakarta",
+     "away": "Madura United",
+     "score": "2-0",
+     "competition": "Liga 1",
+     "source_url": "https://www.theyscored.com/head-to-head/madura-united-vs-persija"
+    },
+    {
+     "date": "2025-10-24",
+     "home": "Madura United",
+     "away": "Persija Jakarta",
+     "score": "0-1",
+     "competition": "Liga 1",
+     "source_url": "https://www.theyscored.com/head-to-head/madura-united-vs-persija"
+    },
+    {
+     "date": "2025-04-06",
+     "home": "Madura United",
+     "away": "Persija Jakarta",
+     "score": "1-0",
+     "competition": "Liga 1",
+     "source_url": "https://www.theyscored.com/head-to-head/madura-united-vs-persija"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.soccervital.com/persija-vs-bali-united-soccer-prediction-jggaaja4j.html",
+     "title": "soccervital (Persija-Bali United)"
+    },
+    {
+     "url": "https://www.soccervital.com/persepam-madura-utd-vs-bali-united-soccer-prediction-jggaag6j8.html",
+     "title": "soccervital (Madura-Bali United)"
+    },
+    {
+     "url": "https://www.theyscored.com/head-to-head/madura-united-vs-persija",
+     "title": "theyscored (historial Madura-Persija)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-14T18:50:18Z"
+  },
+  {
+   "kickoff": "2026-12-16T19:00:00Z",
+   "competition": "Challenger Pro League (aplazado de la jornada 13)",
+   "country": "Bélgica",
+   "home": "K Beerschot VA",
+   "away": "Club NXT",
+   "homeOdds": 1.34,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "De Club NXT no encontré 3 resultados de esta temporada con fecha y marcador claros.",
+   "reasoning": [],
+   "warnings": [
+    "🔴 Beerschot es líder: ganó 12 de sus 13 partidos de liga (último: 2-1 en Seraing, 12 dic). Pero sin datos del rival no puedo estimar.",
+    "🔴 Este partido estaba programado para el 5 dic; parece ser un partido aplazado. Revisa la hora en Novibet.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-14T18:50:18Z"
+  }
+ ]
+}
