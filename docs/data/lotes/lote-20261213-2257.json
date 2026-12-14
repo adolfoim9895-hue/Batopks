@@ -1,0 +1,335 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-13T22:55:00Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-15T17:30:00Z",
+   "competition": "Premier Soccer League (jornada 13)",
+   "country": "Sudáfrica",
+   "home": "Kaizer Chiefs",
+   "away": "TS Galaxy FC",
+   "homeOdds": 1.45,
+   "probs": {
+    "home": 0.5,
+    "draw": 0.29,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "0-0",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Kaizer Chiefs es 5.º con 17 puntos en 11 (4-5-2); TS Galaxy es 13.º con 8 (1-5-5).",
+    "Chiefs perdió 1-3 con Orlando Pirates en Copa (12 dic), ganó 2-1 en Milford (5 dic), perdió 0-1 en Chippa (28 nov), ganó 2-1 en Sundowns por Copa (22 nov) y 2-1 a Siwelele (8 nov).",
+    "TS Galaxy empató 1-1 con Richards Bay (6 dic), perdió 0-1 en Stellenbosch (27 nov), empató 0-0 en Polokwane (31 oct) y perdió 0-3 con Chiefs en Copa (27 oct).",
+    "Cruces: Chiefs 3-0 (Copa, oct 2026), Chiefs 2-0 (abr 2026), 0-0 (dic 2025) y 1-1 (abr 2025); históricamente el cruce tiene muchos empates.",
+    "Galaxy marca poco: según wincomparator, 0.17 goles por partido en sus últimos seis.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Chiefs juega mucho empate (5 en 11 de liga) y TS Galaxy era su 'bestia negra': antes del 2-0 de abril llevaba 9 cruces de liga sin ganarle.",
+    "🔴 Chiefs jugó Copa el sábado 12 dic (perdió 1-3); posible desgaste.",
+    "🔴 La página no lista bajas. Los resultados no traen año; los asumí de 2026-27.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Orlando Pirates (Copa)",
+      "score": "1-3",
+      "source_url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Milford FC",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Chippa United",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Mamelodi Sundowns (Copa)",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Siwelele FC (Copa)",
+      "score": "2-1",
+      "source_url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+      "date": "2026-11-08",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Richards Bay",
+      "score": "1-1",
+      "source_url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Stellenbosch",
+      "score": "0-1",
+      "source_url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Polokwane City",
+      "score": "0-0",
+      "source_url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+      "date": "2026-10-31",
+      "venue": "A"
+     },
+     {
+      "opponent": "Kaizer Chiefs (Copa)",
+      "score": "0-3",
+      "source_url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+      "date": "2026-10-27",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-10-27",
+     "home": "Kaizer Chiefs",
+     "away": "TS Galaxy FC",
+     "score": "3-0",
+     "competition": "Copa de la Liga",
+     "source_url": "https://foot-africa.com/en/match/kaizer-chiefs-vs-ts-galaxy/"
+    },
+    {
+     "date": "2026-04-12",
+     "home": "Kaizer Chiefs",
+     "away": "TS Galaxy FC",
+     "score": "2-0",
+     "competition": "Premiership",
+     "source_url": "https://foot-africa.com/en/match/kaizer-chiefs-vs-ts-galaxy/"
+    },
+    {
+     "date": "2025-12-07",
+     "home": "TS Galaxy FC",
+     "away": "Kaizer Chiefs",
+     "score": "0-0",
+     "competition": "Premiership",
+     "source_url": "https://foot-africa.com/en/match/kaizer-chiefs-vs-ts-galaxy/"
+    },
+    {
+     "date": "2025-04-05",
+     "home": "Kaizer Chiefs",
+     "away": "TS Galaxy FC",
+     "score": "1-1",
+     "competition": "Premiership",
+     "source_url": "https://foot-africa.com/en/match/kaizer-chiefs-vs-ts-galaxy/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.wincomparator.com/predictions/kaizer-chiefs-ts-galaxy-fc-8688807/",
+     "title": "wincomparator.com (Kaizer Chiefs-TS Galaxy)"
+    },
+    {
+     "url": "https://foot-africa.com/en/match/kaizer-chiefs-vs-ts-galaxy/",
+     "title": "foot-africa.com (cruces)"
+    },
+    {
+     "url": "https://mobi.supersport.com/football/news/cbc8abdc-b9f0-48a6-b5d7-f784427661d4/galaxy-out-to-deny-chiefs-maximum-points-yet-again",
+     "title": "supersport.com (racha del cruce)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-13T22:55:00Z"
+  },
+  {
+   "kickoff": "2026-12-15T17:30:00Z",
+   "competition": "Saudi Pro League (jornada 16)",
+   "country": "Arabia Saudita",
+   "home": "Al-Ahli Jeddah",
+   "away": "Al-Ettifaq",
+   "homeOdds": 1.32,
+   "probs": {
+    "home": 0.59,
+    "draw": 0.23,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Al-Ahli es 4.º con 31 puntos tras empatar 1-1 en el derbi con Al-Ittihad (11 dic, gol de Toney).",
+    "Al-Ahli ganó 3-1 a Al-Taawoun (28 nov), 4-1 a Al-Khaleej (23 oct) y 3-2 en Al-Fayha (19 oct), pero perdió 1-6 en Al Shabab (30 oct).",
+    "Al-Ettifaq ganó 2-1 a Al-Hazm (12 dic, doblete de Celina), perdió 0-1 en Al Shabab (3 dic) y 1-3 con Al Hilal (28 nov), y empató 1-1 con Al-Taawoun (31 oct).",
+    "Cruces: Al-Ahli 4-0 (ene 2026) y 0-0 en Dammam (sep 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Al-Ahli encaja goles: perdió 1-6 en Al Shabab en octubre.",
+    "🔴 No encontré el resultado de Al-Ahli del 4 dic (con Al-Faisaly) ni bajas confirmadas de ninguno.",
+    "🔴 La tabla no coincide entre páginas (Ettifaq entre 6.º y 8.º); no la usé.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Al-Ittihad",
+      "score": "1-1",
+      "source_url": "https://ontourfootball.com/fixtures/al-ahli-jeddah-vs-al-ettifaq-2026-12-15",
+      "date": "2026-12-11",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Taawoun",
+      "score": "3-1",
+      "source_url": "https://ontourfootball.com/fixtures/al-ahli-jeddah-vs-al-ettifaq-2026-12-15",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al Shabab",
+      "score": "1-6",
+      "source_url": "https://www.sportytrader.com/en/results-live/al-ahli-al-faisaly-8975905/",
+      "date": "2026-10-30",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Khaleej",
+      "score": "4-1",
+      "source_url": "https://www.sportytrader.com/en/results-live/al-ahli-al-faisaly-8975905/",
+      "date": "2026-10-23",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Fayha",
+      "score": "3-2",
+      "source_url": "https://www.sportytrader.com/en/results-live/al-ahli-al-faisaly-8975905/",
+      "date": "2026-10-19",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Al-Hazm",
+      "score": "2-1",
+      "source_url": "https://ontourfootball.com/fixtures/al-ahli-jeddah-vs-al-ettifaq-2026-12-15",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al Shabab",
+      "score": "0-1",
+      "source_url": "https://ontourfootball.com/fixtures/al-ahli-jeddah-vs-al-ettifaq-2026-12-15",
+      "date": "2026-12-03",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al Hilal",
+      "score": "1-3",
+      "source_url": "https://www.ysscores.com/en/news/14108255/al-hilal-secure-victory-over-al-ettifaq-to-reclaim-saudi-pro-league-top-spot",
+      "date": "2026-11-28"
+     },
+     {
+      "opponent": "Al-Taawoun",
+      "score": "1-1",
+      "source_url": "https://www.ysscores.com/en/news/14084404/al-ettifaq-snatch-late-equaliser-against-al-taawoun-in-saudi-pro-league",
+      "date": "2026-10-31"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-01-28",
+     "home": "Al-Ahli Jeddah",
+     "away": "Al-Ettifaq",
+     "score": "4-0",
+     "competition": "Saudi Pro League",
+     "source_url": "https://ontourfootball.com/fixtures/al-ahli-jeddah-vs-al-ettifaq-2026-12-15"
+    },
+    {
+     "date": "2025-09-12",
+     "home": "Al-Ettifaq",
+     "away": "Al-Ahli Jeddah",
+     "score": "0-0",
+     "competition": "Saudi Pro League",
+     "source_url": "https://ontourfootball.com/fixtures/al-ahli-jeddah-vs-al-ettifaq-2026-12-15"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://ontourfootball.com/fixtures/al-ahli-jeddah-vs-al-ettifaq-2026-12-15",
+     "title": "ontourfootball.com (Al-Ahli-Al-Ettifaq)"
+    },
+    {
+     "url": "https://www.ysscores.com/en/news/14120388/al-ittihad-snatch-thrilling-draw-against-al-ahli-in-jeddah-derby-in-saudi-pro-league",
+     "title": "ysscores.com (Al-Ittihad 1-1 Al-Ahli)"
+    },
+    {
+     "url": "https://www.sportytrader.com/en/results-live/al-ahli-al-faisaly-8975905/",
+     "title": "sportytrader.com (Al-Ahli)"
+    },
+    {
+     "url": "https://www.ysscores.com/en/news/14108255/al-hilal-secure-victory-over-al-ettifaq-to-reclaim-saudi-pro-league-top-spot",
+     "title": "ysscores.com (Al Hilal 3-1 Al-Ettifaq)"
+    },
+    {
+     "url": "https://www.ysscores.com/en/news/14084404/al-ettifaq-snatch-late-equaliser-against-al-taawoun-in-saudi-pro-league",
+     "title": "ysscores.com (Al-Ettifaq 1-1 Al-Taawoun)"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-13T22:55:00Z"
+  }
+ ]
+}
