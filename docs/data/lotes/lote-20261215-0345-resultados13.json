@@ -1,0 +1,98 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-15T03:45:19Z",
+ "results": [
+  {
+   "id": "2026-12-14-ferencvaros-puskas-akademia",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "25",
+     "team": "home",
+     "player": "Raemaekers"
+    }
+   ],
+   "source_url": "https://www.alon.hu/sport/2026/12/labdarugo-nb-i-a-17-fordulo-zaromerkozesenek-eredmenye",
+   "source_date": "2026-12-14"
+  },
+  {
+   "id": "2026-12-14-juventus-monza",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "35",
+     "team": "home",
+     "player": "Nick Woltemade"
+    },
+    {
+     "minute": "77",
+     "team": "away",
+     "player": "Idrissa Touré"
+    },
+    {
+     "minute": "87",
+     "team": "away",
+     "player": "Federico Gatti",
+     "type": "og"
+    }
+   ],
+   "source_url": "https://www.virgilio.it/sport/dirette/live/serie-a/14-12-2026/juventus-monza/2638266/",
+   "source_date": "2026-12-14"
+  },
+  {
+   "id": "2026-12-14-benfica-sc-braga",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "23",
+     "team": "home",
+     "player": "Andreas Schjelderup"
+    },
+    {
+     "minute": "51",
+     "team": "away",
+     "player": "Pau Víctor"
+    },
+    {
+     "minute": "58",
+     "team": "home",
+     "player": "Claudio Echeverri"
+    },
+    {
+     "minute": "62",
+     "team": "away",
+     "player": "Ricardo Horta"
+    },
+    {
+     "minute": "90+5",
+     "team": "home",
+     "player": "João Palhinha"
+    }
+   ],
+   "redCards": [],
+   "source_url": "https://www.apostaganha.com/resultado-benfica-vs-sc-braga-14-12-2026/",
+   "source_date": "2026-12-14"
+  }
+ ]
+}
