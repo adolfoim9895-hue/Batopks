@@ -1,0 +1,658 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-15T23:21:06Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-17T20:00:00Z",
+   "competition": "Conference League (jornada 6)",
+   "country": "Europa",
+   "home": "Ajax",
+   "away": "Getafe",
+   "homeOdds": 1.48,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Ajax viene de ganar 2-1 a Cambuur (13 dic), empató 1-1 en Feyenoord (29 nov) y goleó 4-0 al Thun y 3-0 al ADO en casa.",
+    "Getafe es de los peores de la fase: 1 punto. Perdió 0-3 con Atlético, 0-2 en Villarreal, 0-1 con Brighton y 0-1 en Iberia.",
+    "Ajax necesita ganar para meterse al top 8; Getafe necesita al menos empatar para no quedar eliminado.",
+    "Ajax tiene varias bajas (Wijndal, Dolberg, Bissouma, ter Stegen, entre otros).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Ajax perdió 2-0 en Sint-Truiden en la jornada pasada de la Conference, cuando ya parecía clasificado.",
+    "🔴 Muchas bajas en Ajax; Berghuis, Blind y Marcos Leonardo están en duda.",
+    "🔴 Getafe también se juega la eliminación, así que puede cerrarse atrás y sacar un empate.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Cambuur",
+      "score": "2-1",
+      "source_url": "https://heynatively.com/news/ajax-2026-12-14",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Feyenoord",
+      "score": "1-1",
+      "source_url": "https://ratingbet.com/football/match/ajax-vs-getafe/",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "FC Thun",
+      "score": "4-0",
+      "source_url": "https://ratingbet.com/football/match/ajax-vs-getafe/",
+      "date": "2026-11-26",
+      "venue": "H"
+     },
+     {
+      "opponent": "ADO Den Haag",
+      "score": "3-0",
+      "source_url": "https://ratingbet.com/football/match/ajax-vs-getafe/",
+      "date": "2026-11-22",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Iberia 1999",
+      "score": "0-1",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-11-26",
+      "venue": "A"
+     },
+     {
+      "opponent": "Atlético de Madrid",
+      "score": "0-3",
+      "source_url": "https://foot-africa.com/en/match/ajax-vs-getafe/",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Villarreal",
+      "score": "0-2",
+      "source_url": "https://foot-africa.com/en/match/ajax-vs-getafe/",
+      "date": "2026-11-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Brighton",
+      "score": "0-1",
+      "source_url": "https://foot-africa.com/en/match/ajax-vs-getafe/",
+      "date": "2026-11-05",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2020-02-27",
+     "home": "Ajax",
+     "away": "Getafe",
+     "score": "2-1",
+     "competition": "Europa League",
+     "source_url": "https://ran.joyn.de/sports/ticker/ma12520638-ajax-amsterdam-getafe-cf"
+    },
+    {
+     "date": "2020-02-20",
+     "home": "Getafe",
+     "away": "Ajax",
+     "score": "2-0",
+     "competition": "Europa League",
+     "source_url": "https://ran.joyn.de/sports/ticker/ma12520638-ajax-amsterdam-getafe-cf"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Kasper Dolberg",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.mightytips.com/football-predictions/ajax-vs-getafe-prediction-17-12-2026/",
+     "source_date": "2026-12-15"
+    },
+    {
+     "team": "home",
+     "player": "Yves Bissouma",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.mightytips.com/football-predictions/ajax-vs-getafe-prediction-17-12-2026/",
+     "source_date": "2026-12-15"
+    },
+    {
+     "team": "home",
+     "player": "Marc-André ter Stegen",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.mightytips.com/football-predictions/ajax-vs-getafe-prediction-17-12-2026/",
+     "source_date": "2026-12-15"
+    },
+    {
+     "team": "home",
+     "player": "Steven Berghuis",
+     "status": "doubtful",
+     "detail": "duda",
+     "source_url": "https://www.mightytips.com/football-predictions/ajax-vs-getafe-prediction-17-12-2026/",
+     "source_date": "2026-12-15"
+    },
+    {
+     "team": "away",
+     "player": "Ramón Terrats",
+     "status": "doubtful",
+     "detail": "salió lesionado ante la Real Sociedad",
+     "source_url": "https://footballwhispers.com/blog/ajax-vs-getafe-prediction-17-12-2026/",
+     "source_date": "2026-12-15"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://ratingbet.com/football/match/ajax-vs-getafe/",
+     "title": "ratingbet Ajax-Getafe"
+    },
+    {
+     "url": "https://foot-africa.com/en/match/ajax-vs-getafe/",
+     "title": "foot-africa Ajax-Getafe"
+    },
+    {
+     "url": "https://heynatively.com/news/ajax-2026-12-14",
+     "title": "Ajax-Cambuur"
+    },
+    {
+     "url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+     "title": "ratingbet Jablonec-Iberia"
+    },
+    {
+     "url": "https://www.mightytips.com/football-predictions/ajax-vs-getafe-prediction-17-12-2026/",
+     "title": "mightytips previa"
+    },
+    {
+     "url": "https://footballwhispers.com/blog/ajax-vs-getafe-prediction-17-12-2026/",
+     "title": "footballwhispers previa"
+    },
+    {
+     "url": "https://ran.joyn.de/sports/ticker/ma12520638-ajax-amsterdam-getafe-cf",
+     "title": "Ran/Joyn historial"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-15T23:21:06Z"
+  },
+  {
+   "kickoff": "2026-12-17T20:00:00Z",
+   "competition": "Conference League (jornada 6)",
+   "country": "Europa",
+   "home": "SC Braga",
+   "away": "Egnatia Rrogozhinë",
+   "homeOdds": 1.25,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.23,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Braga perdió sus 2 últimos: 2-3 en Benfica (14 dic) y 0-1 en Brann (10 dic). Antes ganó 3-2 al Arouca y 4-0 al KuPS en casa.",
+    "Egnatia viene bien: ganó 3-1 al Kauno (10 dic), 3-0 en Partizani y 2-1 al Lincoln; empató 2-2 en Vllaznia (13 dic).",
+    "En la Conference, Braga es 19.º con 7 puntos y Egnatia 17.º con 8; a Braga le basta un empate para el playoff.",
+    "Bajas: en Braga, Lagerbielke y Niakaté; Barisic en duda. En Egnatia, Sota y Bakayoko.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Braga llega con 2 derrotas seguidas y le sirve el empate, así que puede no arriesgar.",
+    "🔴 Egnatia está en racha y también pelea por clasificar.",
+    "🔴 Nunca se han enfrentado.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Benfica",
+      "score": "2-3",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-12-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "Brann",
+      "score": "0-1",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-12-10",
+      "venue": "A"
+     },
+     {
+      "opponent": "Arouca",
+      "score": "3-2",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Casa Pia",
+      "score": "1-1",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-11-30",
+      "venue": "A"
+     },
+     {
+      "opponent": "KuPS",
+      "score": "4-0",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-11-26",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Vllaznia",
+      "score": "2-2",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Kauno Žalgiris",
+      "score": "3-1",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-12-10",
+      "venue": "H"
+     },
+     {
+      "opponent": "Laçi",
+      "score": "0-0",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Partizani",
+      "score": "3-0",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-12-03",
+      "venue": "A"
+     },
+     {
+      "opponent": "Elbasani",
+      "score": "2-1",
+      "source_url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+      "date": "2026-11-29",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Gustaf Lagerbielke",
+     "status": "out",
+     "detail": "lesión muscular",
+     "source_url": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html",
+     "source_date": "2026-12-15"
+    },
+    {
+     "team": "home",
+     "player": "Sikou Niakaté",
+     "status": "out",
+     "detail": "rotura del tendón de Aquiles",
+     "source_url": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html",
+     "source_date": "2026-12-15"
+    },
+    {
+     "team": "home",
+     "player": "Adrian Barisic",
+     "status": "doubtful",
+     "detail": "se lesionó ante Benfica",
+     "source_url": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html",
+     "source_date": "2026-12-15"
+    },
+    {
+     "team": "away",
+     "player": "Elion Sota",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html",
+     "source_date": "2026-12-15"
+    },
+    {
+     "team": "away",
+     "player": "Soumaila Bakayoko",
+     "status": "out",
+     "detail": "ligamento cruzado",
+     "source_url": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html",
+     "source_date": "2026-12-15"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://ratingbet.com/football/match/braga-vs-egnatia/",
+     "title": "ratingbet Braga-Egnatia"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html",
+     "title": "Sports Mole previa"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-15T23:21:06Z"
+  },
+  {
+   "kickoff": "2026-12-17T20:00:00Z",
+   "competition": "Conference League (jornada 6)",
+   "country": "Europa",
+   "home": "Jablonec",
+   "away": "Iberia 1999",
+   "homeOdds": 1.43,
+   "probs": {
+    "home": 0.52,
+    "draw": 0.27,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "0-0",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Jablonec perdió 0-2 en Trabzonspor (10 dic), pero antes ganó 2-1 en Slovácko, 1-0 al Pardubice y 2-0 al Lugano en casa.",
+    "Iberia perdió sus 2 últimos en casa: 0-1 con Estrella Roja (10 dic) y 0-3 con Rustavi (5 dic).",
+    "Iberia sí le ganó 1-0 al Getafe (26 nov) y 1-0 en Samgurali (21 nov).",
+    "Es el primer partido oficial entre ambos. Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Jablonec mete pocos goles y suele jugar partidos cerrados; el empate es posible.",
+    "🔴 La liga de Georgia terminó el 5 de diciembre, así que Iberia no juega desde hace una semana.",
+    "🔴 No encontré bajas de ninguno de los dos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Trabzonspor",
+      "score": "0-2",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-12-10",
+      "venue": "A"
+     },
+     {
+      "opponent": "Slovácko",
+      "score": "2-1",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Pardubice",
+      "score": "1-0",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Lugano",
+      "score": "2-0",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-11-26",
+      "venue": "H"
+     },
+     {
+      "opponent": "Artis Brno",
+      "score": "1-3",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-11-21",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Estrella Roja",
+      "score": "0-1",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-12-10",
+      "venue": "H"
+     },
+     {
+      "opponent": "Rustavi",
+      "score": "0-3",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Dinamo Batumi",
+      "score": "2-0",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Getafe",
+      "score": "1-0",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-11-26",
+      "venue": "H"
+     },
+     {
+      "opponent": "Samgurali",
+      "score": "1-0",
+      "source_url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+      "date": "2026-11-21",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://ratingbet.com/football/match/jablonec-vs-saburtalo/",
+     "title": "ratingbet Jablonec-Iberia 1999"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-15T23:21:06Z"
+  },
+  {
+   "kickoff": "2026-12-17T11:00:00Z",
+   "competition": "Premier League de Azerbaiyán",
+   "country": "Azerbaiyán",
+   "home": "Sabah FK",
+   "away": "FK Sumgayit",
+   "homeOdds": 1.23,
+   "probs": {
+    "home": 0.63,
+    "draw": 0.21,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Sabah le ganó 5-1 a Sumgayit hace menos de un mes (20 nov), y también 3-1 en marzo de 2026.",
+    "Sabah empató 0-0 en casa con Safa (13 dic), perdió 4-2 en Villarreal (8 dic) y ganó 1-0 en Zira (4 dic).",
+    "Sumgayit ganó 3-0 en Shamakhi (11 dic), pero antes perdió 1-2 con Turan (6 dic) y 2-3 con Qarabag en la Copa (2 dic).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Sabah no le pudo ganar en casa a Safa (0-0), uno de los últimos de la tabla.",
+    "🔴 Sumgayit viene de golear 3-0 fuera de casa.",
+    "🔴 No encontré bajas de ninguno de los dos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Safa",
+      "score": "0-0",
+      "source_url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Villarreal",
+      "score": "2-4",
+      "source_url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103",
+      "date": "2026-12-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Zira",
+      "score": "1-0",
+      "source_url": "https://www.wincomparator.com/predictions/zira-sabah-8704494",
+      "date": "2026-12-04",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Shamakhi",
+      "score": "3-0",
+      "source_url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103",
+      "date": "2026-12-11",
+      "venue": "A"
+     },
+     {
+      "opponent": "Turan Tovuz",
+      "score": "1-2",
+      "source_url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Qarabag (Copa)",
+      "score": "2-3",
+      "source_url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103",
+      "date": "2026-12-02",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-11-20",
+     "home": "FK Sumgayit",
+     "away": "Sabah FK",
+     "score": "1-5",
+     "competition": "Premier League",
+     "source_url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103"
+    },
+    {
+     "date": "2026-03-19",
+     "home": "Sabah FK",
+     "away": "FK Sumgayit",
+     "score": "3-1",
+     "competition": "Premier League",
+     "source_url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103"
+    },
+    {
+     "date": "2025-12-22",
+     "home": "FK Sumgayit",
+     "away": "Sabah FK",
+     "score": "1-3",
+     "competition": "Premier League",
+     "source_url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103",
+     "title": "oddspedia Sabah-Sumgayit"
+    },
+    {
+     "url": "https://www.wincomparator.com/predictions/zira-sabah-8704494",
+     "title": "wincomparator Zira-Sabah"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-15T23:21:06Z"
+  }
+ ]
+}
