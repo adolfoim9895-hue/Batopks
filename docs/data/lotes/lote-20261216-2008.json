@@ -1,0 +1,272 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-16T20:06:53Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-17T14:30:00Z",
+   "competition": "Premier League de Azerbaiyán (jornada 15)",
+   "country": "Azerbaiyán",
+   "home": "FK Qarabag",
+   "away": "FK Kapaz",
+   "homeOdds": 1.29,
+   "probs": {
+    "home": 0.68,
+    "draw": 0.2,
+    "away": 0.12
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.15
+    },
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "3-0",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.08
+    },
+    {
+     "score": "0-0",
+     "p": 0.08
+    }
+   ],
+   "reasoning": [
+    "Qarabag ganó 2-0 a Zira (13 dic) y 3-2 en Sumgayit por la Copa (2 dic); según scores24, también ganó sus otros juegos recientes.",
+    "Kapaz perdió sus 4 últimos partidos: 0-1 en Gabala (11 dic), 1-2 en Shamakhi (6 dic) y dos veces con Turan.",
+    "Historial: 25 victorias de Qarabag, 6 empates y solo 2 de Kapaz en 33 partidos.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 El último partido entre ellos terminó 0-0 (22 nov), y Kapaz se defendió bien.",
+    "🔴 Qarabag jugó la Champions el 8 dic y puede rotar jugadores.",
+    "🔴 No encontré bajas de ninguno de los dos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Zira",
+      "score": "2-0",
+      "source_url": "https://scores24.live/en/soccer/m-22-08-2026-qarabag-kapaz-prediction",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sumgayit (Copa)",
+      "score": "3-2",
+      "source_url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Kapaz",
+      "score": "0-0",
+      "source_url": "https://scores24.live/en/soccer/m-22-08-2026-qarabag-kapaz-prediction",
+      "date": "2026-11-22",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Gabala",
+      "score": "0-1",
+      "source_url": "https://scores24.live/en/soccer/m-22-08-2026-qarabag-kapaz-prediction",
+      "date": "2026-12-11",
+      "venue": "A"
+     },
+     {
+      "opponent": "Shamakhi",
+      "score": "1-2",
+      "source_url": "https://www.flashscore.com/match/football/kapaz-hEojvsib/shamakhi-WUDXYotm/",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Qarabag",
+      "score": "0-0",
+      "source_url": "https://scores24.live/en/soccer/m-22-08-2026-qarabag-kapaz-prediction",
+      "date": "2026-11-22",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-11-22",
+     "home": "FK Kapaz",
+     "away": "FK Qarabag",
+     "score": "0-0",
+     "competition": "Premier League",
+     "source_url": "https://scores24.live/en/soccer/m-22-08-2026-qarabag-kapaz-prediction"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://scores24.live/en/soccer/m-22-08-2026-qarabag-kapaz-prediction",
+     "title": "scores24 Qarabag-Kapaz"
+    },
+    {
+     "url": "https://oddspedia.com/football/fk-sumgayit-sabah-baku-119103",
+     "title": "oddspedia (Sumgayit-Qarabag Copa)"
+    },
+    {
+     "url": "https://www.flashscore.com/match/football/kapaz-hEojvsib/shamakhi-WUDXYotm/",
+     "title": "Flashscore Shamakhi-Kapaz"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-16T20:06:53Z"
+  },
+  {
+   "kickoff": "2026-12-17T13:30:00Z",
+   "competition": "Persian Gulf Pro League (jornada 16)",
+   "country": "Irán",
+   "home": "Sepahan",
+   "away": "Aluminium Arak",
+   "homeOdds": 1.38,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.27,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-0",
+     "p": 0.07
+    }
+   ],
+   "reasoning": [
+    "Sepahan es líder. En casa goleó 5-1 al Nassaji (28 nov) y 4-0 al Malavan (6 nov); su última salida fue derrota 3-1 en Persepolis (4 dic).",
+    "Aluminium empató sus 2 últimos en casa (1-1 con Paykan y con Persepolis), pero perdió sus últimas salidas: 0-1 en Nassaji y en Foolad.",
+    "Último cruce: Aluminium 0-1 Sepahan (10 dic 2025).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Aluminium empata mucho y mete pocos goles; el 1-1 es posible.",
+    "🔴 Sepahan no juega desde el 4 de diciembre y viene de perder con Persepolis.",
+    "🔴 No encontré bajas de ninguno de los dos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Persepolis",
+      "score": "1-3",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Nassaji Mazandaran",
+      "score": "5-1",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Foolad Khuzestan",
+      "score": "2-2",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Malavan",
+      "score": "4-0",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-11-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Kheybar Khorramabad",
+      "score": "2-1",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-10-30",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Paykan",
+      "score": "1-1",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-12-04",
+      "venue": "H"
+     },
+     {
+      "opponent": "Persepolis",
+      "score": "1-1",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Nassaji Mazandaran",
+      "score": "0-1",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Mes Shahr-e Babak",
+      "score": "1-0",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-11-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Foolad Khuzestan",
+      "score": "0-1",
+      "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+      "date": "2026-10-30",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2025-12-10",
+     "home": "Aluminium Arak",
+     "away": "Sepahan",
+     "score": "0-1",
+     "competition": "Pro League",
+     "source_url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://scores24.live/en/soccer/m-17-12-2026-foolad-mobarakeh-sepahan-aluminium-arak-prediction",
+     "title": "scores24 Sepahan-Aluminium Arak"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-16T20:06:53Z"
+  }
+ ]
+}
