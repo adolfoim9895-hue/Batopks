@@ -1,0 +1,392 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-16T20:11:12Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-18T19:30:00Z",
+   "competition": "Bundesliga (jornada 14)",
+   "country": "Alemania",
+   "home": "Bayern Múnich",
+   "away": "Werder Bremen",
+   "homeOdds": 1.35,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.2,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.07
+    }
+   ],
+   "reasoning": [
+    "Bayern está en crisis: perdió 1-3 con Hoffenheim (13 dic) y 3-5 en casa con Slavia Praga (8 dic). Antes perdió 2-1 en Lille y empató 1-1 con Colonia.",
+    "Bayern no tendrá a Neuer, Kane ni Musiala, y Kimmich está suspendido.",
+    "Werder es 7.º con 19 puntos y solo ha ganado 1 de sus últimos 9 partidos de visita. También tiene muchos lesionados.",
+    "Bayern ganó los 4 últimos cruces sin recibir gol (15-0 en total). El último fue 0-3 en Bremen (14 feb 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Bayern perdió sus 2 últimos partidos y no tiene a varios titulares; la cuota de 1.35 no refleja la crisis.",
+    "🔴 Füllkrug está en buena racha goleadora con Werder.",
+    "🔴 Los resultados de octubre y noviembre vienen de una página de ratingbet con una URL rara; los usé con cuidado.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Hoffenheim",
+      "score": "1-3",
+      "source_url": "https://theplayoffs.news/en/fc-bayern-munchen-vs-werder-bremen-prediction-bundesliga/",
+      "date": "2026-12-13"
+     },
+     {
+      "opponent": "Slavia Praga",
+      "score": "3-5",
+      "source_url": "https://theplayoffs.news/en/fc-bayern-munchen-vs-werder-bremen-prediction-bundesliga/",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Lille",
+      "score": "1-2",
+      "source_url": "https://ratingbet.com/football/match/bayern-munich-2-vs-werder-bremen-2/",
+      "date": "2026-11-25",
+      "venue": "A"
+     },
+     {
+      "opponent": "Colonia",
+      "score": "1-1",
+      "source_url": "https://ratingbet.com/football/match/bayern-munich-2-vs-werder-bremen-2/",
+      "date": "2026-11-20",
+      "venue": "H"
+     },
+     {
+      "opponent": "Mainz",
+      "score": "2-1",
+      "source_url": "https://ratingbet.com/football/match/bayern-munich-2-vs-werder-bremen-2/",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Borussia Mönchengladbach",
+      "score": "3-3",
+      "source_url": "https://ratingbet.com/football/match/bayern-munich-2-vs-werder-bremen-2/",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Hamburgo",
+      "score": "4-0",
+      "source_url": "https://ratingbet.com/football/match/bayern-munich-2-vs-werder-bremen-2/",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Stuttgart",
+      "score": "0-1",
+      "source_url": "https://ratingbet.com/football/match/bayern-munich-2-vs-werder-bremen-2/",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-02-14",
+     "home": "Werder Bremen",
+     "away": "Bayern Múnich",
+     "score": "0-3",
+     "competition": "Bundesliga",
+     "source_url": "https://thefootballfaithful.com/fc-bayern-munchen-vs-werder-bremen-prediction-odds-18-12-2026/"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Manuel Neuer",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.goal.com/en/news/bayern-munich-werder-bremen-bundesliga-preview/bltce396e5d3e4f01a4",
+     "source_date": "2026-12-16"
+    },
+    {
+     "team": "home",
+     "player": "Harry Kane",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.goal.com/en/news/bayern-munich-werder-bremen-bundesliga-preview/bltce396e5d3e4f01a4",
+     "source_date": "2026-12-16"
+    },
+    {
+     "team": "home",
+     "player": "Jamal Musiala",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.goal.com/en/news/bayern-munich-werder-bremen-bundesliga-preview/bltce396e5d3e4f01a4",
+     "source_date": "2026-12-16"
+    }
+   ],
+   "suspensions": [
+    {
+     "team": "home",
+     "player": "Joshua Kimmich",
+     "status": "out",
+     "detail": "suspendido 3 partidos",
+     "source_url": "https://www.goal.com/en/news/bayern-munich-werder-bremen-bundesliga-preview/bltce396e5d3e4f01a4",
+     "source_date": "2026-12-16"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ratingbet.com/football/match/bayern-munich-2-vs-werder-bremen-2/",
+     "title": "ratingbet Bayern-Werder"
+    },
+    {
+     "url": "https://theplayoffs.news/en/fc-bayern-munchen-vs-werder-bremen-prediction-bundesliga/",
+     "title": "theplayoffs previa"
+    },
+    {
+     "url": "https://www.goal.com/en/news/bayern-munich-werder-bremen-bundesliga-preview/bltce396e5d3e4f01a4",
+     "title": "Goal previa"
+    },
+    {
+     "url": "https://thefootballfaithful.com/fc-bayern-munchen-vs-werder-bremen-prediction-odds-18-12-2026/",
+     "title": "Football Faithful previa"
+    },
+    {
+     "url": "https://www.sportskeeda.com/football/bayern-munich-vs-werder-bremen-prediction-betting-tips-december-18th-2026",
+     "title": "Sportskeeda previa"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-16T20:11:12Z"
+  },
+  {
+   "kickoff": "2026-12-18T19:00:00Z",
+   "competition": "Eerste Divisie (jornada 20)",
+   "country": "Países Bajos",
+   "home": "NAC Breda",
+   "away": "Roda JC",
+   "homeOdds": 1.52,
+   "probs": {
+    "home": 0.55,
+    "draw": 0.24,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "NAC es 2.º con 37 puntos. Ganó 2-1 en Jong AZ (11 dic), goleó 6-2 al Den Bosch y 4-2 al Emmen en casa y ganó 4-1 en Almere.",
+    "Pero NAC perdió su último partido en casa: 0-1 con Volendam (6 dic).",
+    "Roda es 5.º con 31 puntos. Ganó 3-0 al Den Bosch (11 dic), pero antes perdió 1-0 en Eindhoven y 5-1 en Heracles.",
+    "En el partido de ida empataron 2-2 en Kerkrade (28 ago 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Es un clásico parejo: en el historial cada equipo tiene alrededor de 14 o 15 victorias.",
+    "🔴 NAC perdió su último partido en casa.",
+    "🔴 No encontré bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Jong AZ",
+      "score": "2-1",
+      "source_url": "https://goalscore.nl/nac-breda-programma/",
+      "date": "2026-12-11",
+      "venue": "A"
+     },
+     {
+      "opponent": "Volendam",
+      "score": "0-1",
+      "source_url": "https://goalscore.nl/nac-breda-programma/",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Den Bosch",
+      "score": "6-2",
+      "source_url": "https://goalscore.nl/nac-breda-programma/",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Almere City",
+      "score": "4-1",
+      "source_url": "https://goalscore.nl/nac-breda-programma/",
+      "date": "2026-11-20",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Den Bosch",
+      "score": "3-0",
+      "source_url": "https://www.sportsmole.co.uk/football/eerste-divisie/nac-breda-vs-roda-jc_game_264568.html",
+      "date": "2026-12-11",
+      "venue": "H"
+     },
+     {
+      "opponent": "FC Eindhoven",
+      "score": "0-1",
+      "source_url": "https://www.sofascore.com/football/match/fc-eindhoven-roda-jc-kerkrade/ejbsUjb#id:16317519",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Heracles",
+      "score": "1-5",
+      "source_url": "https://www.espn.com/soccer/team/results/_/id/149/ned.roda_jc_",
+      "date": "2026-11-06",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-28",
+     "home": "Roda JC",
+     "away": "NAC Breda",
+     "score": "2-2",
+     "competition": "Eerste Divisie",
+     "source_url": "https://www.sportsmole.co.uk/football/eerste-divisie/nac-breda-vs-roda-jc_game_264568.html"
+    },
+    {
+     "date": "2024-05-17",
+     "home": "Roda JC",
+     "away": "NAC Breda",
+     "score": "0-5",
+     "competition": "Playoff de ascenso",
+     "source_url": "https://www.sportsmole.co.uk/football/eerste-divisie/nac-breda-vs-roda-jc_game_264568.html"
+    },
+    {
+     "date": "2024-05-13",
+     "home": "NAC Breda",
+     "away": "Roda JC",
+     "score": "3-1",
+     "competition": "Playoff de ascenso",
+     "source_url": "https://www.sportsmole.co.uk/football/eerste-divisie/nac-breda-vs-roda-jc_game_264568.html"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://goalscore.nl/nac-breda-programma/",
+     "title": "goalscore programa NAC"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/eerste-divisie/nac-breda-vs-roda-jc_game_264568.html",
+     "title": "Sports Mole NAC-Roda"
+    },
+    {
+     "url": "https://www.sofascore.com/football/match/fc-eindhoven-roda-jc-kerkrade/ejbsUjb#id:16317519",
+     "title": "Sofascore Eindhoven-Roda"
+    },
+    {
+     "url": "https://www.espn.com/soccer/team/results/_/id/149/ned.roda_jc_",
+     "title": "ESPN resultados Roda"
+    },
+    {
+     "url": "https://www.bet-experts.nl/nieuws/keuken-kampioen-divisie-speelronde-20-op-tv-18-december-2026",
+     "title": "bet-experts jornada 20"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-16T20:11:12Z"
+  },
+  {
+   "kickoff": "2026-12-18T18:00:00Z",
+   "competition": "3. Liga (jornada 18)",
+   "country": "Alemania",
+   "home": "Viktoria Köln",
+   "away": "SV Waldhof Mannheim",
+   "homeOdds": 1.55,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "De Waldhof Mannheim solo encontré 2 resultados con fecha (1-0 vs Regensburg el 12 dic, 1-3 en Duisburg el 4 dic).",
+   "reasoning": [],
+   "warnings": [
+    "🔴 Viktoria es líder y ganó sus 5 últimos partidos (1-0 a Düsseldorf, 4-1 a Würzburg, 4-1 a Fortuna Köln). Mannheim despidió a su entrenador el 7 dic.",
+    "🔴 En el historial, Mannheim tiene más victorias que Viktoria.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-16T20:11:12Z"
+  },
+  {
+   "kickoff": "2026-12-18T19:00:00Z",
+   "competition": "Eerste Divisie (jornada 20)",
+   "country": "Países Bajos",
+   "home": "RKC Waalwijk",
+   "away": "Jong Ajax",
+   "homeOdds": 1.52,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "De Jong Ajax no encontré resultados recientes con fecha y marcador.",
+   "reasoning": [],
+   "warnings": [
+    "🔴 RKC ganó 4-0 al Jong AZ (4 dic) y 3-0 en VVV (8 dic). Jong Ajax llega con 5 partidos sin perder, según bet-experts.",
+    "🔴 En la ida, Jong Ajax perdió 0-2 en casa con RKC (sep 2026).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-16T20:11:12Z"
+  }
+ ]
+}
