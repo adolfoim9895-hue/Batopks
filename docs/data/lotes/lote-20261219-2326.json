@@ -1,0 +1,1253 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-19T23:24:49Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-20T16:00:00Z",
+   "competition": "Süper Lig (jornada 16)",
+   "country": "Turquía",
+   "home": "Beşiktaş",
+   "away": "Çaykur Rizespor",
+   "homeOdds": 1.37,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.21,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Beşiktaş es 4.º con 32 puntos. Ganó 3-1 en Gaziantep (14 dic) y 6-2 al Samsunspor, y empató 1-1 con Galatasaray; perdió 4-0 en Leverkusen (Europa League).",
+    "Rizespor es 9.º con 23 y ganó 4 de sus últimos 5: 2-0 al Başakşehir (13 dic), 3-2 al Kasımpaşa y 2-0 en Amedspor; perdió 3-2 en Galatasaray.",
+    "Historial: 1-0 y 4-1 para Beşiktaş en casa; el último fue 2-2 en Rize (may 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Rizespor viene muy bien: 4 victorias en sus últimos 5 partidos.",
+    "🔴 Beşiktaş recibió 4 goles en Leverkusen hace 10 días.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Gaziantep",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-12-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "Leverkusen",
+      "score": "0-4",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-12-10",
+      "venue": "A"
+     },
+     {
+      "opponent": "Samsunspor",
+      "score": "6-2",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Galatasaray",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-11-30",
+      "venue": "H"
+     },
+     {
+      "opponent": "Hapoel Beer Sheva",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-11-26",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Başakşehir",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Galatasaray",
+      "score": "2-3",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Kasımpaşa",
+      "score": "3-2",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Amedspor",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Erzurumspor",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+      "date": "2026-11-08",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-05-15",
+     "home": "Rizespor",
+     "away": "Beşiktaş",
+     "score": "2-2",
+     "competition": "Süper Lig",
+     "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html"
+    },
+    {
+     "date": "2026-03-04",
+     "home": "Beşiktaş",
+     "away": "Rizespor",
+     "score": "4-1",
+     "competition": "Copa",
+     "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html"
+    },
+    {
+     "date": "2025-12-20",
+     "home": "Beşiktaş",
+     "away": "Rizespor",
+     "score": "1-0",
+     "competition": "Süper Lig",
+     "source_url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/GB/Besiktas-Rizespor-2026-12-20-687893.html",
+     "title": "telefootball Beşiktaş-Rizespor"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T23:24:49Z"
+  },
+  {
+   "kickoff": "2026-12-20T11:15:00Z",
+   "competition": "Eredivisie (jornada 17)",
+   "country": "Países Bajos",
+   "home": "NEC Nijmegen",
+   "away": "ADO Den Haag",
+   "homeOdds": 1.47,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.21,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "NEC ganó sus últimos 4: 1-0 en AZ (13 dic), 3-0 en Sparta (6 dic), 3-2 en Ararat (Conference) y 4-3 en Excelsior '31 (Copa, 18 dic).",
+    "ADO es 17.º con 10 puntos y no gana desde el 8 de noviembre: 0-0 en Willem II, 3-4 con Utrecht y 0-3 en Ajax.",
+    "NEC es 9.º con 20 puntos.",
+    "Último cruce oficial: NEC 3-0 ADO (feb 2024).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 NEC jugó Copa el viernes 18 y puede rotar jugadores.",
+    "🔴 NEC perdió 0-1 en su último partido en casa (Twente).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Excelsior '31 (Copa)",
+      "score": "4-3",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-12-18",
+      "venue": "A"
+     },
+     {
+      "opponent": "AZ",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ararat-Armenia",
+      "score": "3-2",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-12-11",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sparta",
+      "score": "3-0",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Twente",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-11-30",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Willem II",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Utrecht",
+      "score": "3-4",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Ajax",
+      "score": "0-3",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sparta",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-11-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "PEC Zwolle",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+      "date": "2026-11-01",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2024-02-07",
+     "home": "NEC Nijmegen",
+     "away": "ADO Den Haag",
+     "score": "3-0",
+     "competition": "Copa",
+     "source_url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/SG/NEC-Nijmegen-ADO-Den-Haag-2026-12-20-687778.html",
+     "title": "telefootball NEC-ADO"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T23:24:49Z"
+  },
+  {
+   "kickoff": "2026-12-20T14:00:00Z",
+   "competition": "Premier League (jornada 16)",
+   "country": "Inglaterra",
+   "home": "Brighton",
+   "away": "Ipswich Town",
+   "homeOdds": 1.34,
+   "probs": {
+    "home": 0.63,
+    "draw": 0.22,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Brighton es 4.º con 27 puntos y tiene la mejor defensa (11 goles en contra). Ganó 2-1 al Everton (13 dic), pero empata mucho: 1-1 en Panathinaikos, 2-2 con Monaco, 0-0 en Forest y en Bournemouth.",
+    "Ipswich es 18.º con 12 puntos y perdió sus 3 últimos de liga: 0-3 con Newcastle (12 dic), 1-2 en Leeds y 0-2 en Coventry.",
+    "Ipswich no ha ganado fuera de casa en liga en sus últimas salidas (0-2 en Tottenham, 0-2 en Coventry).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Brighton jugó el jueves en Atenas y solo ganó 1 de sus últimos 6 partidos.",
+    "🔴 Brighton empata mucho: 4 empates en sus últimos 6.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Panathinaikos",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-12-17",
+      "venue": "A"
+     },
+     {
+      "opponent": "Everton",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Monaco",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-12-10",
+      "venue": "H"
+     },
+     {
+      "opponent": "Nottingham Forest",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Bournemouth",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Newcastle",
+      "score": "0-3",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "Leeds",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Coventry",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Aston Villa",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Tottenham",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+      "date": "2026-11-21",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2025-01-16",
+     "home": "Ipswich Town",
+     "away": "Brighton",
+     "score": "0-2",
+     "competition": "Premier League",
+     "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html"
+    },
+    {
+     "date": "2024-09-14",
+     "home": "Brighton",
+     "away": "Ipswich Town",
+     "score": "0-0",
+     "competition": "Premier League",
+     "source_url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Brighton-Ipswich-2026-12-20-687803.html",
+     "title": "telefootball Brighton-Ipswich"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T23:24:49Z"
+  },
+  {
+   "kickoff": "2026-12-20T16:30:00Z",
+   "competition": "Premier League (jornada 16)",
+   "country": "Inglaterra",
+   "home": "Arsenal",
+   "away": "Manchester United",
+   "homeOdds": 1.41,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.21,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Arsenal es líder con 34 puntos. Goleó 4-1 al Bournemouth (13 dic), pero antes empató 3 seguidos (Tottenham, Brentford, City) y perdió 2-4 con el Real Madrid.",
+    "Man United es 19.º con 11 puntos. Perdió 1-2 en Crystal Palace (13 dic) y 1-2 en Newcastle, y le metieron 4 el Brentford en casa.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 United ganó 3-2 en este estadio en enero de 2026.",
+    "🔴 Arsenal solo ganó 1 de sus últimos 6 partidos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Bournemouth",
+      "score": "4-1",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Real Madrid",
+      "score": "2-4",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Tottenham",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Brentford",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Manchester City",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-11-29",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Crystal Palace",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "RB Leipzig",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Coventry",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Newcastle",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Brentford",
+      "score": "0-4",
+      "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-01-25",
+     "home": "Arsenal",
+     "away": "Manchester United",
+     "score": "2-3",
+     "competition": "Premier League",
+     "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html"
+    },
+    {
+     "date": "2025-08-17",
+     "home": "Manchester United",
+     "away": "Arsenal",
+     "score": "0-1",
+     "competition": "Premier League",
+     "source_url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Arsenal-Manchester-United-2026-12-20-687895.html",
+     "title": "telefootball Arsenal-Man United"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T23:24:49Z"
+  },
+  {
+   "kickoff": "2026-12-20T20:00:00Z",
+   "competition": "LaLiga Hypermotion (jornada 19)",
+   "country": "España",
+   "home": "Castellón",
+   "away": "Granada",
+   "homeOdds": 1.43,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.23,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Castellón es líder con 43 puntos y solo ha recibido 6 goles en 18 partidos. Ganó sus últimos 5: 3-1 al Albacete (16 dic), 4-1 en Córdoba, 2-0 al Eibar y 2-0 al Almería.",
+    "Granada es 5.º con 32, pero en casa perdió 0-6 con el Athletic en Copa (17 dic) y 0-2 con Tenerife, y empató 0-0 con Girona.",
+    "Último cruce: Castellón 3-2 Granada (abr 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Las fuentes no coinciden en la hora; usé la de tu captura (12:00 Tijuana).",
+    "🔴 Los dos equipos jugaron Copa a mitad de semana.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Albacete",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-16",
+      "venue": "H"
+     },
+     {
+      "opponent": "Córdoba",
+      "score": "4-1",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Eibar",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Almería",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Cultural Leonesa",
+      "score": "4-0",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Athletic Club (Copa)",
+      "score": "0-6",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-17",
+      "venue": "H"
+     },
+     {
+      "opponent": "Girona",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Tenerife",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sporting Gijón",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Almería",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-04-06",
+     "home": "Castellón",
+     "away": "Granada",
+     "score": "3-2",
+     "competition": "LaLiga 2",
+     "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html"
+    },
+    {
+     "date": "2026-01-11",
+     "home": "Granada",
+     "away": "Castellón",
+     "score": "0-0",
+     "competition": "LaLiga 2",
+     "source_url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Castell%C3%B3n-Granada-2026-12-20-687920.html",
+     "title": "telefootball Castellón-Granada"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T23:24:49Z"
+  },
+  {
+   "kickoff": "2026-12-20T16:15:00Z",
+   "competition": "Serie B (jornada 18)",
+   "country": "Italia",
+   "home": "Palermo",
+   "away": "Virtus Entella",
+   "homeOdds": 1.46,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Palermo es 2.º con 38 puntos. En casa ha marcado 20 goles en 8 partidos (4-1 al Südtirol, 3-0 al Benevento), aunque empató 2-2 con Cremonese.",
+    "Ganó 1-0 en Cesena (12 dic) y quedó fuera de la Copa por penales en Bologna (15 dic).",
+    "Entella es 18.º con 14 puntos y solo sacó 1 punto en sus últimos 5: perdió 0-1 con Arezzo, 1-3 en Catanzaro, 0-4 en Monza y 0-2 en Ascoli.",
+    "Último cruce en Palermo: 3-0 (feb 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Palermo jugó 120 minutos en Copa el martes.",
+    "🔴 Palermo empató 2 de sus últimos 4 de liga.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Bologna (Copa)",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-12-15",
+      "venue": "A"
+     },
+     {
+      "opponent": "Cesena",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Cremonese",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Verona",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Benevento",
+      "score": "3-0",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Arezzo",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Catanzaro",
+      "score": "1-3",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-12-09",
+      "venue": "A"
+     },
+     {
+      "opponent": "Empoli",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Monza",
+      "score": "0-4",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ascoli",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+      "date": "2026-11-28",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-02-14",
+     "home": "Palermo",
+     "away": "Virtus Entella",
+     "score": "3-0",
+     "competition": "Serie B",
+     "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html"
+    },
+    {
+     "date": "2025-11-22",
+     "home": "Virtus Entella",
+     "away": "Palermo",
+     "score": "1-1",
+     "competition": "Serie B",
+     "source_url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Palermo-Virtus-Entella-2026-12-20-687894.html",
+     "title": "telefootball Palermo-Entella"
+    },
+    {
+     "url": "https://www.agimeg.it/palermo-virtus-entella-serie-b-2026-pronostico/",
+     "title": "Agimeg previa"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T23:24:49Z"
+  },
+  {
+   "kickoff": "2026-12-20T15:00:00Z",
+   "competition": "Jupiler Pro League (jornada 15)",
+   "country": "Bélgica",
+   "home": "Sint-Truiden",
+   "away": "KV Kortrijk",
+   "homeOdds": 1.43,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.24,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Kortrijk es último con 6 puntos en 14 partidos y solo ha marcado 7 goles. Lleva 4 sin ganar (1-1 con Lommel, 2-2 en Leuven, 0-1 con Union).",
+    "Sint-Truiden es 15.º con 14 puntos, pero ganó 2-0 al Ajax (10 dic) y empató 2-2 en Gent (13 dic).",
+    "Sint-Truiden mete muchos goles (29 en 14 partidos), pero también recibe muchos (29).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Sint-Truiden jugó el jueves en Lugano (perdió 2-0).",
+    "🔴 El último partido de Kortrijk en Sint-Truiden fue 0-3 a su favor (abr 2025).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Lugano",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-12-17",
+      "venue": "A"
+     },
+     {
+      "opponent": "Gent",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ajax",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-12-10",
+      "venue": "H"
+     },
+     {
+      "opponent": "Charleroi",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Genk",
+      "score": "3-3",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-11-29",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Lommel",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "OH Leuven",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Union SG",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Gent",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-11-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Mechelen",
+      "score": "1-3",
+      "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+      "date": "2026-11-04",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2025-05-10",
+     "home": "KV Kortrijk",
+     "away": "Sint-Truiden",
+     "score": "2-2",
+     "competition": "Pro League",
+     "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html"
+    },
+    {
+     "date": "2025-04-06",
+     "home": "Sint-Truiden",
+     "away": "KV Kortrijk",
+     "score": "0-3",
+     "competition": "Pro League",
+     "source_url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/St.Truiden-Kortrijk-2026-12-20-687815.html",
+     "title": "telefootball STVV-Kortrijk"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878909/kv-kortrijk-sint-truidense",
+     "title": "ESPN previa"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T23:24:49Z"
+  },
+  {
+   "kickoff": "2026-12-20T14:00:00Z",
+   "competition": "HNL Croacia (jornada 18)",
+   "country": "Croacia",
+   "home": "Dinamo Zagreb",
+   "away": "Hajduk Split",
+   "homeOdds": 1.49,
+   "probs": {
+    "home": 0.57,
+    "draw": 0.23,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Dinamo es líder con 40 puntos. Goleó 4-0 en Lokomotiva (14 dic) y 7-0 al Osijek, y ganó 2-1 en Rijeka.",
+    "Hajduk es 2.º con 35, pero perdió 0-2 en casa con Rijeka (13 dic) y 0-4 con Nordsjælland; luego empató 0-0 en Midtjylland (17 dic).",
+    "Hajduk ganó la ida 2-1 (10 oct); antes, Dinamo había ganado 3 de los últimos 4 cruces.",
+    "Bajas: Hajduk sin Livaja, Sanyang ni Ivušić; Dinamo sin Radeljić ni Stojković.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Es un clásico; Hajduk ganó el último cruce.",
+    "🔴 Hajduk jugó el jueves en Dinamarca.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Lokomotiva Zagreb",
+      "score": "4-0",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-12-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "Rennes",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-12-10",
+      "venue": "A"
+     },
+     {
+      "opponent": "Osijek",
+      "score": "7-0",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Rijeka",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-12-03",
+      "venue": "A"
+     },
+     {
+      "opponent": "Gorica",
+      "score": "3-0",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-11-29",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Midtjylland",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-12-17",
+      "venue": "A"
+     },
+     {
+      "opponent": "Rijeka",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Nordsjælland",
+      "score": "0-4",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-12-10",
+      "venue": "H"
+     },
+     {
+      "opponent": "Rudeš",
+      "score": "4-1",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sint-Truiden",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+      "date": "2026-11-26",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-10-10",
+     "home": "Hajduk Split",
+     "away": "Dinamo Zagreb",
+     "score": "2-1",
+     "competition": "HNL",
+     "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html"
+    },
+    {
+     "date": "2026-05-09",
+     "home": "Dinamo Zagreb",
+     "away": "Hajduk Split",
+     "score": "2-0",
+     "competition": "HNL",
+     "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html"
+    },
+    {
+     "date": "2026-03-08",
+     "home": "Hajduk Split",
+     "away": "Dinamo Zagreb",
+     "score": "1-3",
+     "competition": "HNL",
+     "source_url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Marko Livaja",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://www.fotmob.com/matches/hajduk-split-vs-dinamo-zagreb/3et1op?player=424875",
+     "source_date": "2026-12-19"
+    },
+    {
+     "team": "away",
+     "player": "Ivica Ivušić",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://www.fotmob.com/matches/hajduk-split-vs-dinamo-zagreb/3et1op?player=424875",
+     "source_date": "2026-12-19"
+    },
+    {
+     "team": "home",
+     "player": "Stjepan Radeljić",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://www.fotmob.com/matches/hajduk-split-vs-dinamo-zagreb/3et1op?player=424875",
+     "source_date": "2026-12-19"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Dinamo-Zagreb-Hajduk-Split-2026-12-20-687690.html",
+     "title": "telefootball Dinamo-Hajduk"
+    },
+    {
+     "url": "https://www.fotmob.com/matches/hajduk-split-vs-dinamo-zagreb/3et1op?player=424875",
+     "title": "FotMob bajas"
+    }
+   ],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T23:24:49Z"
+  }
+ ]
+}
