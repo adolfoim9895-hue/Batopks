@@ -1,0 +1,1601 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-19T00:39:32Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-19T15:00:00Z",
+   "competition": "Premier League (jornada 16)",
+   "country": "Inglaterra",
+   "home": "Bournemouth",
+   "away": "Coventry City",
+   "homeOdds": 1.43,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.23,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Bournemouth viene mal: perdió 1-4 en Arsenal (13 dic), 2-3 con Plzeň (10 dic) y 0-2 con Hull en casa (5 dic). Antes había ganado 11 seguidos.",
+    "Coventry perdió 0-6 en casa con Aston Villa (13 dic) y 1-3 en Man United (5 dic). Ha perdido 6 de sus 7 partidos de visita.",
+    "Bournemouth es 11.º con 22 puntos y Coventry 15.º con 15.",
+    "A Coventry le faltan Awoniyi, Wright, Eccles y Woolfenden.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Bournemouth lleva 4 derrotas seguidas; una fuente menciona además una derrota en Liverpool el 16 dic que no pude confirmar.",
+    "🔴 Bournemouth tiene varios defensas fuera.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Arsenal",
+      "score": "1-4",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Viktoria Plzeň",
+      "score": "2-3",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-12-10",
+      "venue": "H"
+     },
+     {
+      "opponent": "Hull City",
+      "score": "0-2",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Brighton",
+      "score": "0-0",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-12-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Fulham",
+      "score": "2-1",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-11-29",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Aston Villa",
+      "score": "0-6",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Manchester United",
+      "score": "1-3",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ipswich",
+      "score": "2-0",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Leeds",
+      "score": "0-3",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Crystal Palace",
+      "score": "3-2",
+      "source_url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+      "date": "2026-11-21",
+      "venue": "H"
+     }
+    ]
+   },
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Taiwo Awoniyi",
+     "status": "out",
+     "detail": "tobillo",
+     "source_url": "https://thefalse9.com/2026/12/bournemouth-vs-coventry-lineups-team-news-kroupi-awoniyi-19-december.html",
+     "source_date": "2026-12-18"
+    },
+    {
+     "team": "away",
+     "player": "Haji Wright",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://thefalse9.com/2026/12/bournemouth-vs-coventry-lineups-team-news-kroupi-awoniyi-19-december.html",
+     "source_date": "2026-12-18"
+    },
+    {
+     "team": "away",
+     "player": "Josh Eccles",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://thefalse9.com/2026/12/bournemouth-vs-coventry-lineups-team-news-kroupi-awoniyi-19-december.html",
+     "source_date": "2026-12-18"
+    },
+    {
+     "team": "home",
+     "player": "Alex Tóth",
+     "status": "out",
+     "detail": "isquiotibial",
+     "source_url": "https://thefootballfaithful.com/afc-bournemouth-vs-coventry-city-prediction-odds-19-12-2026/",
+     "source_date": "2026-12-18"
+    },
+    {
+     "team": "home",
+     "player": "Juanlu Sánchez",
+     "status": "out",
+     "detail": "tobillo",
+     "source_url": "https://thefootballfaithful.com/afc-bournemouth-vs-coventry-city-prediction-odds-19-12-2026/",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://m.allfootballapp.com/match/EPL/Bournemouth-vs-Coventry-City/54483757",
+     "title": "AllFootball Bournemouth-Coventry"
+    },
+    {
+     "url": "https://thefootballfaithful.com/afc-bournemouth-vs-coventry-city-prediction-odds-19-12-2026/",
+     "title": "Football Faithful previa"
+    },
+    {
+     "url": "https://thefalse9.com/2026/12/bournemouth-vs-coventry-lineups-team-news-kroupi-awoniyi-19-december.html",
+     "title": "The False 9 bajas"
+    },
+    {
+     "url": "https://livescore.com/en/news/football/premier-league/predictions/bournemouth-vs-coventry-predictions-19-12-2026",
+     "title": "LiveScore previa"
+    }
+   ],
+   "suspensions": [],
+   "h2h": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  },
+  {
+   "kickoff": "2026-12-19T15:00:00Z",
+   "competition": "Premier League (jornada 16)",
+   "country": "Inglaterra",
+   "home": "Manchester City",
+   "away": "Hull City",
+   "homeOdds": 1.25,
+   "probs": {
+    "home": 0.66,
+    "draw": 0.19,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "City es 2.º con 28 puntos. Goleó 5-0 al Bradford (15 dic), pero en liga empató 1-1 en Brentford y 2-2 en Arsenal; ganó 2-0 al Leeds.",
+    "Hull es la sorpresa: 6.º con 24 puntos. Ganó 2-0 al Tottenham (14 dic), 2-0 en Bournemouth (5 dic) y 3-2 en Crystal Palace.",
+    "A City solo le falta Kovačić. Hull tiene varias bajas, y McBurnie está en duda o fuera.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 City ha empatado 4 de sus últimos 5 partidos de liga.",
+    "🔴 Hull ganó 4 de sus últimos 5 y solo ha perdido 3 partidos en toda la temporada.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Bradford City",
+      "score": "5-0",
+      "source_url": "https://thefootballfaithful.com/manchester-city-vs-hull-city-prediction-odds-19-12-2026/",
+      "date": "2026-12-15",
+      "venue": "H"
+     },
+     {
+      "opponent": "Brentford",
+      "score": "1-1",
+      "source_url": "https://www.sportytrader.com/en/results-live/manchester-city-hull-8558970/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Leeds",
+      "score": "2-0",
+      "source_url": "https://www.sportytrader.com/en/results-live/manchester-city-hull-8558970/",
+      "date": "2026-12-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Arsenal",
+      "score": "2-2",
+      "source_url": "https://www.sportytrader.com/en/results-live/manchester-city-hull-8558970/",
+      "date": "2026-11-29",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Tottenham",
+      "score": "2-0",
+      "source_url": "https://africa.espn.com/football/team/results/_/id/306/eng.hull",
+      "date": "2026-12-14",
+      "venue": "H"
+     },
+     {
+      "opponent": "Bournemouth",
+      "score": "2-0",
+      "source_url": "https://africa.espn.com/football/team/results/_/id/306/eng.hull",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Nottingham Forest",
+      "score": "1-1",
+      "source_url": "https://www.fotmob.com/teams/8667/overview/hull-city",
+      "date": "2026-12-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Crystal Palace",
+      "score": "3-2",
+      "source_url": "https://www.fotmob.com/teams/8667/overview/hull-city",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "Brighton",
+      "score": "2-0",
+      "source_url": "https://www.fotmob.com/teams/8667/overview/hull-city",
+      "date": "2026-11-22",
+      "venue": "H"
+     }
+    ]
+   },
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Mateo Kovačić",
+     "status": "out",
+     "detail": "talón",
+     "source_url": "https://thefootballfaithful.com/manchester-city-vs-hull-city-prediction-odds-19-12-2026/",
+     "source_date": "2026-12-18"
+    },
+    {
+     "team": "away",
+     "player": "Oli McBurnie",
+     "status": "doubtful",
+     "detail": "cuádriceps",
+     "source_url": "https://www.fotmob.com/teams/8667/overview/hull-city",
+     "source_date": "2026-12-18"
+    },
+    {
+     "team": "away",
+     "player": "Hidemasa Morita",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://thefootballfaithful.com/manchester-city-vs-hull-city-prediction-odds-19-12-2026/",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sportytrader.com/en/results-live/manchester-city-hull-8558970/",
+     "title": "SportyTrader City-Hull"
+    },
+    {
+     "url": "https://thefootballfaithful.com/manchester-city-vs-hull-city-prediction-odds-19-12-2026/",
+     "title": "Football Faithful previa"
+    },
+    {
+     "url": "https://www.fotmob.com/teams/8667/overview/hull-city",
+     "title": "FotMob Hull"
+    },
+    {
+     "url": "https://africa.espn.com/football/team/results/_/id/306/eng.hull",
+     "title": "ESPN resultados Hull"
+    },
+    {
+     "url": "https://www.mancity.com/news/mens/city-v-hull-match-preview-pl-19-dec-63932956",
+     "title": "Man City previa"
+    }
+   ],
+   "suspensions": [],
+   "h2h": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  },
+  {
+   "kickoff": "2026-12-19T14:30:00Z",
+   "competition": "Bundesliga (jornada 14)",
+   "country": "Alemania",
+   "home": "Bayer Leverkusen",
+   "away": "Eintracht Frankfurt",
+   "homeOdds": 1.45,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.22,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "2-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    },
+    {
+     "score": "2-2",
+     "p": 0.07
+    }
+   ],
+   "reasoning": [
+    "Leverkusen es 2.º con 28 puntos. Ganó 3-0 en Bremen (14 dic), 4-0 al Beşiktaş y 3-1 al Gladbach, y 2-1 en Dortmund; perdió 4-5 con Leipzig.",
+    "Frankfurt es 6.º con 20 y lleva 6 partidos de liga sin perder: 2-2 en Gladbach (12 dic), 2-1 al Werder, 2-2 en Stuttgart. También ganó 5-2 al Dortmund en la Copa.",
+    "Leverkusen ganó 8 de los últimos 10 cruces; los dos últimos fueron 3-1.",
+    "Bajas: Andrich en Leverkusen y Robin Koch en Frankfurt.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Frankfurt mete goles en casi todos sus partidos y no pierde desde hace 6 jornadas.",
+    "🔴 La defensa de Leverkusen recibió 5 goles hace poco (4-5 con Leipzig).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Werder Bremen",
+      "score": "3-0",
+      "source_url": "https://www.telefootball.net/SG/Bayer-Leverkusen-Eintracht-Frankfurt-2026-12-19-687497.html",
+      "date": "2026-12-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "Beşiktaş",
+      "score": "4-0",
+      "source_url": "https://www.telefootball.net/SG/Bayer-Leverkusen-Eintracht-Frankfurt-2026-12-19-687497.html",
+      "date": "2026-12-11",
+      "venue": "H"
+     },
+     {
+      "opponent": "Borussia Mönchengladbach",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/SG/Bayer-Leverkusen-Eintracht-Frankfurt-2026-12-19-687497.html",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "RB Leipzig",
+      "score": "4-5",
+      "source_url": "https://www.telefootball.net/SG/Bayer-Leverkusen-Eintracht-Frankfurt-2026-12-19-687497.html",
+      "date": "2026-12-03",
+      "venue": "H"
+     },
+     {
+      "opponent": "Borussia Dortmund",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/SG/Bayer-Leverkusen-Eintracht-Frankfurt-2026-12-19-687497.html",
+      "date": "2026-11-30",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Borussia Mönchengladbach",
+      "score": "2-2",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkusen",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Werder Bremen",
+      "score": "2-1",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkusen",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Borussia Dortmund (Copa)",
+      "score": "5-2",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkusen",
+      "date": "2026-12-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Stuttgart",
+      "score": "2-2",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkusen",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Hoffenheim",
+      "score": "1-0",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkusen",
+      "date": "2026-11-21",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-01-31",
+     "home": "Eintracht Frankfurt",
+     "away": "Bayer Leverkusen",
+     "score": "1-3",
+     "competition": "Bundesliga",
+     "source_url": "https://www.mightytips.com/football-predictions/bayer-leverkusen-vs-eintracht-frankfurt-prediction-19-12-2026/"
+    },
+    {
+     "date": "2025-09-12",
+     "home": "Bayer Leverkusen",
+     "away": "Eintracht Frankfurt",
+     "score": "3-1",
+     "competition": "Bundesliga",
+     "source_url": "https://www.mightytips.com/football-predictions/bayer-leverkusen-vs-eintracht-frankfurt-prediction-19-12-2026/"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Robert Andrich",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
+     "source_date": "2026-12-18"
+    },
+    {
+     "team": "away",
+     "player": "Robin Koch",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/SG/Bayer-Leverkusen-Eintracht-Frankfurt-2026-12-19-687497.html",
+     "title": "telefootball Leverkusen-Frankfurt"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkusen",
+     "title": "ESPN Leverkusen-Frankfurt"
+    },
+    {
+     "url": "https://www.mightytips.com/football-predictions/bayer-leverkusen-vs-eintracht-frankfurt-prediction-19-12-2026/",
+     "title": "MightyTips historial"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
+     "title": "Sports Mole previa"
+    }
+   ],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  },
+  {
+   "kickoff": "2026-12-19T15:00:00Z",
+   "competition": "Championship (jornada 22)",
+   "country": "Inglaterra",
+   "home": "Middlesbrough",
+   "away": "Portsmouth",
+   "homeOdds": 1.45,
+   "probs": {
+    "home": 0.56,
+    "draw": 0.26,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-0",
+     "p": 0.06
+    }
+   ],
+   "reasoning": [
+    "Middlesbrough es líder con 42 puntos. Ganó 3-1 en Preston (12 dic) y 2-0 en West Ham (8 dic); antes empató 1-1 con Derby y perdió 2-0 en Southampton.",
+    "Boro no ha perdido en casa esta temporada: 7 victorias y 3 empates.",
+    "Portsmouth es 14.º con 29 puntos y perdió 0-1 con Birmingham (12 dic). Solo marcó en 1 de sus últimos 5 partidos.",
+    "Pero Portsmouth ganó los últimos 3 cruces, incluido 0-1 en este estadio (11 abr 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Portsmouth le ha ganado los últimos 3 partidos a Middlesbrough.",
+    "🔴 De Portsmouth solo encontré resultados con fecha de noviembre, salvo el del 12 dic.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Preston",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Portsmouth-2026-12-19-687581.html",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "West Ham",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Portsmouth-2026-12-19-687581.html",
+      "date": "2026-12-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Derby",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Portsmouth-2026-12-19-687581.html",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Southampton",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Portsmouth-2026-12-19-687581.html",
+      "date": "2026-11-27",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Birmingham",
+      "score": "0-1",
+      "source_url": "https://thefootballfaithful.com/middlesbrough-vs-portsmouth-prediction-odds-19-12-2026/",
+      "date": "2026-12-12"
+     },
+     {
+      "opponent": "Stoke",
+      "score": "3-1",
+      "source_url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/560754",
+      "date": "2026-11-07",
+      "venue": "H"
+     },
+     {
+      "opponent": "Swansea",
+      "score": "0-0",
+      "source_url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/560754",
+      "date": "2026-11-03",
+      "venue": "H"
+     },
+     {
+      "opponent": "Burnley",
+      "score": "2-1",
+      "source_url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/560754",
+      "date": "2026-10-31",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-04-11",
+     "home": "Middlesbrough",
+     "away": "Portsmouth",
+     "score": "0-1",
+     "competition": "Championship",
+     "source_url": "https://thefootballfaithful.com/middlesbrough-vs-portsmouth-prediction-odds-19-12-2026/"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Alfie Jones",
+     "status": "out",
+     "detail": "pantorrilla",
+     "source_url": "https://thefootballfaithful.com/middlesbrough-vs-portsmouth-prediction-odds-19-12-2026/",
+     "source_date": "2026-12-18"
+    },
+    {
+     "team": "home",
+     "player": "Rokas Pukstas",
+     "status": "out",
+     "detail": "isquiotibial",
+     "source_url": "https://thefootballfaithful.com/middlesbrough-vs-portsmouth-prediction-odds-19-12-2026/",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Middlesbrough-Portsmouth-2026-12-19-687581.html",
+     "title": "telefootball Boro-Portsmouth"
+    },
+    {
+     "url": "https://thefootballfaithful.com/middlesbrough-vs-portsmouth-prediction-odds-19-12-2026/",
+     "title": "Football Faithful previa"
+    },
+    {
+     "url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/560754",
+     "title": "Sky Sports forma"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-portsmouth-prediction-team-news-lineups_611399.html",
+     "title": "Sports Mole previa"
+    }
+   ],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  },
+  {
+   "kickoff": "2026-12-19T10:30:00Z",
+   "competition": "Süper Lig (jornada 16)",
+   "country": "Turquía",
+   "home": "Konyaspor",
+   "away": "Eyüpspor",
+   "homeOdds": 1.3,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.23,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.14
+    },
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Eyüpspor es último con 4 puntos: 1 victoria, 1 empate y 13 derrotas en 15 partidos. Lleva 12 partidos sin ganar.",
+    "Eyüp perdió 1-5 con Başakşehir (29 nov), 0-1 en Trabzonspor (22 nov) y quedó eliminado de la Copa por el Muş (1-2, 3 dic).",
+    "Konyaspor ganó 2-1 en Alanya (27 nov) y 2-0 al Gençlerbirliği en casa (25 oct), pero perdió 1-0 en Samsun (7 nov).",
+    "Último cruce: Eyüpspor 0-1 Konyaspor (5 mar 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 No encontré con fecha los partidos de diciembre de Konyaspor; uso resultados de octubre y noviembre.",
+    "🔴 Konyaspor tiene bajas en defensa (Demirbağ, Awaziem, Boşluk).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Alanyaspor",
+      "score": "2-1",
+      "source_url": "https://www.sportytrader.com/en/results-live/konyaspor-eyupspor-8628439/",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Samsunspor",
+      "score": "0-1",
+      "source_url": "https://www.sportytrader.com/en/results-live/konyaspor-eyupspor-8628439/",
+      "date": "2026-11-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Gençlerbirliği",
+      "score": "2-0",
+      "source_url": "https://www.sportytrader.com/en/results-live/konyaspor-eyupspor-8628439/",
+      "date": "2026-10-25",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Muş 1984 (Copa)",
+      "score": "1-2",
+      "source_url": "https://www.sportytrader.com/en/results-live/konyaspor-eyupspor-8628439/",
+      "date": "2026-12-03",
+      "venue": "H"
+     },
+     {
+      "opponent": "Başakşehir",
+      "score": "1-5",
+      "source_url": "https://www.sportytrader.com/en/results-live/konyaspor-eyupspor-8628439/",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Trabzonspor",
+      "score": "0-1",
+      "source_url": "https://www.sportytrader.com/en/results-live/konyaspor-eyupspor-8628439/",
+      "date": "2026-11-22",
+      "venue": "A"
+     },
+     {
+      "opponent": "Kocaelispor",
+      "score": "0-2",
+      "source_url": "https://www.sportytrader.com/en/results-live/konyaspor-eyupspor-8628439/",
+      "date": "2026-11-07",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-03-05",
+     "home": "Eyüpspor",
+     "away": "Konyaspor",
+     "score": "0-1",
+     "competition": "Süper Lig",
+     "source_url": "https://www.sporkolik.net/konyaspor-eyupspor-eyupspor-bu-sahada-3-mactir-kazanamiyor.html"
+    },
+    {
+     "date": "2026-01-19",
+     "home": "Konyaspor",
+     "away": "Eyüpspor",
+     "score": "1-1",
+     "competition": "Süper Lig",
+     "source_url": "https://www.sporkolik.net/konyaspor-eyupspor-eyupspor-bu-sahada-3-mactir-kazanamiyor.html"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Adil Demirbağ",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.futboo.com/konyaspor-eyupspor-mac-tahmini/93435/",
+     "source_date": "2026-12-18"
+    },
+    {
+     "team": "home",
+     "player": "Chidozie Awaziem",
+     "status": "doubtful",
+     "detail": "entrenó aparte",
+     "source_url": "https://www.futboo.com/konyaspor-eyupspor-mac-tahmini/93435/",
+     "source_date": "2026-12-18"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sportytrader.com/en/results-live/konyaspor-eyupspor-8628439/",
+     "title": "SportyTrader Konyaspor-Eyüpspor"
+    },
+    {
+     "url": "https://www.sporx.com/www.sporx.com/eyupspor-konyaspor-deplasmaninda-cikis-ariyor-SXHBQ1187063SXQ",
+     "title": "Sporx previa"
+    },
+    {
+     "url": "https://www.sporkolik.net/konyaspor-eyupspor-eyupspor-bu-sahada-3-mactir-kazanamiyor.html",
+     "title": "Sporkolik historial"
+    },
+    {
+     "url": "https://www.futboo.com/konyaspor-eyupspor-mac-tahmini/93435/",
+     "title": "Futboo previa"
+    }
+   ],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  },
+  {
+   "kickoff": "2026-12-19T13:00:00Z",
+   "competition": "Premier League de Israel",
+   "country": "Israel",
+   "home": "Hapoel Tel Aviv",
+   "away": "Hapoel Haifa",
+   "homeOdds": 1.47,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.24,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.06
+    }
+   ],
+   "reasoning": [
+    "Hapoel Tel Aviv es 2.º con 29 puntos (26-9 en goles). Ganó 2-0 al Maccabi Haifa y 3-2 en Maccabi Tel Aviv, pero no ganó sus 2 últimos: 0-0 en Sakhnin y 0-1 en Beitar (14 dic).",
+    "Hapoel Haifa tiene 16 puntos en 13 partidos. Perdió sus 2 últimos en casa: 1-3 con Beer Sheva (14 dic) y 0-2 con Maccabi Haifa (6 dic).",
+    "El partido de ida terminó 0-0 (30 ago 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Hapoel Tel Aviv lleva 2 partidos sin ganar y terminó con 10 jugadores en Beitar.",
+    "🔴 No encontré bajas confirmadas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Beitar Jerusalem",
+      "score": "0-1",
+      "source_url": "https://scores24.live/en/soccer/m-19-12-2026-hapoel-tel-aviv-hapoel-haifa-prediction",
+      "date": "2026-12-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "Bnei Sakhnin",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Hapoel-Tel-Aviv-Hapoel-Haifa-2026-12-19-687540.html",
+      "date": "2026-12-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Hapoel Beer Sheva",
+      "score": "1-0",
+      "source_url": "https://m.aiscore.com/head-to-head/soccer-hapoel-tel-aviv-vs-maccabi-haifa",
+      "date": "2026-11-09",
+      "venue": "A"
+     },
+     {
+      "opponent": "Maccabi Haifa",
+      "score": "2-0",
+      "source_url": "https://m.aiscore.com/head-to-head/soccer-hapoel-tel-aviv-vs-maccabi-haifa",
+      "date": "2026-11-03",
+      "venue": "H"
+     },
+     {
+      "opponent": "Maccabi Tel Aviv",
+      "score": "3-2",
+      "source_url": "https://www.telefootball.net/SG/Hapoel-Tel-Aviv-Hapoel-Haifa-2026-12-19-687540.html",
+      "date": "2026-10-30",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Hapoel Beer Sheva",
+      "score": "1-3",
+      "source_url": "https://scores24.live/en/soccer/m-19-12-2026-hapoel-tel-aviv-hapoel-haifa-prediction",
+      "date": "2026-12-14",
+      "venue": "H"
+     },
+     {
+      "opponent": "Maccabi Haifa",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/SG/Hapoel-Tel-Aviv-Hapoel-Haifa-2026-12-19-687540.html",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Hapoel Jerusalem",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/SG/Hapoel-Tel-Aviv-Hapoel-Haifa-2026-12-19-687540.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ironi Tiberias",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/SG/Hapoel-Tel-Aviv-Hapoel-Haifa-2026-12-19-687540.html",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Kiryat Shmona",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/SG/Hapoel-Tel-Aviv-Hapoel-Haifa-2026-12-19-687540.html",
+      "date": "2026-11-08",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-30",
+     "home": "Hapoel Haifa",
+     "away": "Hapoel Tel Aviv",
+     "score": "0-0",
+     "competition": "Premier League",
+     "source_url": "https://scores24.live/en/soccer/m-19-12-2026-hapoel-tel-aviv-hapoel-haifa-prediction"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Hapoel-Tel-Aviv-Hapoel-Haifa-2026-12-19-687540.html",
+     "title": "telefootball (US)"
+    },
+    {
+     "url": "https://www.telefootball.net/SG/Hapoel-Tel-Aviv-Hapoel-Haifa-2026-12-19-687540.html",
+     "title": "telefootball (SG)"
+    },
+    {
+     "url": "https://scores24.live/en/soccer/m-19-12-2026-hapoel-tel-aviv-hapoel-haifa-prediction",
+     "title": "scores24 previa"
+    },
+    {
+     "url": "https://m.aiscore.com/head-to-head/soccer-hapoel-tel-aviv-vs-maccabi-haifa",
+     "title": "AiScore historial"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  },
+  {
+   "kickoff": "2026-12-19T17:00:00Z",
+   "competition": "HNL Croacia (jornada 18)",
+   "country": "Croacia",
+   "home": "HNK Rijeka",
+   "away": "Slaven Belupo",
+   "homeOdds": 1.46,
+   "probs": {
+    "home": 0.52,
+    "draw": 0.26,
+    "away": 0.22
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-2",
+     "p": 0.06
+    }
+   ],
+   "reasoning": [
+    "Rijeka es 4.º con 25 puntos. Ganó 2-0 en Hajduk (13 dic), pero en casa empató 2-2 con Lokomotiva y perdió 1-2 con Dinamo.",
+    "Esta temporada Rijeka no ha ganado 2 partidos de liga seguidos.",
+    "Slaven Belupo es 7.º con 19 puntos. Perdió 1-2 con Rudeš en casa (12 dic) y 2-1 en Lokomotiva, pero le ganó 4-1 a Rijeka en la ida (11 oct).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Slaven Belupo goleó 4-1 a Rijeka hace 2 meses.",
+    "🔴 Rijeka es irregular en casa: solo 1 victoria en sus últimos 3 partidos de local.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Hajduk Split",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Lokomotiva Zagreb",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-12-07",
+      "venue": "H"
+     },
+     {
+      "opponent": "Dinamo Zagreb",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-12-03",
+      "venue": "H"
+     },
+     {
+      "opponent": "Osijek",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Gorica",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-11-22",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Rudeš",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "Lokomotiva Zagreb",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "Osijek",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-11-23",
+      "venue": "H"
+     },
+     {
+      "opponent": "Nafta Lendava",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-11-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Gorica",
+      "score": "5-3",
+      "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-10-11",
+     "home": "Slaven Belupo",
+     "away": "HNK Rijeka",
+     "score": "4-1",
+     "competition": "HNL",
+     "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html"
+    },
+    {
+     "date": "2026-04-08",
+     "home": "HNK Rijeka",
+     "away": "Slaven Belupo",
+     "score": "2-0",
+     "competition": "Copa",
+     "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html"
+    },
+    {
+     "date": "2026-04-04",
+     "home": "Slaven Belupo",
+     "away": "HNK Rijeka",
+     "score": "0-2",
+     "competition": "HNL",
+     "source_url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/GB/HNK-Rijeka-Slaven-Belupo-2026-12-19-687691.html",
+     "title": "telefootball Rijeka-Belupo"
+    },
+    {
+     "url": "https://www.rijekadanas.com/matjaz-kek-300-utakmica-rijeka-slaven-belupo/",
+     "title": "Rijeka Danas previa"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  },
+  {
+   "kickoff": "2026-12-19T13:00:00Z",
+   "competition": "TFF 1. Lig (jornada 19)",
+   "country": "Turquía",
+   "home": "Esenler Erokspor",
+   "away": "Bandırmaspor",
+   "homeOdds": 1.48,
+   "probs": {
+    "home": 0.55,
+    "draw": 0.26,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-1",
+     "p": 0.05
+    }
+   ],
+   "reasoning": [
+    "Erokspor es 7.º con 30 puntos y ganó sus 5 últimos de liga: 2-0 en Vanspor (15 dic), 1-0 al Pendikspor, 2-0 en Boluspor y 2-1 al Antalyaspor.",
+    "Bandırmaspor es 15.º con 18 puntos y está en zona de descenso. Perdió 2-4 con Kayserispor (13 dic) y empató 0-0 en Manisa.",
+    "Los cruces son cerrados: 1-1, 0-0, 1-0 y 1-1 en los últimos cuatro.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Los partidos entre ellos casi no tienen goles; el empate es posible.",
+    "🔴 No encontré bajas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Vanspor",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-12-15",
+      "venue": "A"
+     },
+     {
+      "opponent": "Pendikspor",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Adana 1954 (Copa)",
+      "score": "1-3",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Boluspor",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "Antalyaspor",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-11-22",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Kayserispor",
+      "score": "2-4",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Manisa",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ankaraspor",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Batman Petrolspor",
+      "score": "1-4",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Mardin",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+      "date": "2026-11-21",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-03-13",
+     "home": "Esenler Erokspor",
+     "away": "Bandırmaspor",
+     "score": "1-1",
+     "competition": "1. Lig",
+     "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html"
+    },
+    {
+     "date": "2025-10-26",
+     "home": "Bandırmaspor",
+     "away": "Esenler Erokspor",
+     "score": "0-0",
+     "competition": "1. Lig",
+     "source_url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/SG/Esenler-Erokspor--Bandirmaspor-2026-12-19-687818.html",
+     "title": "telefootball Erokspor-Bandırmaspor"
+    },
+    {
+     "url": "https://bandirmamanset.com/haber/bandirmaspor-erokspor-onunde-61556",
+     "title": "Bandırma Manşet"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  },
+  {
+   "kickoff": "2026-12-19T15:30:00Z",
+   "competition": "Primera Federación Grupo 2 (jornada 17)",
+   "country": "España",
+   "home": "Real Zaragoza",
+   "away": "Hércules",
+   "homeOdds": 1.5,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.26,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-0",
+     "p": 0.05
+    }
+   ],
+   "reasoning": [
+    "Zaragoza es líder con 37 puntos y lleva 15 partidos de liga sin perder. Ganó 0-2 en el Castilla (12 dic) y empató 1-1 en Alcorcón (28 nov).",
+    "En casa Zaragoza lleva 6 victorias y 1 empate.",
+    "Hércules es 7.º con 24 puntos. Ganó 2-0 al Ibiza (13 dic), pero antes perdió 0-1 con Antequera en casa.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Zaragoza jugó Copa el martes (0-3 con el Barça) y puede llegar cansado.",
+    "🔴 Algunas fuentes ponen el partido el domingo 20; usé la hora de tu captura.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "FC Barcelona (Copa)",
+      "score": "0-3",
+      "source_url": "https://www.enjoyzaragoza.es/agenda-real-zaragoza/",
+      "date": "2026-12-15",
+      "venue": "H"
+     },
+     {
+      "opponent": "Real Madrid Castilla",
+      "score": "2-0",
+      "source_url": "https://diariodezaragoza.es/real-madrid-castilla-real-zaragoza-0-2-lider-primera-federacion/",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Alcorcón",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-11-28",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Ibiza",
+      "score": "2-0",
+      "source_url": "https://teleceuta.com/resultados-jornada-16-primera-federacion-grupo-2-11-a-13-diciembre/",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Antequera",
+      "score": "0-1",
+      "source_url": "https://www.livefutbol.com/teams/te972/",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Teruel",
+      "score": "1-0",
+      "source_url": "https://www.livefutbol.com/teams/te972/",
+      "date": "2026-11-20",
+      "venue": "A"
+     },
+     {
+      "opponent": "Villarreal B",
+      "score": "2-0",
+      "source_url": "https://www.livefutbol.com/teams/te972/",
+      "date": "2026-11-14",
+      "venue": "H"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://diariodezaragoza.es/real-madrid-castilla-real-zaragoza-0-2-lider-primera-federacion/",
+     "title": "Diario de Zaragoza"
+    },
+    {
+     "url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+     "title": "telefootball (Alcorcón-Zaragoza)"
+    },
+    {
+     "url": "https://www.enjoyzaragoza.es/agenda-real-zaragoza/",
+     "title": "Enjoy Zaragoza agenda"
+    },
+    {
+     "url": "https://www.livefutbol.com/teams/te972/",
+     "title": "livefutbol Hércules"
+    },
+    {
+     "url": "https://teleceuta.com/resultados-jornada-16-primera-federacion-grupo-2-11-a-13-diciembre/",
+     "title": "Teleceuta jornada 16"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "h2h": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  },
+  {
+   "kickoff": "2026-12-19T15:30:00Z",
+   "competition": "Primera Federación Grupo 2 (jornada 17)",
+   "country": "España",
+   "home": "Alcorcón",
+   "away": "Rayo Majadahonda",
+   "homeOdds": 1.39,
+   "probs": {
+    "home": 0.57,
+    "draw": 0.27,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-0",
+     "p": 0.06
+    }
+   ],
+   "reasoning": [
+    "Alcorcón es 3.º con 29 puntos y solo 1 derrota. Goleó 6-0 en Sant Andreu (11 dic), empató 0-0 en Villarreal B y 1-1 con el Zaragoza.",
+    "En casa ganó 1-0 al Algeciras y 4-3 al Jaén.",
+    "Majadahonda es penúltimo con 11 puntos, pero viene con ánimo: ganó 2-0 al Huesca (11 dic) y eliminó al Osasuna de la Copa (2-1, 16 dic).",
+    "En la ida empataron 1-1 (12 ago 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Majadahonda llega con confianza tras eliminar a un equipo de Primera.",
+    "🔴 Alcorcón empata mucho: 8 empates en 16 partidos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Sant Andreu",
+      "score": "6-0",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-12-11",
+      "venue": "A"
+     },
+     {
+      "opponent": "Villarreal B",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Real Zaragoza",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Algeciras",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Real Murcia",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-11-15",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Osasuna (Copa)",
+      "score": "2-1",
+      "source_url": "https://www.365scores.com/en-us/football/team/rayo-majadahonda-18068",
+      "date": "2026-12-16",
+      "venue": "H"
+     },
+     {
+      "opponent": "Huesca",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-12-11",
+      "venue": "H"
+     },
+     {
+      "opponent": "Atlético Madrileño",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-12-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Real Madrid Castilla",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "Fuenlabrada",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+      "date": "2026-11-25",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-12",
+     "home": "Alcorcón",
+     "away": "Rayo Majadahonda",
+     "score": "1-1",
+     "competition": "Primera Federación",
+     "source_url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Alcorcon-Rayo-Majadahonda-2026-12-19-687838.html",
+     "title": "telefootball Alcorcón-Majadahonda"
+    },
+    {
+     "url": "https://www.365scores.com/en-us/football/team/rayo-majadahonda-18068",
+     "title": "365Scores Majadahonda"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-19T00:39:32Z"
+  }
+ ]
+}
