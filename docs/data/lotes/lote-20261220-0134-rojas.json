@@ -1,0 +1,641 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-20T01:34:02Z",
+ "results": [
+  {
+   "id": "2026-12-02-dynamo-kyiv-fc-levy-bereg-kiev",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "83",
+     "team": "home",
+     "player": "Justin Lonwijk"
+    }
+   ],
+   "source_url": "https://football.ua/ukraine/game/108242.html",
+   "source_date": "2026-12-12",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-14-turan-tovuz-araz-pfk",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [],
+   "source_url": "https://futbolinfo.az/2026/411573/",
+   "source_date": "2026-12-14",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-15-kaizer-chiefs-ts-galaxy-fc",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "50",
+     "team": "home",
+     "player": "Ethan Chislett"
+    },
+    {
+     "minute": "58",
+     "team": "away",
+     "player": "Victor Letsoalo"
+    }
+   ],
+   "source_url": "https://www.fotmob.com/matches/kaizer-chiefs-vs-ts-galaxy/5vl9tzkb",
+   "source_date": "2026-12-15",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-17-ajax-getafe",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "21",
+     "team": "home",
+     "player": "Aaron Bouwman"
+    },
+    {
+     "minute": "83",
+     "team": "away",
+     "player": "Alberto Risco"
+    },
+    {
+     "minute": "87",
+     "team": "away",
+     "player": "Zaid Romero"
+    }
+   ],
+   "source_url": "https://www.fotmob.com/en-GB/matches/getafe-vs-ajax/2d0g44",
+   "source_date": "2026-12-17",
+   "redCards": [
+    {
+     "minute": "5",
+     "team": "home",
+     "player": "Tolu Arokodare",
+     "type": "directa"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-sc-braga-egnatia-rrogozhine",
+   "score": {
+    "home": 4,
+    "away": 2
+   },
+   "ht": {
+    "home": 2,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "9",
+     "team": "home",
+     "player": "Pau Víctor"
+    },
+    {
+     "minute": "32",
+     "team": "home",
+     "player": "Diogo Travassos"
+    },
+    {
+     "minute": "35",
+     "team": "away",
+     "player": "Daniel Adjessa"
+    },
+    {
+     "minute": "41",
+     "team": "away",
+     "player": "Ildi Gruda"
+    },
+    {
+     "minute": "54",
+     "team": "home",
+     "player": "Gabriel Silva"
+    },
+    {
+     "minute": "68",
+     "team": "home",
+     "player": "Ricardo Horta"
+    }
+   ],
+   "source_url": "https://www.espn.co.uk/football/match/_/gameId/401915614/egnatia-braga",
+   "source_date": "2026-12-17",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-18-viktoria-koln-sv-waldhof-mannheim",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "60",
+     "team": "home",
+     "player": "David Otto",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://www.weltfussball.de/spielbericht/co4/deutschland-3-liga/ma12242974/viktoria-koeln_waldhof-mannheim/liveticker/",
+   "source_date": "2026-12-18",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-18-nac-breda-roda-jc",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "19",
+     "team": "home",
+     "player": "Moussa Soumano"
+    },
+    {
+     "minute": "50",
+     "team": "home",
+     "player": "Moussa Soumano"
+    }
+   ],
+   "source_url": "https://www.bsiderats.nl/nieuws/liveblog-nac-roda-jc-18-12-2026",
+   "source_date": "2026-12-18",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-18-rkc-waalwijk-jong-ajax",
+   "score": {
+    "home": 6,
+    "away": 1
+   },
+   "ht": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "5",
+     "team": "home",
+     "player": "Thijs van Leeuwen"
+    },
+    {
+     "minute": "13",
+     "team": "home",
+     "player": "Finn Stokkers"
+    },
+    {
+     "minute": "19",
+     "team": "home",
+     "player": "Thijs van Leeuwen"
+    },
+    {
+     "minute": "63",
+     "team": "home",
+     "player": "Sven van der Plas"
+    },
+    {
+     "minute": "73",
+     "team": "home",
+     "player": "Juan Familia-Castillo"
+    },
+    {
+     "minute": "81",
+     "team": "away",
+     "player": "Diego Pugno"
+    },
+    {
+     "minute": "88",
+     "team": "home",
+     "player": "Jesse van de Haar"
+    }
+   ],
+   "source_url": "https://ajaxshowtime.com/hoofdnieuws/live-2000-uur-rkc-waalwijk-jong-ajax-3-0",
+   "source_date": "2026-12-18",
+   "redCards": [
+    {
+     "minute": "83",
+     "team": "away",
+     "player": "Jano Monserrate"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-konyaspor-eyupspor",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "41",
+     "team": "home",
+     "player": "Melih İbrahimoğlu"
+    }
+   ],
+   "source_url": "https://www.flashscore.com.tr/mac/futbol/eyupspor-276zKCgt/konyaspor-YazuCbCE/",
+   "source_date": "2026-12-19",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-19-esenler-erokspor-band-rmaspor",
+   "score": {
+    "home": 8,
+    "away": 1
+   },
+   "ht": {
+    "home": 4,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "3",
+     "team": "home",
+     "player": "Recep Niyaz"
+    },
+    {
+     "minute": "4",
+     "team": "away",
+     "player": "Enes Çinemre"
+    },
+    {
+     "minute": "18",
+     "team": "home",
+     "player": "Kubilay Kanatsızkuş"
+    },
+    {
+     "minute": "24",
+     "team": "home",
+     "player": "Mame Mor Faye"
+    },
+    {
+     "minute": "29",
+     "team": "home",
+     "player": "Enes Aliç"
+    },
+    {
+     "minute": "48",
+     "team": "home",
+     "player": "Guélor Kanga"
+    },
+    {
+     "minute": "63",
+     "team": "home",
+     "player": "Burak Çoban"
+    },
+    {
+     "minute": "75",
+     "team": "home",
+     "player": "Yusuf Kocatürk",
+     "type": "og"
+    },
+    {
+     "minute": "86",
+     "team": "home",
+     "player": "Kubilay Kanatsızkuş"
+    }
+   ],
+   "source_url": "https://www.aksam.com.tr/spor/esenler-erokspordan-bandirmaspor-karsisinda-8-gollu-galibiyet/haber-1723844",
+   "source_date": "2026-12-19",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-19-middlesbrough-portsmouth",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "55",
+     "team": "home",
+     "player": "Tommy Conway"
+    }
+   ],
+   "source_url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/live/560754",
+   "source_date": "2026-12-19",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-19-alcorcon-rayo-majadahonda",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "ht": {
+    "home": 4,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "3",
+     "team": "home",
+     "player": "Lancho J."
+    },
+    {
+     "minute": "19",
+     "team": "home",
+     "player": "Irurita X."
+    },
+    {
+     "minute": "41",
+     "team": "home",
+     "player": "Ouhdadi O."
+    },
+    {
+     "minute": "45+3",
+     "team": "home",
+     "player": "Ouhdadi O."
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-19",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-19-hnk-rijeka-slaven-belupo",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "14",
+     "team": "home",
+     "player": "Samuele Vignato"
+    },
+    {
+     "minute": "30",
+     "team": "home",
+     "player": "Moreno Živković"
+    },
+    {
+     "minute": "90",
+     "team": "away",
+     "player": "Marko Dabro"
+    }
+   ],
+   "source_url": "https://nk-rijeka.hr/rijeka-slaven-belupo-21-177-pobjeda-matjaza-keka-na-klupi-bijelih/",
+   "source_date": "2026-12-19",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-18-bayern-munich-werder-bremen",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "13",
+     "team": "home",
+     "player": "Luis Díaz"
+    },
+    {
+     "minute": "66",
+     "team": "home",
+     "player": "Dayot Upamecano"
+    }
+   ],
+   "source_date": "2026-12-18",
+   "source_url": "https://www.bundesliga.com/de/bundesliga/news/fc-bayern-muenchen-sv-werder-bremen-spieltag-14-spielbericht-highlights-40477",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-19-bayer-leverkusen-eintracht-frankfurt",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "11",
+     "team": "home",
+     "player": "Afonso Moreira"
+    },
+    {
+     "minute": "83",
+     "team": "home",
+     "player": "Patrik Schick",
+     "type": "pen"
+    },
+    {
+     "minute": "88",
+     "team": "home",
+     "player": "Afonso Moreira"
+    },
+    {
+     "minute": "90",
+     "team": "away",
+     "player": "Malik Pimpong"
+    },
+    {
+     "minute": "90+3",
+     "team": "home",
+     "player": "Nathan Tella"
+    }
+   ],
+   "source_date": "2026-12-19",
+   "source_url": "https://sport.sky.de/fussball/leverkusen-vs-frankfurt/spielbericht/563428",
+   "redCards": [
+    {
+     "minute": "63",
+     "team": "away",
+     "player": "Elias Baum",
+     "type": "directa"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-bournemouth-coventry-city",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "45+1",
+     "team": "home",
+     "player": "António Silva"
+    },
+    {
+     "minute": "89",
+     "team": "away",
+     "player": "Tatsuhiro Sakamoto"
+    }
+   ],
+   "source_date": "2026-12-19",
+   "source_url": "https://global.espn.com/football/match/_/gameId/401878740",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-19-manchester-city-hull-city",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "42",
+     "team": "home",
+     "player": "Erling Haaland"
+    },
+    {
+     "minute": "76",
+     "team": "home",
+     "player": "Erling Haaland"
+    },
+    {
+     "minute": "86",
+     "team": "away",
+     "player": "Ilyas Ansah"
+    }
+   ],
+   "source_date": "2026-12-19",
+   "source_url": "https://www.sportsmole.co.uk/football/man-city/result/tigers-mauled-by-haaland-inspired-man-city-as-maresca-is-gifted-early-christmas-present_611519.html",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-17-sepahan-aluminium-arak",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "87",
+     "team": "away",
+     "player": "Jabireh R."
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-17",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-17-jablonec-iberia-1999",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "81",
+     "team": "home",
+     "player": "Sedlacek R."
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-17",
+   "redCards": [
+    {
+     "minute": "40",
+     "team": "home",
+     "player": "Kuol G.",
+     "type": "directa"
+    },
+    {
+     "minute": "40",
+     "team": "away",
+     "player": "Jinjolava J.",
+     "type": "2a"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-hapoel-tel-aviv-hapoel-haifa",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "49",
+     "team": "away",
+     "player": "Elias S."
+    },
+    {
+     "minute": "60",
+     "team": "home",
+     "player": "Alkoukin R."
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-19",
+   "redCards": []
+  }
+ ]
+}
