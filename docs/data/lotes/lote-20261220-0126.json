@@ -1,0 +1,106 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-20T01:26:41Z",
+ "results": [
+  {
+   "id": "2026-12-17-sepahan-aluminium-arak",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "87",
+     "team": "away",
+     "player": "Jabireh R."
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-17"
+  },
+  {
+   "id": "2026-12-17-jablonec-iberia-1999",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "81",
+     "team": "home",
+     "player": "Sedlacek R."
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-17"
+  },
+  {
+   "id": "2026-12-19-hapoel-tel-aviv-hapoel-haifa",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "49",
+     "team": "away",
+     "player": "Elias S."
+    },
+    {
+     "minute": "60",
+     "team": "home",
+     "player": "Alkoukin R."
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-19"
+  },
+  {
+   "id": "2026-12-19-alcorcon-rayo-majadahonda",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "ht": {
+    "home": 4,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "3",
+     "team": "home",
+     "player": "Lancho J."
+    },
+    {
+     "minute": "19",
+     "team": "home",
+     "player": "Irurita X."
+    },
+    {
+     "minute": "41",
+     "team": "home",
+     "player": "Ouhdadi O."
+    },
+    {
+     "minute": "45+3",
+     "team": "home",
+     "player": "Ouhdadi O."
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-19"
+  }
+ ]
+}
