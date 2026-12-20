@@ -1,0 +1,580 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-20T01:19:22Z",
+ "results": [
+  {
+   "id": "2026-12-02-dynamo-kyiv-fc-levy-bereg-kiev",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "83",
+     "team": "home",
+     "player": "Justin Lonwijk"
+    }
+   ],
+   "source_url": "https://football.ua/ukraine/game/108242.html",
+   "source_date": "2026-12-12"
+  },
+  {
+   "id": "2026-12-14-turan-tovuz-araz-pfk",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [],
+   "source_url": "https://futbolinfo.az/2026/411573/",
+   "source_date": "2026-12-14"
+  },
+  {
+   "id": "2026-12-15-kaizer-chiefs-ts-galaxy-fc",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "50",
+     "team": "home",
+     "player": "Ethan Chislett"
+    },
+    {
+     "minute": "58",
+     "team": "away",
+     "player": "Victor Letsoalo"
+    }
+   ],
+   "source_url": "https://www.fotmob.com/matches/kaizer-chiefs-vs-ts-galaxy/5vl9tzkb",
+   "source_date": "2026-12-15"
+  },
+  {
+   "id": "2026-12-15-al-ahli-jeddah-al-ettifaq",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "ht": {
+    "home": 2,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "19",
+     "team": "home",
+     "player": "Matheus Gonçalves"
+    },
+    {
+     "minute": "41",
+     "team": "home",
+     "player": "Galeno"
+    },
+    {
+     "minute": "45+1",
+     "team": "away",
+     "player": "Jack Hendry"
+    },
+    {
+     "minute": "90+2",
+     "team": "home",
+     "player": "Ivan Toney",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://www.espn.com/soccer/match/_/gameId/401900854/al-ettifaq-al-ahli",
+   "source_date": "2026-12-15"
+  },
+  {
+   "id": "2026-12-16-persija-jakarta-madura-united",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "88",
+     "team": "home",
+     "player": "Victor Dethan"
+    }
+   ],
+   "source_url": "https://fajar.co.id/2026/12/16/hasil-persija-vs-madura-united-gol-telat-victor-dethan-bawa-macan-kemayoran-ke-puncak/",
+   "source_date": "2026-12-16"
+  },
+  {
+   "id": "2026-12-16-k-beerschot-va-club-nxt",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "42",
+     "team": "home",
+     "player": "D'Margio Wright-Phillips"
+    },
+    {
+     "minute": "49",
+     "team": "home",
+     "player": "Toshio Lake"
+    },
+    {
+     "minute": "60",
+     "team": "home",
+     "player": "Lukas Van Eenoo"
+    },
+    {
+     "minute": "85",
+     "team": "home",
+     "player": "Jelle Vossen"
+    }
+   ],
+   "source_url": "https://www.futbol24.com/match/2026/12/16/national/Belgium/Eerste-klasse-B/2026-2027/Beerschot-VA/vs/Club-NXT",
+   "source_date": "2026-12-16"
+  },
+  {
+   "id": "2026-12-17-sabah-fk-fk-sumgayit",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
+   "ht": {
+    "home": 4,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "17",
+     "team": "home",
+     "player": "Du Queiroz"
+    },
+    {
+     "minute": "27",
+     "team": "home",
+     "player": "Joy-Lance Mickels",
+     "type": "pen"
+    },
+    {
+     "minute": "34",
+     "team": "home",
+     "player": "Christian Nwachukwu"
+    },
+    {
+     "minute": "42",
+     "team": "home",
+     "player": "Patrick Mbina"
+    },
+    {
+     "minute": "61",
+     "team": "home",
+     "player": "Isa Suliman",
+     "type": "og"
+    }
+   ],
+   "source_url": "https://qol.az/news/234341-qarabag-kepeze-qarsi-sabahdan-darmadagin",
+   "source_date": "2026-12-17"
+  },
+  {
+   "id": "2026-12-17-fk-qarabag-fk-kapaz",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "45+1",
+     "team": "away",
+     "player": "Viktor Stina"
+    },
+    {
+     "minute": "65",
+     "team": "home",
+     "player": "Shakir Seyidov",
+     "type": "og"
+    }
+   ],
+   "source_url": "https://qol.az/news/234341-qarabag-kepezle-hec-hece-etdi-sabahdan-darmadagin",
+   "source_date": "2026-12-17"
+  },
+  {
+   "id": "2026-12-17-ajax-getafe",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "21",
+     "team": "home",
+     "player": "Aaron Bouwman"
+    },
+    {
+     "minute": "83",
+     "team": "away",
+     "player": "Alberto Risco"
+    },
+    {
+     "minute": "87",
+     "team": "away",
+     "player": "Zaid Romero"
+    }
+   ],
+   "source_url": "https://www.fotmob.com/en-GB/matches/getafe-vs-ajax/2d0g44",
+   "source_date": "2026-12-17"
+  },
+  {
+   "id": "2026-12-17-sc-braga-egnatia-rrogozhine",
+   "score": {
+    "home": 4,
+    "away": 2
+   },
+   "ht": {
+    "home": 2,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "9",
+     "team": "home",
+     "player": "Pau Víctor"
+    },
+    {
+     "minute": "32",
+     "team": "home",
+     "player": "Diogo Travassos"
+    },
+    {
+     "minute": "35",
+     "team": "away",
+     "player": "Daniel Adjessa"
+    },
+    {
+     "minute": "41",
+     "team": "away",
+     "player": "Ildi Gruda"
+    },
+    {
+     "minute": "54",
+     "team": "home",
+     "player": "Gabriel Silva"
+    },
+    {
+     "minute": "68",
+     "team": "home",
+     "player": "Ricardo Horta"
+    }
+   ],
+   "source_url": "https://www.espn.co.uk/football/match/_/gameId/401915614/egnatia-braga",
+   "source_date": "2026-12-17"
+  },
+  {
+   "id": "2026-12-18-viktoria-koln-sv-waldhof-mannheim",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "60",
+     "team": "home",
+     "player": "David Otto",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://www.weltfussball.de/spielbericht/co4/deutschland-3-liga/ma12242974/viktoria-koeln_waldhof-mannheim/liveticker/",
+   "source_date": "2026-12-18"
+  },
+  {
+   "id": "2026-12-18-nac-breda-roda-jc",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "19",
+     "team": "home",
+     "player": "Moussa Soumano"
+    },
+    {
+     "minute": "50",
+     "team": "home",
+     "player": "Moussa Soumano"
+    }
+   ],
+   "source_url": "https://www.bsiderats.nl/nieuws/liveblog-nac-roda-jc-18-12-2026",
+   "source_date": "2026-12-18"
+  },
+  {
+   "id": "2026-12-18-rkc-waalwijk-jong-ajax",
+   "score": {
+    "home": 6,
+    "away": 1
+   },
+   "ht": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "5",
+     "team": "home",
+     "player": "Thijs van Leeuwen"
+    },
+    {
+     "minute": "13",
+     "team": "home",
+     "player": "Finn Stokkers"
+    },
+    {
+     "minute": "19",
+     "team": "home",
+     "player": "Thijs van Leeuwen"
+    },
+    {
+     "minute": "63",
+     "team": "home",
+     "player": "Sven van der Plas"
+    },
+    {
+     "minute": "73",
+     "team": "home",
+     "player": "Juan Familia-Castillo"
+    },
+    {
+     "minute": "81",
+     "team": "away",
+     "player": "Diego Pugno"
+    },
+    {
+     "minute": "88",
+     "team": "home",
+     "player": "Jesse van de Haar"
+    }
+   ],
+   "source_url": "https://ajaxshowtime.com/hoofdnieuws/live-2000-uur-rkc-waalwijk-jong-ajax-3-0",
+   "source_date": "2026-12-18"
+  },
+  {
+   "id": "2026-12-19-konyaspor-eyupspor",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "41",
+     "team": "home",
+     "player": "Melih İbrahimoğlu"
+    }
+   ],
+   "source_url": "https://www.flashscore.com.tr/mac/futbol/eyupspor-276zKCgt/konyaspor-YazuCbCE/",
+   "source_date": "2026-12-19"
+  },
+  {
+   "id": "2026-12-19-esenler-erokspor-band-rmaspor",
+   "score": {
+    "home": 8,
+    "away": 1
+   },
+   "ht": {
+    "home": 4,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "3",
+     "team": "home",
+     "player": "Recep Niyaz"
+    },
+    {
+     "minute": "4",
+     "team": "away",
+     "player": "Enes Çinemre"
+    },
+    {
+     "minute": "18",
+     "team": "home",
+     "player": "Kubilay Kanatsızkuş"
+    },
+    {
+     "minute": "24",
+     "team": "home",
+     "player": "Mame Mor Faye"
+    },
+    {
+     "minute": "29",
+     "team": "home",
+     "player": "Enes Aliç"
+    },
+    {
+     "minute": "48",
+     "team": "home",
+     "player": "Guélor Kanga"
+    },
+    {
+     "minute": "63",
+     "team": "home",
+     "player": "Burak Çoban"
+    },
+    {
+     "minute": "75",
+     "team": "home",
+     "player": "Yusuf Kocatürk",
+     "type": "og"
+    },
+    {
+     "minute": "86",
+     "team": "home",
+     "player": "Kubilay Kanatsızkuş"
+    }
+   ],
+   "source_url": "https://www.aksam.com.tr/spor/esenler-erokspordan-bandirmaspor-karsisinda-8-gollu-galibiyet/haber-1723844",
+   "source_date": "2026-12-19"
+  },
+  {
+   "id": "2026-12-19-middlesbrough-portsmouth",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "55",
+     "team": "home",
+     "player": "Tommy Conway"
+    }
+   ],
+   "source_url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/live/560754",
+   "source_date": "2026-12-19"
+  },
+  {
+   "id": "2026-12-19-real-zaragoza-hercules",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "7",
+     "team": "home",
+     "player": "Miki Bosch",
+     "type": "og"
+    },
+    {
+     "minute": "31",
+     "team": "home",
+     "player": "Pau Sans"
+    },
+    {
+     "minute": "52",
+     "team": "home",
+     "player": "Pau Sans"
+    },
+    {
+     "minute": "69",
+     "team": "home",
+     "player": "Yussif Saidu"
+    },
+    {
+     "minute": "89",
+     "team": "home",
+     "player": "Diego González"
+    }
+   ],
+   "source_url": "https://diariodezaragoza.es/real-zaragoza-hercules-5-0-goleada-pau-sans-lider-primera-rfef/",
+   "source_date": "2026-12-19"
+  },
+  {
+   "id": "2026-12-19-alcorcon-rayo-majadahonda",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "ht": {
+    "home": 4,
+    "away": 0
+   },
+   "source_url": "https://www.vavel.com/es/futbol/2026/12/19/alcorcon/1284550-ad-alcorcon-rayo-majadahonda.html",
+   "source_date": "2026-12-19"
+  },
+  {
+   "id": "2026-12-19-hnk-rijeka-slaven-belupo",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "14",
+     "team": "home",
+     "player": "Samuele Vignato"
+    },
+    {
+     "minute": "30",
+     "team": "home",
+     "player": "Moreno Živković"
+    },
+    {
+     "minute": "90",
+     "team": "away",
+     "player": "Marko Dabro"
+    }
+   ],
+   "source_url": "https://nk-rijeka.hr/rijeka-slaven-belupo-21-177-pobjeda-matjaza-keka-na-klupi-bijelih/",
+   "source_date": "2026-12-19"
+  }
+ ]
+}

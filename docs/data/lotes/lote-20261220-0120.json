@@ -1,0 +1,127 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-20T01:19:22Z",
+ "results": [
+  {
+   "id": "2026-12-18-bayern-munich-werder-bremen",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "13",
+     "team": "home",
+     "player": "Luis Díaz"
+    },
+    {
+     "minute": "66",
+     "team": "home",
+     "player": "Dayot Upamecano"
+    }
+   ],
+   "source": "Sportradar",
+   "source_date": "2026-12-18"
+  },
+  {
+   "id": "2026-12-19-bayer-leverkusen-eintracht-frankfurt",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "11",
+     "team": "home",
+     "player": "Afonso Moreira"
+    },
+    {
+     "minute": "83",
+     "team": "home",
+     "player": "Patrik Schick",
+     "type": "pen"
+    },
+    {
+     "minute": "88",
+     "team": "home",
+     "player": "Afonso Moreira"
+    },
+    {
+     "minute": "90",
+     "team": "away",
+     "player": "Malik Pimpong"
+    },
+    {
+     "minute": "90+3",
+     "team": "home",
+     "player": "Nathan Tella"
+    }
+   ],
+   "source": "Sportradar",
+   "source_date": "2026-12-19"
+  },
+  {
+   "id": "2026-12-19-bournemouth-coventry-city",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "45+1",
+     "team": "home",
+     "player": "António Silva"
+    },
+    {
+     "minute": "89",
+     "team": "away",
+     "player": "Tatsuhiro Sakamoto"
+    }
+   ],
+   "source": "Sportradar",
+   "source_date": "2026-12-19"
+  },
+  {
+   "id": "2026-12-19-manchester-city-hull-city",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "42",
+     "team": "home",
+     "player": "Erling Haaland"
+    },
+    {
+     "minute": "76",
+     "team": "home",
+     "player": "Erling Haaland"
+    },
+    {
+     "minute": "86",
+     "team": "away",
+     "player": "Ilyas Ansah"
+    }
+   ],
+   "source": "Sportradar",
+   "source_date": "2026-12-19"
+  }
+ ]
+}
