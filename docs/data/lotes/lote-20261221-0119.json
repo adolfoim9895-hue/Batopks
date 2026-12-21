@@ -1,0 +1,325 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-21T01:17:58Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-21T17:00:00Z",
+   "competition": "Süper Lig (jornada 16)",
+   "country": "Turquía",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "homeOdds": 1.5,
+   "probs": {
+    "home": 0.55,
+    "draw": 0.26,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.06
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    }
+   ],
+   "reasoning": [
+    "Trabzonspor es 3.º con 34 puntos y es la defensa que menos goles recibe (11 en 15 partidos). En casa le ganó 3-0 al Yeni Çorumspor y 2-0 al Jablonec.",
+    "Pero viene de 2 derrotas: 1-3 en Fenerbahçe (13 dic) y 1-2 en Belgrado (18 dic, Europa).",
+    "Kocaelispor es 7.º con 27 puntos y no pierde desde hace 6 partidos: 2-1 al Gençlerbirliği, 2-2 en Erzurum y 2-2 con Fenerbahçe.",
+    "Kocaelispor solo ha recibido 14 goles. Trabzonspor ganó los 2 últimos cruces (1-0 y 2-1).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Kocaelispor lleva 6 partidos sin perder y es un equipo cerrado.",
+    "🔴 Trabzonspor jugó el jueves en Serbia y viene de 2 derrotas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Crvena Zvezda",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-12-18",
+      "venue": "A"
+     },
+     {
+      "opponent": "Fenerbahçe",
+      "score": "1-3",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Jablonec",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-12-10",
+      "venue": "H"
+     },
+     {
+      "opponent": "Yeni Çorumspor",
+      "score": "3-0",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Göztepe",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-11-30",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Gençlerbirliği",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Erzurumspor",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Yeni Çorumspor",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "Fenerbahçe",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-11-21",
+      "venue": "H"
+     },
+     {
+      "opponent": "Eyüpspor",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-01-18",
+     "home": "Kocaelispor",
+     "away": "Trabzonspor",
+     "score": "1-2",
+     "competition": "Süper Lig",
+     "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html"
+    },
+    {
+     "date": "2025-08-12",
+     "home": "Trabzonspor",
+     "away": "Kocaelispor",
+     "score": "1-0",
+     "competition": "Süper Lig",
+     "source_url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/IN/Trabzonspor-Kocaelispor-2026-12-21-687979.html",
+     "title": "telefootball Trabzonspor-Kocaelispor"
+    },
+    {
+     "url": "https://www.telecomasia.net/sports-betting/tips/football/turkey-super-league/trabzonspor-vs-kocaelispor-match-prediction-21-december-2026/",
+     "title": "TelecomAsia previa"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-21T01:17:58Z"
+  },
+  {
+   "kickoff": "2026-12-21T18:00:00Z",
+   "competition": "SuperLiga Rumania",
+   "country": "Rumania",
+   "home": "Universitatea Craiova",
+   "away": "Oțelul Galați",
+   "homeOdds": 1.3,
+   "probs": {
+    "home": 0.64,
+    "draw": 0.22,
+    "away": 0.14
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Craiova es 2.º con 42 puntos (2 partidos menos que el líder) y solo ha recibido 13 goles en 18 partidos.",
+    "En liga ganó 1-0 en Petrolul (6 dic) y 3-0 y 3-1 al Dinamo. En Europa ganó 3-0 en Kairat, pero perdió 0-3 en casa con Copenhague (17 dic).",
+    "Craiova ganó 12 de sus últimos 13 partidos de liga en casa.",
+    "Oțelul es 12.º con 19 puntos. Ganó 1-0 al Petrolul (14 dic), pero no ha ganado fuera de casa en toda la temporada.",
+    "Historial parejo: Oțelul le ganó 1-0 en sept 2025 y empató 1-1 en agosto 2026.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Craiova jugó el jueves en Europa y perdió 0-3.",
+    "🔴 Oțelul suele competirle a Craiova: en los últimos 6 cruces, Craiova solo ganó 2.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Copenhague",
+      "score": "0-3",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-12-17",
+      "venue": "H"
+     },
+     {
+      "opponent": "Kairat Almaty",
+      "score": "3-0",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-12-10",
+      "venue": "A"
+     },
+     {
+      "opponent": "Petrolul",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Dinamo București",
+      "score": "3-0",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-12-03",
+      "venue": "H"
+     },
+     {
+      "opponent": "Dinamo București",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-11-30",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Petrolul",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-12-14",
+      "venue": "H"
+     },
+     {
+      "opponent": "Dinamo București",
+      "score": "0-3",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-12-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "UTA Arad",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-11-29",
+      "venue": "H"
+     },
+     {
+      "opponent": "CFR Cluj",
+      "score": "2-3",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-11-21",
+      "venue": "A"
+     },
+     {
+      "opponent": "Botoșani",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+      "date": "2026-11-09",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-08-16",
+     "home": "Oțelul Galați",
+     "away": "Universitatea Craiova",
+     "score": "1-1",
+     "competition": "SuperLiga",
+     "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html"
+    },
+    {
+     "date": "2026-02-05",
+     "home": "Universitatea Craiova",
+     "away": "Oțelul Galați",
+     "score": "1-0",
+     "competition": "SuperLiga",
+     "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html"
+    },
+    {
+     "date": "2025-09-20",
+     "home": "Oțelul Galați",
+     "away": "Universitatea Craiova",
+     "score": "1-0",
+     "competition": "SuperLiga",
+     "source_url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Universitatea-Craiova-Otelul-Galati-2026-12-21-687560.html",
+     "title": "telefootball Craiova-Oțelul"
+    },
+    {
+     "url": "https://scores24.live/en/soccer/m-19-12-2026-craiova-asc-otelul-galati-prediction",
+     "title": "scores24 previa"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-21T01:17:58Z"
+  }
+ ]
+}
