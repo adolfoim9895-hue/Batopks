@@ -1,0 +1,991 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-22T23:03:20Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-23T12:00:00Z",
+   "competition": "Super League Indonesia (jornada 16)",
+   "country": "Indonesia",
+   "home": "Persib Bandung",
+   "away": "Bhayangkara FC",
+   "homeOdds": 1.44,
+   "probs": {
+    "home": 0.56,
+    "draw": 0.24,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Persib es 4.º con 28 puntos (32-19) y ganó sus últimos 3 de liga: 6-3 en Arema (20 dic), 4-2 al PSS y 3-1 en Persebaya.",
+    "Juega también la Champions de Asia: 0-0 con Johor (17 dic) y 0-3 en Lion City.",
+    "Bhayangkara es 8.º con 23 puntos y lleva 4 sin perder: 1-0 al Borneo (20 dic), 1-1 en Persita, 2-0 al Garudayaksa y 0-0 con Persija.",
+    "Historial a favor de Persib: 4-2 y 2-0 en los 2 últimos cruces.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Bhayangkara lleva 4 partidos sin perder y recibe pocos goles (16 en 15).",
+    "🔴 Persib juega cada 3 días (liga y Asia).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Arema",
+      "score": "6-3",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-12-20",
+      "venue": "A"
+     },
+     {
+      "opponent": "Johor DT",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-12-17",
+      "venue": "H"
+     },
+     {
+      "opponent": "PSS Sleman",
+      "score": "4-2",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-12-14",
+      "venue": "H"
+     },
+     {
+      "opponent": "Lion City Sailors",
+      "score": "0-3",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-12-10",
+      "venue": "A"
+     },
+     {
+      "opponent": "Persebaya",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Pusamania Borneo",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-12-20",
+      "venue": "H"
+     },
+     {
+      "opponent": "Persita",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-12-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "Garudayaksa",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Persija",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-12-04",
+      "venue": "H"
+     },
+     {
+      "opponent": "Bali United",
+      "score": "0-4",
+      "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+      "date": "2026-11-28",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-04-30",
+     "home": "Bhayangkara FC",
+     "away": "Persib Bandung",
+     "score": "2-4",
+     "competition": "Liga 1",
+     "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html"
+    },
+    {
+     "date": "2025-12-21",
+     "home": "Persib Bandung",
+     "away": "Bhayangkara FC",
+     "score": "2-0",
+     "competition": "Liga 1",
+     "source_url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Persib-Bandung-Bhayangkara--2026-12-23-688058.html",
+     "title": "telefootball Persib-Bhayangkara"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-22T23:03:20Z"
+  },
+  {
+   "kickoff": "2026-12-23T16:00:00Z",
+   "competition": "Liga Profesional de Jordania",
+   "country": "Jordania",
+   "home": "Al Hussein Irbid",
+   "away": "Shabab Al Ordon",
+   "homeOdds": 1.23,
+   "probs": {
+    "home": 0.66,
+    "draw": 0.21,
+    "away": 0.13
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Al Hussein es el tricampeón y va en la parte alta de la tabla.",
+    "Lleva 4 sin perder: 4-1 al Doqara (Copa, 16 dic), 1-1 en Al-Baqa'a, 2-0 al Al Seeb (Asia) y 3-1 en Al-Jazeera y en Al-Ramtha.",
+    "Shabab Al Ordon solo sumó 1 punto en sus últimos 3: perdió 0-2 con Al-Jazeera (12 dic) y 1-3 en Al-Ramtha, y empató 0-0 con Al-Salt.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Liga con poca cobertura; no encontré la tabla completa con fecha.",
+    "🔴 Al Hussein juega Copa y Asia; puede rotar.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Doqara (Copa)",
+      "score": "4-1",
+      "source_url": "https://www.futbol24.com/team/jordan/hussein-irbid",
+      "date": "2026-12-16",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Baqa'a",
+      "score": "1-1",
+      "source_url": "https://www.futbol24.com/team/jordan/hussein-irbid",
+      "date": "2026-12-11",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al Seeb",
+      "score": "2-0",
+      "source_url": "https://www.futbol24.com/team/jordan/hussein-irbid",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Jazeera",
+      "score": "3-1",
+      "source_url": "https://www.futbol24.com/team/jordan/hussein-irbid",
+      "date": "2026-12-03",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Ramtha",
+      "score": "3-1",
+      "source_url": "https://www.futbol24.com/team/jordan/hussein-irbid",
+      "date": "2026-11-28",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Al-Jazeera",
+      "score": "0-2",
+      "source_url": "https://sportiko.ai/de/matches/155363-shabab-al-ordon-vs-al-jazeera",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Ramtha",
+      "score": "1-3",
+      "source_url": "https://sportiko.ai/de/matches/155363-shabab-al-ordon-vs-al-jazeera",
+      "date": "2026-12-04",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Salt",
+      "score": "0-0",
+      "source_url": "https://sportiko.ai/de/matches/155363-shabab-al-ordon-vs-al-jazeera",
+      "date": "2026-11-27",
+      "venue": "H"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.futbol24.com/team/jordan/hussein-irbid",
+     "title": "Futbol24 Al Hussein"
+    },
+    {
+     "url": "https://sportiko.ai/de/matches/155363-shabab-al-ordon-vs-al-jazeera",
+     "title": "Sportiko Shabab Al Ordon"
+    },
+    {
+     "url": "https://m.dongqiudi.com/en/live/4674157",
+     "title": "Dongqiudi tabla"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "h2h": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-22T23:03:20Z"
+  },
+  {
+   "kickoff": "2026-12-23T16:00:00Z",
+   "competition": "Botola Pro (jornada 11)",
+   "country": "Marruecos",
+   "home": "RS Berkane",
+   "away": "Widad Témara",
+   "homeOdds": 1.47,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.27,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "0-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Berkane va invicto en liga (3 ganados, 5 empates) y solo ha recibido 5 goles en 8 partidos.",
+    "Viene de ganar 1-0 al Simba (19 dic, Champions de África), 3-1 en Tánger y 1-0 al FAR.",
+    "Témara es 14.º con 8 puntos. Empató 3-3 con el FUS (11 dic) y perdió 1-2 en Agadir.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Berkane gana por poco: mucho 1-0 y empates.",
+    "🔴 Berkane jugó Champions de África el sábado.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Simba",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Renaissance-Sportive-de-Berkane-Widad-Temara-2026-12-23-693614.html",
+      "date": "2026-12-19",
+      "venue": "H"
+     },
+     {
+      "opponent": "Ittihad Tanger",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/US/Renaissance-Sportive-de-Berkane-Widad-Temara-2026-12-23-693614.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "FAR Rabat",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Renaissance-Sportive-de-Berkane-Widad-Temara-2026-12-23-693614.html",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Orlando Pirates",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Renaissance-Sportive-de-Berkane-Widad-Temara-2026-12-23-693614.html",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Hassania Agadir",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/Renaissance-Sportive-de-Berkane-Widad-Temara-2026-12-23-693614.html",
+      "date": "2026-11-06",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "FUS Rabat",
+      "score": "3-3",
+      "source_url": "https://foot-africa.com/match/rsb-berkane-vs-widad-temara/",
+      "date": "2026-12-11",
+      "venue": "H"
+     },
+     {
+      "opponent": "Hassania Agadir",
+      "score": "1-2",
+      "source_url": "https://foot-africa.com/match/rsb-berkane-vs-widad-temara/",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "RC Zemamra",
+      "score": "1-1",
+      "source_url": "https://foot-africa.com/match/rsb-berkane-vs-widad-temara/",
+      "date": "2026-11-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Maghreb Fès",
+      "score": "1-0",
+      "source_url": "https://foot-africa.com/match/rsb-berkane-vs-widad-temara/",
+      "date": "2026-11-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Moghreb Tetouan",
+      "score": "3-0",
+      "source_url": "https://foot-africa.com/match/rsb-berkane-vs-widad-temara/",
+      "date": "2026-10-24",
+      "venue": "A"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Renaissance-Sportive-de-Berkane-Widad-Temara-2026-12-23-693614.html",
+     "title": "telefootball Berkane-Témara"
+    },
+    {
+     "url": "https://foot-africa.com/match/rsb-berkane-vs-widad-temara/",
+     "title": "Foot-Africa Berkane-Témara"
+    },
+    {
+     "url": "https://afreeque.com/en/football/match/renaissance-berkane-widad-temara-2026-12-23",
+     "title": "Afreeque tabla"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "h2h": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-22T23:03:20Z"
+  },
+  {
+   "kickoff": "2026-12-23T18:00:00Z",
+   "competition": "Botola Pro (jornada 11)",
+   "country": "Marruecos",
+   "home": "MAS Fès",
+   "away": "Moghreb Tétouan",
+   "homeOdds": 1.34,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.27,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.16
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.08
+    },
+    {
+     "score": "0-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Fès es 10.º con 12 puntos y 2 partidos menos (6 goles a favor y 5 en contra en 8).",
+    "Goleó 4-0 al Horoya (19 dic, Champions de África), empató 0-0 en casa del Wydad y 2-2 con Al Hilal.",
+    "Tétouan, recién ascendido, es 15.º con 7 puntos y solo 4 goles en 10 partidos. Perdió 0-3 en casa con Témara y empató 1-1 en Tiznit.",
+    "Fès ganó 3 de los últimos 6 cruces y no perdió ninguno.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Liga de pocos goles: Fès promedia menos de 1 gol por partido.",
+    "🔴 Hay pocos resultados recientes de Tétouan con fecha.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Horoya",
+      "score": "4-0",
+      "source_url": "https://www.telefootball.net/US/Maghreb-Fes-Moghreb-Tetouan-2026-12-23-693615.html",
+      "date": "2026-12-19",
+      "venue": "H"
+     },
+     {
+      "opponent": "Wydad AC",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Maghreb-Fes-Moghreb-Tetouan-2026-12-23-693615.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al Hilal Omdurman",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/Maghreb-Fes-Moghreb-Tetouan-2026-12-23-693615.html",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Pyramids",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Maghreb-Fes-Moghreb-Tetouan-2026-12-23-693615.html",
+      "date": "2026-11-28",
+      "venue": "A"
+     },
+     {
+      "opponent": "FUS Rabat",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Maghreb-Fes-Moghreb-Tetouan-2026-12-23-693615.html",
+      "date": "2026-11-07",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Amal Tiznit",
+      "score": "1-1",
+      "source_url": "https://foot-africa.com/match/far-rabat-vs-us-amal-tiznit/",
+      "date": "2026-11-27",
+      "venue": "A"
+     },
+     {
+      "opponent": "Widad Témara",
+      "score": "0-3",
+      "source_url": "https://foot-africa.com/match/rsb-berkane-vs-widad-temara/",
+      "date": "2026-10-24",
+      "venue": "H"
+     },
+     {
+      "opponent": "RS Berkane",
+      "score": "0-0",
+      "source_url": "https://www.foresportia.com/en/prediction/botola-pro-maroc/moghreb-tetouan-renaissance-berkane-2026-09-27/",
+      "date": "2026-09-27",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2025-01-12",
+     "home": "MAS Fès",
+     "away": "Moghreb Tétouan",
+     "score": "2-1",
+     "competition": "Botola",
+     "source_url": "https://www.telefootball.net/US/Maghreb-Fes-Moghreb-Tetouan-2026-12-23-693615.html"
+    },
+    {
+     "date": "2024-09-20",
+     "home": "Moghreb Tétouan",
+     "away": "MAS Fès",
+     "score": "1-1",
+     "competition": "Botola",
+     "source_url": "https://www.telefootball.net/US/Maghreb-Fes-Moghreb-Tetouan-2026-12-23-693615.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Maghreb-Fes-Moghreb-Tetouan-2026-12-23-693615.html",
+     "title": "telefootball Fès-Tétouan"
+    },
+    {
+     "url": "https://foot-africa.com/match/far-rabat-vs-us-amal-tiznit/",
+     "title": "Foot-Africa Tiznit"
+    },
+    {
+     "url": "https://foot-africa.com/match/rsb-berkane-vs-widad-temara/",
+     "title": "Foot-Africa Témara"
+    },
+    {
+     "url": "https://www.foresportia.com/en/prediction/botola-pro-maroc/moghreb-tetouan-renaissance-berkane-2026-09-27/",
+     "title": "Foresportia Tétouan-Berkane"
+    },
+    {
+     "url": "https://afreeque.com/en/football/match/maghreb-fes-moghreb-tetouan-2026-12-23",
+     "title": "Afreeque tabla"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-22T23:03:20Z"
+  },
+  {
+   "kickoff": "2026-12-23T20:00:00Z",
+   "competition": "Botola Pro (jornada 11)",
+   "country": "Marruecos",
+   "home": "FAR Rabat",
+   "away": "Amal Tiznit",
+   "homeOdds": 1.31,
+   "probs": {
+    "home": 0.58,
+    "draw": 0.26,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "0-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "FAR es 7.º con 14 puntos (10-6) y 2 partidos menos. Ganó 1-0 al Azam (19 dic, Copa Confederación) y 1-0 en Touarga; perdió 0-1 en Berkane.",
+    "En casa, FAR ganó 3 de sus 4 partidos de liga.",
+    "Tiznit, recién ascendido, es 14.º con 9 puntos. Empató 1-1 con Zemamra (12 dic) y con Tétouan, pero fuera de casa no ha perdido (2 ganados, 1 empate).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Tiznit no ha perdido fuera de casa en la temporada.",
+    "🔴 FAR juega en África y marca poco (10 goles en 8).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Azam",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Far-Rabat--Unin-Sportif-Amal-Tiznit-2026-12-23-693616.html",
+      "date": "2026-12-19",
+      "venue": "H"
+     },
+     {
+      "opponent": "Touarga",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/US/Far-Rabat--Unin-Sportif-Amal-Tiznit-2026-12-23-693616.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "RS Berkane",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/US/Far-Rabat--Unin-Sportif-Amal-Tiznit-2026-12-23-693616.html",
+      "date": "2026-12-09",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Ahli Trípoli",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Far-Rabat--Unin-Sportif-Amal-Tiznit-2026-12-23-693616.html",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Raja",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Far-Rabat--Unin-Sportif-Amal-Tiznit-2026-12-23-693616.html",
+      "date": "2026-11-04",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "RC Zemamra",
+      "score": "1-1",
+      "source_url": "https://foot-africa.com/match/far-rabat-vs-us-amal-tiznit/",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "Moghreb Tétouan",
+      "score": "1-1",
+      "source_url": "https://foot-africa.com/match/far-rabat-vs-us-amal-tiznit/",
+      "date": "2026-11-27",
+      "venue": "H"
+     },
+     {
+      "opponent": "Touarga",
+      "score": "2-0",
+      "source_url": "https://foot-africa.com/match/far-rabat-vs-us-amal-tiznit/",
+      "date": "2026-11-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Kawkab Marrakech",
+      "score": "0-1",
+      "source_url": "https://foot-africa.com/match/far-rabat-vs-us-amal-tiznit/",
+      "date": "2026-10-31",
+      "venue": "H"
+     },
+     {
+      "opponent": "CODM Meknès",
+      "score": "1-2",
+      "source_url": "https://foot-africa.com/match/far-rabat-vs-us-amal-tiznit/",
+      "date": "2026-10-24",
+      "venue": "H"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Far-Rabat--Unin-Sportif-Amal-Tiznit-2026-12-23-693616.html",
+     "title": "telefootball FAR-Tiznit"
+    },
+    {
+     "url": "https://foot-africa.com/match/far-rabat-vs-us-amal-tiznit/",
+     "title": "Foot-Africa FAR-Tiznit"
+    },
+    {
+     "url": "https://sportnewsafrica.com/actualites/calendrier-botola-pro-programme-et-horaires-de-la-semaine-23-24-decembre-2026/",
+     "title": "Sport News Africa previa"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "h2h": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-22T23:03:20Z"
+  },
+  {
+   "kickoff": "2026-12-23T13:00:00Z",
+   "competition": "Rwanda Premier League (jornada 12)",
+   "country": "Ruanda",
+   "home": "Al Hilal Omdurman",
+   "away": "Gicumbi FC",
+   "homeOdds": 1.26,
+   "probs": {
+    "home": 0.57,
+    "draw": 0.24,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.06
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Al Hilal (de Sudán) juega la liga de Ruanda y es el campeón defensor. Tiene varios partidos pendientes por jugar la Champions de África.",
+    "En liga ganó 1-0 en Bugesera (7 nov) y 2-0 en Gasogi, empató 1-1 con Rayon y perdió 0-3 con Marine.",
+    "Gicumbi perdió 3-4 en casa con APR (13 dic). Empezó la temporada fuerte: 2-1 en Police y 1-0 al Amagaju.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Los resultados de Al Hilal en liga son de noviembre; no encontré sus últimos partidos con marcador.",
+    "🔴 El partido estaba programado para el 8 de diciembre y se aplazó.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Bugesera",
+      "score": "1-0",
+      "source_url": "https://www.futbol24.com/team/Sudan/Al-Hilal-Omdurman",
+      "date": "2026-11-07",
+      "venue": "A"
+     },
+     {
+      "opponent": "Rayon Sports",
+      "score": "1-1",
+      "source_url": "https://www.futbol24.com/team/Sudan/Al-Hilal-Omdurman",
+      "date": "2026-11-04",
+      "venue": "H"
+     },
+     {
+      "opponent": "Gasogi United",
+      "score": "2-0",
+      "source_url": "https://www.futbol24.com/team/Sudan/Al-Hilal-Omdurman",
+      "date": "2026-10-31",
+      "venue": "A"
+     },
+     {
+      "opponent": "Marine FC",
+      "score": "0-3",
+      "source_url": "https://www.futbol24.com/team/Sudan/Al-Hilal-Omdurman",
+      "date": "2026-10-28",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "APR",
+      "score": "3-4",
+      "source_url": "https://www.newtimes.co.rw/article/41176/sports/ouattara-hat-trick-inspires-apr-past-gicumbi-fc-in-seven-goal-thriller/amp",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Etoile de l'Est",
+      "score": "2-1",
+      "source_url": "https://www.betexplorer.com/football/team/gicumbi/lWbeaW9A/",
+      "date": "2026-09-15",
+      "venue": "A"
+     },
+     {
+      "opponent": "Amagaju",
+      "score": "1-0",
+      "source_url": "https://www.betexplorer.com/football/team/gicumbi/lWbeaW9A/",
+      "date": "2026-09-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "Police",
+      "score": "2-1",
+      "source_url": "https://www.betexplorer.com/football/team/gicumbi/lWbeaW9A/",
+      "date": "2026-09-07",
+      "venue": "A"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.futbol24.com/team/Sudan/Al-Hilal-Omdurman",
+     "title": "Futbol24 Al Hilal"
+    },
+    {
+     "url": "https://www.newtimes.co.rw/article/41176/sports/ouattara-hat-trick-inspires-apr-past-gicumbi-fc-in-seven-goal-thriller/amp",
+     "title": "The New Times APR-Gicumbi"
+    },
+    {
+     "url": "https://www.betexplorer.com/football/team/gicumbi/lWbeaW9A/",
+     "title": "BetExplorer Gicumbi"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "h2h": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-22T23:03:20Z"
+  },
+  {
+   "kickoff": "2026-12-23T12:25:00Z",
+   "competition": "Primera División de Arabia Saudita (jornada 16)",
+   "country": "Arabia Saudita",
+   "home": "Al-Jabalain",
+   "away": "Al-Adalah",
+   "homeOdds": 1.48,
+   "probs": {
+    "home": 0.5,
+    "draw": 0.26,
+    "away": 0.24
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    },
+    {
+     "score": "3-1",
+     "p": 0.05
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    }
+   ],
+   "reasoning": [
+    "Al-Jabalain es 2.º con 33 puntos en 15 partidos, pero perdió 2 de sus últimos 3: 2-3 en Al-Anwar (16 dic) y 0-1 en casa con Al-Jandal.",
+    "Antes ganó 2-1 en Al-Taee y 2-1 al Al-Zulfi.",
+    "Al-Adalah le ganó 3-1 al Hajer (16 dic). Antes perdió 2-3 en Al-Najma y 0-3 en Al-Ula, y empató 2-2 con Al-Raed.",
+    "Al-Adalah ganó 4 de los últimos 5 cruces; el último, 2-1 en casa de Al-Jabalain (abr 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Al-Adalah domina el historial: Al-Jabalain no le ha ganado en los últimos 5.",
+    "🔴 Las fuentes no coinciden en el partido en Al-Anwar (2-3 o 0-2).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Al-Anwar",
+      "score": "2-3",
+      "source_url": "https://www.sportytrader.com/en/results-live/al-anwar-al-jabalain-9155567/",
+      "date": "2026-12-16",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Jandal",
+      "score": "0-1",
+      "source_url": "https://oddspedia.com/football/al-jabalain-al-jndal-1288125",
+      "date": "2026-12-08",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Taee",
+      "score": "2-1",
+      "source_url": "https://oddspedia.com/football/al-jabalain-al-jndal-1288125",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Zulfi",
+      "score": "2-1",
+      "source_url": "https://oddspedia.com/football/al-jabalain-al-jndal-1288125",
+      "date": "2026-11-24",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Hajer",
+      "score": "3-1",
+      "source_url": "https://www.aiscore.com/match-al-adalah-hajer/wv78xiv4lzlcokr/h2h",
+      "date": "2026-12-16",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Najma",
+      "score": "2-3",
+      "source_url": "https://aladalahclub.com/index.php?lang=en&p=home",
+      "date": "2026-12-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Raed",
+      "score": "2-2",
+      "source_url": "https://aladalahclub.com/index.php?lang=en&p=home",
+      "date": "2026-12-01",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al-Ula",
+      "score": "0-3",
+      "source_url": "https://aladalahclub.com/index.php?lang=en&p=home",
+      "date": "2026-11-25",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-04-27",
+     "home": "Al-Jabalain",
+     "away": "Al-Adalah",
+     "score": "1-2",
+     "competition": "Primera División",
+     "source_url": "https://www.ysscores.com/en/match/29458517/Al-Jabalain-FC-vs-Al-Adalah-FC"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.sportytrader.com/en/results-live/al-anwar-al-jabalain-9155567/",
+     "title": "SportyTrader Anwar-Jabalain"
+    },
+    {
+     "url": "https://oddspedia.com/football/al-jabalain-al-jndal-1288125",
+     "title": "Oddspedia Jabalain"
+    },
+    {
+     "url": "https://www.aiscore.com/match-al-adalah-hajer/wv78xiv4lzlcokr/h2h",
+     "title": "AiScore Adalah-Hajer"
+    },
+    {
+     "url": "https://aladalahclub.com/index.php?lang=en&p=home",
+     "title": "Club Al-Adalah"
+    },
+    {
+     "url": "https://www.ysscores.com/en/match/29458517/Al-Jabalain-FC-vs-Al-Adalah-FC",
+     "title": "YSScores H2H"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-22T23:03:20Z"
+  }
+ ]
+}
