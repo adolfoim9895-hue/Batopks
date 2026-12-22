@@ -1,0 +1,505 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-21T23:14:41Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-22T08:30:00Z",
+   "competition": "Super League Indonesia",
+   "country": "Indonesia",
+   "home": "Malut United",
+   "away": "PSS Sleman",
+   "homeOdds": 1.4,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.23,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Malut es 8.º con 21 puntos (22-17). Viene de perder 1-2 en Persik (18 dic) y 0-1 con PSM en casa; antes ganó 3-0 en Arema y 1-0 al PSIM.",
+    "En casa, Malut ganó 6 de sus últimos 7 partidos.",
+    "PSS es 17.º con 11 puntos y le han metido 33 goles. Le ganó 2-1 al Persijap (18 dic), pero perdió 2-4 en Persib y 1-2 en PSIM.",
+    "PSS no ha ganado ninguno de sus últimos 12 partidos fuera de casa.",
+    "Malut ganó los 2 cruces anteriores, los dos 1-0.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Malut perdió sus 2 últimos partidos de liga.",
+    "🔴 Las fuentes no coinciden en el marcador en Arema (0-3 o 1-4); usé el 0-3.",
+    "🔴 PSS marca casi siempre: en 10 de sus últimos 11 partidos anotaron los dos equipos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Persik Kediri",
+      "score": "1-2",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-12-18",
+      "venue": "A"
+     },
+     {
+      "opponent": "PSM Makassar",
+      "score": "0-1",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Arema",
+      "score": "3-0",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-12-09",
+      "venue": "A"
+     },
+     {
+      "opponent": "PSIM Yogyakarta",
+      "score": "1-0",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "PSIS Semarang",
+      "score": "0-1",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-12-02",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Persijap Jepara",
+      "score": "2-1",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-12-18",
+      "venue": "H"
+     },
+     {
+      "opponent": "Persib Bandung",
+      "score": "2-4",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-12-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "PSIM Yogyakarta",
+      "score": "1-2",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-12-09",
+      "venue": "A"
+     },
+     {
+      "opponent": "Persita",
+      "score": "3-2",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Adhyaksa FC",
+      "score": "2-4",
+      "source_url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+      "date": "2026-11-28",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2025-02-23",
+     "home": "Malut United",
+     "away": "PSS Sleman",
+     "score": "1-0",
+     "competition": "Liga 1",
+     "source_url": "https://scores24.live/en/soccer/m-22-12-2026-malut-united-pss-sleman-prediction"
+    },
+    {
+     "date": "2024-09-26",
+     "home": "PSS Sleman",
+     "away": "Malut United",
+     "score": "0-1",
+     "competition": "Liga 1",
+     "source_url": "https://scores24.live/en/soccer/m-22-12-2026-malut-united-pss-sleman-prediction"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.vseprosport.ru/news/2026/12/21/malut-junajted-pss-sleman-prognoz-kf-1-47-i-stavki-na-match-indonezijskaja-superliga-22-dekabrya-2026-goda-ot-vps",
+     "title": "VseProSport Malut-PSS"
+    },
+    {
+     "url": "https://scores24.live/en/soccer/m-22-12-2026-malut-united-pss-sleman-prediction",
+     "title": "scores24 previa"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-21T23:14:41Z"
+  },
+  {
+   "kickoff": "2026-12-22T12:00:00Z",
+   "competition": "Thai League 1 (jornada 14)",
+   "country": "Tailandia",
+   "home": "Bangkok United",
+   "away": "Chiangrai United",
+   "homeOdds": 1.47,
+   "probs": {
+    "home": 0.5,
+    "draw": 0.27,
+    "away": 0.23
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    },
+    {
+     "score": "3-1",
+     "p": 0.05
+    },
+    {
+     "score": "1-1",
+     "p": 0.13
+    }
+   ],
+   "reasoning": [
+    "Bangkok United es 3.º con 23 puntos (20-11), pero no gana desde el 22 de noviembre: perdió 1-2 en Rayong (19 dic) y 0-2 en casa con Chonburi (13 dic), y empató 0-0 en Sukhothai.",
+    "Chiangrai es 14.º con 13 puntos, pero ha recibido pocos goles (15). Empató 2-2 en Sukhothai (12 dic) y 1-1 con Ayutthaya.",
+    "En el último cruce, Chiangrai le ganó 2-0 (abr 2026); antes, Bangkok ganó 3 de 4.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Bangkok perdió sus 2 últimos partidos y no gana desde hace casi un mes.",
+    "🔴 Telefootball muestra listas incompletas y con huecos de fechas.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Rayong",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-12-19",
+      "venue": "A"
+     },
+     {
+      "opponent": "Chonburi",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sukhothai",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-11-29",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ayutthaya United",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-11-22",
+      "venue": "H"
+     },
+     {
+      "opponent": "Prachuap",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-10-25",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Sukhothai",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ayutthaya United",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "BG Pathum United",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-10-24",
+      "venue": "A"
+     },
+     {
+      "opponent": "Ratchaburi",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-10-18",
+      "venue": "H"
+     },
+     {
+      "opponent": "Prachuap",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+      "date": "2026-10-11",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-04-25",
+     "home": "Chiangrai United",
+     "away": "Bangkok United",
+     "score": "2-0",
+     "competition": "Thai League 1",
+     "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html"
+    },
+    {
+     "date": "2025-12-07",
+     "home": "Bangkok United",
+     "away": "Chiangrai United",
+     "score": "1-1",
+     "competition": "Thai League 1",
+     "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html"
+    },
+    {
+     "date": "2025-03-08",
+     "home": "Bangkok United",
+     "away": "Chiangrai United",
+     "score": "3-2",
+     "competition": "Thai League 1",
+     "source_url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Bangkok-United-Chiangrai-United-2026-12-22-688012.html",
+     "title": "telefootball Bangkok-Chiangrai"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-21T23:14:41Z"
+  },
+  {
+   "kickoff": "2026-12-22T18:45:00Z",
+   "competition": "Liga Portugal (jornada 15)",
+   "country": "Portugal",
+   "home": "SC Braga",
+   "away": "Académico Viseu",
+   "homeOdds": 1.42,
+   "probs": {
+    "home": 0.57,
+    "draw": 0.24,
+    "away": 0.19
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Braga es 7.º con 21 puntos, empatado con Viseu. En casa ganó 4-2 al Egnatia (17 dic, Conference), 3-2 al Arouca y 4-0 al KuPS.",
+    "Pero recibe muchos goles: perdió 2-3 en Benfica (14 dic) y 0-1 en Brann.",
+    "Viseu es 8.º con 21 puntos y lleva 4 sin ganar: 1-1 con Arouca (11 dic), 1-3 en Famalicão y 1-2 con Alverca.",
+    "Bajas de Braga: Niakaté, Lagerbielke, Wind y Marqués. Viseu sin su capitán Luís Silva (suspendido).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Braga jugó el jueves y le faltan 2 centrales (Niakaté y Lagerbielke).",
+    "🔴 Braga ha recibido 2 o más goles en 3 de sus últimos 4 partidos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Egnatia",
+      "score": "4-2",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-12-17",
+      "venue": "H"
+     },
+     {
+      "opponent": "Benfica",
+      "score": "2-3",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-12-14",
+      "venue": "A"
+     },
+     {
+      "opponent": "Brann",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-12-10",
+      "venue": "A"
+     },
+     {
+      "opponent": "Arouca",
+      "score": "3-2",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "Casa Pia",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-11-30",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Arouca",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-12-11",
+      "venue": "H"
+     },
+     {
+      "opponent": "Famalicão",
+      "score": "1-3",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Alverca",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Nacional",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-11-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "Rio Ave",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+      "date": "2026-11-01",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Sikou Niakaté",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id",
+     "source_date": "2026-12-21"
+    },
+    {
+     "team": "home",
+     "player": "Gustaf Lagerbielke",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id",
+     "source_date": "2026-12-21"
+    },
+    {
+     "team": "home",
+     "player": "Jonas Wind",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id",
+     "source_date": "2026-12-21"
+    },
+    {
+     "team": "home",
+     "player": "Tomás Marqués",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id",
+     "source_date": "2026-12-21"
+    }
+   ],
+   "suspensions": [
+    {
+     "team": "away",
+     "player": "Luís Silva",
+     "status": "out",
+     "detail": "suspendido por 5 amarillas",
+     "source_url": "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html",
+     "source_date": "2026-12-21"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/SC-Braga-Viseu-2026-12-22-687773.html",
+     "title": "telefootball Braga-Viseu"
+    },
+    {
+     "url": "https://www.fotmob.com/matches/academico-viseu-vs-braga/1789id",
+     "title": "FotMob bajas"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html",
+     "title": "Sports Mole previa"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-21T23:14:41Z"
+  }
+ ]
+}
