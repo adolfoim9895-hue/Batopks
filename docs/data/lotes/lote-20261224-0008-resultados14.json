@@ -1,0 +1,611 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-24T00:08:28Z",
+ "results": [
+  {
+   "id": "2026-12-20-nec-nijmegen-ado-den-haag",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "18",
+     "team": "home",
+     "player": "Dušan Tadić"
+    },
+    {
+     "minute": "73",
+     "team": "home",
+     "player": "Jamiro Monteiro"
+    },
+    {
+     "minute": "76",
+     "team": "home",
+     "player": "Bryan Linssen"
+    }
+   ],
+   "source_url": "https://www.espn.com.sg/football/match/_/gameId/401875506",
+   "source_date": "2026-12-20",
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "redCards": [
+    {
+     "minute": "36",
+     "team": "away",
+     "player": "Juho Kilo"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-brighton-ipswich-town",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "36",
+     "team": "home",
+     "player": "Diego Gómez"
+    },
+    {
+     "minute": "59",
+     "team": "home",
+     "player": "Diego Gómez"
+    },
+    {
+     "minute": "68",
+     "team": "home",
+     "player": "Pascal Groß"
+    },
+    {
+     "minute": "82",
+     "team": "home",
+     "player": "Yankuba Minteh"
+    }
+   ],
+   "source_url": "https://www.sportsmole.co.uk/football/ipswich-town/news/sackable-offence-ipswich-break-shocking-15-year-premier-league-record_611572.html",
+   "source_date": "2026-12-20",
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "redCards": []
+  },
+  {
+   "id": "2026-12-20-dinamo-zagreb-hajduk-split",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "45+1",
+     "team": "home",
+     "player": "Dario Marešić",
+     "type": "og"
+    },
+    {
+     "minute": "54",
+     "team": "away",
+     "player": "Adam Huram"
+    },
+    {
+     "minute": "87",
+     "team": "home",
+     "player": "Arbër Hoxha"
+    }
+   ],
+   "source_url": "https://www.svijetkladjenja.com/vijesti/dinamo-hajduk-uzivo-golovi-rezultat-i-tijek-derbija-na-maksimiru/",
+   "source_date": "2026-12-20",
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "redCards": [
+    {
+     "minute": "13",
+     "team": "home",
+     "player": "Galešić"
+    },
+    {
+     "minute": "66",
+     "team": "away",
+     "player": "Dendoncker"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-sint-truiden-kv-kortrijk",
+   "score": {
+    "home": 5,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "21",
+     "team": "home",
+     "player": "Samed Bazdar"
+    },
+    {
+     "minute": "25",
+     "team": "home",
+     "player": "Ilias Sebaoui",
+     "type": "pen"
+    },
+    {
+     "minute": "52",
+     "team": "home",
+     "player": "Axel Drouhin",
+     "type": "og"
+    },
+    {
+     "minute": "58",
+     "team": "home",
+     "player": "Nathanaël Mbuku"
+    },
+    {
+     "minute": "70",
+     "team": "away",
+     "player": "Lenn De Smet"
+    },
+    {
+     "minute": "76",
+     "team": "home",
+     "player": "Arbnor Muja"
+    }
+   ],
+   "source_url": "https://www.espn.co.uk/football/match/_/gameId/401878909/kv-kortrijk-sint-truidense",
+   "source_date": "2026-12-20",
+   "ht": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-20-besiktas-caykur-rizespor",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "44",
+     "team": "home",
+     "player": "Václav Černý"
+    },
+    {
+     "minute": "50",
+     "team": "home",
+     "player": "Junior Olaitan"
+    },
+    {
+     "minute": "74",
+     "team": "home",
+     "player": "Dušan Vlahović"
+    }
+   ],
+   "source_url": "https://www.nefes.com.tr/besiktas-rizespora-gol-yagdirdi-172473",
+   "source_date": "2026-12-20",
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "redCards": []
+  },
+  {
+   "id": "2026-12-20-palermo-virtus-entella",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "15",
+     "team": "home",
+     "player": "Ranocchia"
+    },
+    {
+     "minute": "30",
+     "team": "home",
+     "player": "Johnsen"
+    },
+    {
+     "minute": "39",
+     "team": "home",
+     "player": "Pohjanpalo",
+     "type": "pen"
+    },
+    {
+     "minute": "74",
+     "team": "home",
+     "player": "Hernani"
+    },
+    {
+     "minute": "76",
+     "team": "home",
+     "player": "Pohjanpalo"
+    }
+   ],
+   "source_url": "https://www.tuttomercatoweb.com/serie-b/serie-b-palermo-valanga-entella-5-0-balzo-2305778",
+   "source_date": "2026-12-20",
+   "ht": {
+    "home": 3,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-20-arsenal-manchester-united",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "7",
+     "team": "home",
+     "player": "Christos Tzolis"
+    },
+    {
+     "minute": "32",
+     "team": "home",
+     "player": "Piero Hincapié"
+    },
+    {
+     "minute": "45+4",
+     "team": "away",
+     "player": "Bruno Fernandes",
+     "type": "pen"
+    },
+    {
+     "minute": "49",
+     "team": "home",
+     "player": "Kai Havertz"
+    },
+    {
+     "minute": "52",
+     "team": "away",
+     "player": "Bruno Fernandes"
+    }
+   ],
+   "source_url": "https://www.livescore.com/en/news/football/premier-league/havertz-strikes-as-arsenal-edge-united-3-2-despite-bruno-fernandes-double-stretty-news/",
+   "source_date": "2026-12-20",
+   "ht": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "id": "2026-12-20-castellon-granada",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "59",
+     "team": "home",
+     "player": "Israel Suero",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://www.granadacf.es/partidos/temporada-2026-2027-laliga-hypermotion-19-cd-castellon-vs-granada-cf-3502",
+   "source_date": "2026-12-20",
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "redCards": []
+  },
+  {
+   "id": "2026-12-21-trabzonspor-kocaelispor",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "90+5",
+     "team": "away",
+     "player": "Tobias Gulliksen"
+    }
+   ],
+   "source_url": "https://www.yorumla.net/spor/futbol/kocaelispor-papara-park-ta-trabzonspor-u-uzatma-goluyle-1-0-yendi/144779",
+   "source_date": "2026-12-21",
+   "ht": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-21-universitatea-craiova-otelul-galati",
+   "score": {
+    "home": 6,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "45+1",
+     "team": "home",
+     "player": "David Matei"
+    },
+    {
+     "minute": "58",
+     "team": "home",
+     "player": "Baiaram"
+    },
+    {
+     "minute": "59",
+     "team": "home",
+     "player": "David Matei"
+    },
+    {
+     "minute": "65",
+     "team": "home",
+     "player": "Elisor"
+    },
+    {
+     "minute": "83",
+     "team": "home",
+     "player": "Nsimba"
+    },
+    {
+     "minute": "89",
+     "team": "home",
+     "player": "Etim"
+    }
+   ],
+   "source_url": "https://craiova.ro/stiri/universitatea-craiova-a-invins-otelul-galati-cu-6-0-in-ultimul-meci-din-2026",
+   "source_date": "2026-12-21",
+   "ht": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-22-malut-united-pss-sleman",
+   "score": {
+    "home": 3,
+    "away": 3
+   },
+   "goals": [
+    {
+     "minute": "1",
+     "team": "away",
+     "player": "Frédéric Injai"
+    },
+    {
+     "minute": "31",
+     "team": "home",
+     "player": "Ciro Alves"
+    },
+    {
+     "minute": "79",
+     "team": "home",
+     "player": "Gustavo"
+    },
+    {
+     "minute": "85",
+     "team": "away",
+     "player": "Arda Alfareza"
+    },
+    {
+     "minute": "88",
+     "team": "home",
+     "player": "David da Silva"
+    },
+    {
+     "minute": "90+1",
+     "team": "away",
+     "player": "Gustavo Tocantins"
+    }
+   ],
+   "source_url": "https://www.livescore.com/en/football/indonesia/super-league/malut-united-vs-pss-sleman/1866262/",
+   "source_date": "2026-12-22",
+   "ht": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "id": "2026-12-22-bangkok-united-chiangrai-united",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "89",
+     "team": "away",
+     "player": "Wanderson Papaterra"
+    }
+   ],
+   "source_url": "https://www.chiangraitimes.com/sports/chiangrai-united-vs-bangkok-united-1-0/",
+   "source_date": "2026-12-23",
+   "ht": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-22-sc-braga-academico-viseu",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "44",
+     "team": "home",
+     "player": "Gabriel Silva"
+    },
+    {
+     "minute": "69",
+     "team": "away",
+     "player": "Nils Mortimer"
+    },
+    {
+     "minute": "76",
+     "team": "home",
+     "player": "Pau Victor",
+     "type": "pen"
+    },
+    {
+     "minute": "90",
+     "team": "away",
+     "player": "André Clóvis"
+    },
+    {
+     "minute": "90+4",
+     "team": "home",
+     "player": "Ricardo Horta",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://scores24.live/en/soccer/m-20-12-2026-braga-academico-viseu",
+   "source_date": "2026-12-22",
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "redCards": []
+  },
+  {
+   "id": "2026-12-23-persib-bandung-bhayangkara-fc",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [],
+   "source_url": "https://bola.kompas.com/read/2026/12/23/20582598/hasil-persib-vs-bhayangkara-0-0-maung-bandung-tertahan-di-peringkat-4",
+   "source_date": "2026-12-23",
+   "ht": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-23-al-hussein-irbid-shabab-al-ordon",
+   "score": {
+    "home": 1,
+    "away": 4
+   },
+   "goals": [
+    {
+     "minute": "35",
+     "team": "home",
+     "player": "Ali Al-Hajabi"
+    },
+    {
+     "minute": "51",
+     "team": "away",
+     "player": "Khaldoun Sabra"
+    },
+    {
+     "minute": "63",
+     "team": "away",
+     "player": "Mohammad Abu Ghosh",
+     "type": "pen"
+    },
+    {
+     "minute": "80",
+     "team": "away",
+     "player": "Ayham Hisham"
+    },
+    {
+     "minute": "90+4",
+     "team": "away",
+     "player": "Mohammad Abu Ghosh"
+    }
+   ],
+   "source_url": "https://petra.gov.jo/ar/news/%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86-%D8%A8%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86",
+   "source_date": "2026-12-23",
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "redCards": [
+    {
+     "minute": "57",
+     "team": "home",
+     "player": "Brayan Riascos"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-rs-berkane-widad-temara",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "31",
+     "team": "away",
+     "player": "Fahd El Kaaba"
+    },
+    {
+     "minute": "45+9",
+     "team": "home",
+     "player": "Oussama El Milioui",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://sport.le360.ma/football/botola/botola-pro-inwi-la-rs-berkane-tenue-en-echec-a-domicile-par-le-wydad-de-temara_JGD5CTFYCFEX7EOJ4L4XKY5BTE/",
+   "source_date": "2026-12-23",
+   "ht": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "id": "2026-12-23-mas-fes-moghreb-tetouan",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "8",
+     "team": "home",
+     "player": "Anas Tahiri"
+    }
+   ],
+   "source_url": "https://fesnews.media/324290/maghreb-fes-tetouan-tahiri-1-0/",
+   "source_date": "2026-12-23",
+   "ht": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "id": "2026-12-23-far-rabat-amal-tiznit",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "31",
+     "team": "home",
+     "player": "Khalid Aït Ouarkhane",
+     "type": "pen"
+    },
+    {
+     "minute": "69",
+     "team": "home",
+     "player": "N. Marmouk"
+    }
+   ],
+   "source_url": "https://www.flashscore.ca/game/soccer/amal-tiznit-Q1Nl5eWC/far-rabat-CMn7Clai/",
+   "source_date": "2026-12-23",
+   "ht": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ ]
+}
