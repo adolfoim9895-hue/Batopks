@@ -1,0 +1,65 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-24T00:12:12Z",
+ "results": [
+  {
+   "id": "2026-12-23-al-hilal-omdurman-gicumbi-fc",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "32",
+     "team": "home",
+     "player": "Adetunji S."
+    },
+    {
+     "minute": "55",
+     "team": "home",
+     "player": "Adetunji S."
+    }
+   ],
+   "redCards": [],
+   "source": "captura",
+   "source_date": "2026-12-23"
+  },
+  {
+   "id": "2026-12-23-al-jabalain-al-adalah",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "82",
+     "team": "home",
+     "player": "Khalifah M."
+    },
+    {
+     "minute": "90+6",
+     "team": "away",
+     "player": "Al Khalifa A."
+    }
+   ],
+   "redCards": [
+    {
+     "minute": "28",
+     "team": "away",
+     "player": "Al Muwallad A.",
+     "type": "directa"
+    }
+   ],
+   "source": "captura",
+   "source_date": "2026-12-23"
+  }
+ ]
+}
