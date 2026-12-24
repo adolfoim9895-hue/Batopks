@@ -1,0 +1,333 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-24T00:02:35Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-24T12:50:00Z",
+   "competition": "UAE Pro League (jornada 12)",
+   "country": "Emiratos Árabes",
+   "home": "Al Nasr Dubai",
+   "away": "Khor Fakkan",
+   "homeOdds": 1.49,
+   "probs": {
+    "home": 0.52,
+    "draw": 0.25,
+    "away": 0.23
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    },
+    {
+     "score": "2-0",
+     "p": 0.08
+    },
+    {
+     "score": "3-1",
+     "p": 0.06
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Al Nasr es 8.º con 11 puntos y viene de 3 derrotas seguidas en liga: 1-2 en Bani Yas, 0-1 con Shabab Al Ahli y 0-1 en Al Dhafra (13 dic).",
+    "En casa ha sacado 10 de sus 11 puntos.",
+    "Khor Fakkan es 10.º con 9 puntos. Marca mucho, pero también recibe: perdió 4-5 con Ajman (13 dic) y empató 2-2 en Sharjah y 1-1 con Al-Jazira.",
+    "Historial: Al Nasr ganó 9, Khor Fakkan 2 y hubo 4 empates; los últimos 3 cruces terminaron en empate.",
+    "Khor Fakkan no tendrá a Abdulrahman Yousef (lesionado).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Al Nasr lleva 3 derrotas seguidas en liga y la directiva está reestructurando el club.",
+    "🔴 Los últimos 3 cruces terminaron empatados.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Al Dhafra",
+      "score": "0-1",
+      "source_url": "https://www.voiceofemirates.com/en/sport/2026/12/21/al-nasr-defeats-uae-pro-league/",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Shabab Al Ahli",
+      "score": "0-1",
+      "source_url": "https://www.voiceofemirates.com/en/sport/2026/12/21/al-nasr-defeats-uae-pro-league/",
+      "date": "2026-12-04",
+      "venue": "H"
+     },
+     {
+      "opponent": "Bani Yas",
+      "score": "1-2",
+      "source_url": "https://www.voiceofemirates.com/en/sport/2026/12/21/al-nasr-defeats-uae-pro-league/",
+      "date": "2026-11-21",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Ajman",
+      "score": "4-5",
+      "source_url": "https://sportiko.ai/sl/matches/155632-khorfakkan-vs-ajman",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Sharjah",
+      "score": "2-2",
+      "source_url": "https://sportiko.ai/sl/matches/155632-khorfakkan-vs-ajman",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Al-Jazira",
+      "score": "1-1",
+      "source_url": "https://sportiko.ai/sl/matches/155632-khorfakkan-vs-ajman",
+      "date": "2026-11-21",
+      "venue": "H"
+     },
+     {
+      "opponent": "Al Wahda",
+      "score": "1-3",
+      "source_url": "https://sportiko.ai/sl/matches/155632-khorfakkan-vs-ajman",
+      "date": "2026-11-15",
+      "venue": "A"
+     },
+     {
+      "opponent": "Hatta",
+      "score": "2-1",
+      "source_url": "https://sportiko.ai/sl/matches/155632-khorfakkan-vs-ajman",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-02-22",
+     "home": "Al Nasr Dubai",
+     "away": "Khor Fakkan",
+     "score": "2-2",
+     "competition": "UAE Pro League",
+     "source_url": "https://www.ysscores.com/en/match/6366077/Al-Nasr-SC-(UAE)-vs-Khor-Fakkan-SSC"
+    },
+    {
+     "date": "2026-01-17",
+     "home": "Khor Fakkan",
+     "away": "Al Nasr Dubai",
+     "score": "0-0",
+     "competition": "UAE Pro League",
+     "source_url": "https://www.ysscores.com/en/match/6366077/Al-Nasr-SC-(UAE)-vs-Khor-Fakkan-SSC"
+    },
+    {
+     "date": "2025-05-03",
+     "home": "Khor Fakkan",
+     "away": "Al Nasr Dubai",
+     "score": "3-3",
+     "competition": "UAE Pro League",
+     "source_url": "https://www.ysscores.com/en/match/6366077/Al-Nasr-SC-(UAE)-vs-Khor-Fakkan-SSC"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Abdulrahman Yousef",
+     "status": "out",
+     "detail": "lesión",
+     "source_url": "https://www.fotmob.com/en-GB/matches/al-nasr-sc-vs-khorfakkan/ellw5qz",
+     "source_date": "2026-12-23"
+    }
+   ],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.voiceofemirates.com/en/sport/2026/12/21/al-nasr-defeats-uae-pro-league/",
+     "title": "Voice of Emirates Al Nasr"
+    },
+    {
+     "url": "https://sportiko.ai/sl/matches/155632-khorfakkan-vs-ajman",
+     "title": "Sportiko Khor Fakkan"
+    },
+    {
+     "url": "https://www.ysscores.com/en/match/6366077/Al-Nasr-SC-(UAE)-vs-Khor-Fakkan-SSC",
+     "title": "YSScores H2H"
+    },
+    {
+     "url": "https://www.fotmob.com/en-GB/matches/al-nasr-sc-vs-khorfakkan/ellw5qz",
+     "title": "FotMob bajas"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-24T00:02:35Z"
+  },
+  {
+   "kickoff": "2026-12-24T11:30:00Z",
+   "competition": "Persian Gulf Pro League (jornada 17)",
+   "country": "Irán",
+   "home": "Fajr Sepasi",
+   "away": "Shams Azar Qazvin",
+   "homeOdds": 1.47,
+   "probs": {
+    "home": 0.5,
+    "draw": 0.32,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    },
+    {
+     "score": "2-1",
+     "p": 0.08
+    },
+    {
+     "score": "0-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.13
+    }
+   ],
+   "reasoning": [
+    "Fajr Sepasi es 8.º con 22 puntos y casi no pierde, pero empata mucho: 5 empates seguidos (0-0 en Esteghlal el 18 dic, 0-0 con Tractor, 2-2 con Esteghlal Khuzestan).",
+    "Su última victoria fue 2-1 en Persepolis (6 nov).",
+    "Shams Azar es 16.º con 15 puntos y solo 10 goles a favor. Empató 1-1 con Mes Shahr-e Babak (17 dic), perdió 0-2 en Esteghlal y 0-1 con Kheybar; ganó 2-1 en Malavan.",
+    "Fajr ganó los 2 últimos cruces, los dos 1-0.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Fajr lleva 5 empates seguidos; el empate es muy probable.",
+    "🔴 Liga de pocos goles; las fuentes no coinciden en la hora (11:30 a 13:30 UTC). Usé la de tu captura.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Esteghlal",
+      "score": "0-0",
+      "source_url": "https://www.soccervital.com/esteghlal-fc-vs-fajr-sepasi-soccer-prediction-jggaa2a72.html",
+      "date": "2026-12-18",
+      "venue": "A"
+     },
+     {
+      "opponent": "Tractor",
+      "score": "0-0",
+      "source_url": "https://www.soccervital.com/esteghlal-fc-vs-fajr-sepasi-soccer-prediction-jggaa2a72.html",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "Esteghlal Khuzestan",
+      "score": "2-2",
+      "source_url": "https://www.soccervital.com/esteghlal-fc-vs-fajr-sepasi-soccer-prediction-jggaa2a72.html",
+      "date": "2026-12-06",
+      "venue": "H"
+     },
+     {
+      "opponent": "Gol Gohar",
+      "score": "1-1",
+      "source_url": "https://www.soccervital.com/esteghlal-fc-vs-fajr-sepasi-soccer-prediction-jggaa2a72.html",
+      "date": "2026-11-30",
+      "venue": "A"
+     },
+     {
+      "opponent": "Chadormalu",
+      "score": "1-1",
+      "source_url": "https://www.soccervital.com/esteghlal-fc-vs-fajr-sepasi-soccer-prediction-jggaa2a72.html",
+      "date": "2026-11-20",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Mes Shahr-e Babak",
+      "score": "1-1",
+      "source_url": "https://www.soccervital.com/livescores/shams-azar-qazvin-vs-mes-shahr-e-babak-mG-H6496He",
+      "date": "2026-12-17",
+      "venue": "H"
+     },
+     {
+      "opponent": "Esteghlal",
+      "score": "0-2",
+      "source_url": "https://www.soccervital.com/shams-azar-qazvin-vs-mes-shahr-e-babak-soccer-prediction-jggaa2a58.html",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Malavan",
+      "score": "2-1",
+      "source_url": "https://www.soccervital.com/shams-azar-qazvin-vs-mes-shahr-e-babak-soccer-prediction-jggaa2a58.html",
+      "date": "2026-12-05",
+      "venue": "A"
+     },
+     {
+      "opponent": "Kheybar",
+      "score": "0-1",
+      "source_url": "https://www.soccervital.com/shams-azar-qazvin-vs-mes-shahr-e-babak-soccer-prediction-jggaa2a58.html",
+      "date": "2026-11-27",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-02-20",
+     "home": "Fajr Sepasi",
+     "away": "Shams Azar Qazvin",
+     "score": "1-0",
+     "competition": "Persian Gulf Pro League",
+     "source_url": "https://www.fotmob.com/fr/teams/101623/overview/android-app:/players"
+    },
+    {
+     "date": "2025-10-18",
+     "home": "Shams Azar Qazvin",
+     "away": "Fajr Sepasi",
+     "score": "0-1",
+     "competition": "Persian Gulf Pro League",
+     "source_url": "https://www.flashscore.co.za/match/soccer/fajr-sepasi-veJmN7sf/shams-azar-qazvin-2sxLj7ro/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.soccervital.com/esteghlal-fc-vs-fajr-sepasi-soccer-prediction-jggaa2a72.html",
+     "title": "SoccerVital Fajr"
+    },
+    {
+     "url": "https://www.soccervital.com/shams-azar-qazvin-vs-mes-shahr-e-babak-soccer-prediction-jggaa2a58.html",
+     "title": "SoccerVital Shams Azar"
+    },
+    {
+     "url": "https://www.soccervital.com/livescores/shams-azar-qazvin-vs-mes-shahr-e-babak-mG-H6496He",
+     "title": "SoccerVital Shams-Mes"
+    },
+    {
+     "url": "https://www.fotmob.com/fr/teams/101623/overview/android-app:/players",
+     "title": "FotMob Fajr"
+    },
+    {
+     "url": "https://www.flashscore.co.za/match/soccer/fajr-sepasi-veJmN7sf/shams-azar-qazvin-2sxLj7ro/",
+     "title": "Flashscore H2H"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-24T00:02:35Z"
+  }
+ ]
+}
