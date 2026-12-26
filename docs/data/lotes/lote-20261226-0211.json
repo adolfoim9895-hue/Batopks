@@ -1,0 +1,668 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-26T02:09:06Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-26T12:30:00Z",
+   "competition": "Jupiler Pro League (jornada 16)",
+   "country": "Bélgica",
+   "home": "Club Brugge",
+   "away": "Sporting Charleroi",
+   "homeOdds": 1.35,
+   "probs": {
+    "home": 0.56,
+    "draw": 0.24,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Brujas es 2.º con 34 puntos (35-14), pero solo ganó 1 de sus últimos 6 partidos: 2-2 en Union (20 dic) y 2-1 al Westerlo.",
+    "En casa perdió 1-2 con Beveren y 0-3 con Liverpool, y fuera cayó 1-3 en Standard y 1-2 en Nápoles.",
+    "Charleroi es 4.º con 29 puntos y viene de 2 derrotas: 2-3 con Genk (19 dic) y 0-3 en Anderlecht.",
+    "Brujas ganó 4 de los últimos 6 cruces, aunque Charleroi le ganó 2-0 en enero de 2026.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Brujas solo ganó 1 de sus últimos 6 partidos y perdió 2 de los últimos 3 en casa.",
+    "🔴 Charleroi marca mucho (30 goles en 15).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Union SG",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-12-20",
+      "venue": "A"
+     },
+     {
+      "opponent": "Westerlo",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-12-13",
+      "venue": "H"
+     },
+     {
+      "opponent": "Napoli",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-12-08",
+      "venue": "A"
+     },
+     {
+      "opponent": "SK Beveren",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-12-04",
+      "venue": "H"
+     },
+     {
+      "opponent": "Standard Lieja",
+      "score": "1-3",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-11-29",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Genk",
+      "score": "2-3",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-12-19",
+      "venue": "H"
+     },
+     {
+      "opponent": "Anderlecht",
+      "score": "0-3",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-12-13",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sint-Truiden",
+      "score": "2-1",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-12-05",
+      "venue": "H"
+     },
+     {
+      "opponent": "SK Beveren",
+      "score": "0-0",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     },
+     {
+      "opponent": "Westerlo",
+      "score": "5-1",
+      "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+      "date": "2026-11-07",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-03-01",
+     "home": "Sporting Charleroi",
+     "away": "Club Brugge",
+     "score": "1-2",
+     "competition": "Pro League",
+     "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html"
+    },
+    {
+     "date": "2026-01-13",
+     "home": "Sporting Charleroi",
+     "away": "Club Brugge",
+     "score": "2-0",
+     "competition": "Pro League",
+     "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html"
+    },
+    {
+     "date": "2025-11-22",
+     "home": "Club Brugge",
+     "away": "Sporting Charleroi",
+     "score": "2-0",
+     "competition": "Pro League",
+     "source_url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Club-Brugge-Sporting-Charleroi-2026-12-26-688281.html",
+     "title": "telefootball Brujas-Charleroi"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-26T02:09:06Z"
+  },
+  {
+   "kickoff": "2026-12-26T15:00:00Z",
+   "competition": "League One (jornada 21)",
+   "country": "Inglaterra",
+   "home": "Luton Town",
+   "away": "Bromley",
+   "homeOdds": 1.25,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Luton es 5.º con 32 puntos y es de los que más goles meten (35 en 19 partidos).",
+    "Empató 1-1 en Sheffield Wednesday (19 dic). Antes perdió 1-3 en casa con Wigan y ganó 2-0 en Blackpool.",
+    "Bromley es 22.º con 15 puntos y tiene la peor defensa de la liga (41 goles en contra). Perdió 0-1 con Bradford y empató 1-1 en Doncaster.",
+    "Luton no tiene a Keeley, Mengi, Naismith, Baptiste, Sandal ni Kodua.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Luton tiene 6 bajas y perdió 1-3 en casa en su último partido como local.",
+    "🔴 Bromley empata seguido: 3 empates en sus últimos 6.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Sheffield Wednesday",
+      "score": "1-1",
+      "source_url": "https://fanbanter.co.uk/luton-vs-bromley-match-preview-live-updates/",
+      "date": "2026-12-19",
+      "venue": "A"
+     },
+     {
+      "opponent": "Wigan",
+      "score": "1-3",
+      "source_url": "https://sporticos.com/es/match/luton-vs-bromley",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "AFC Fylde",
+      "score": "4-2",
+      "source_url": "https://sporticos.com/es/match/luton-vs-bromley",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Blackpool",
+      "score": "2-0",
+      "source_url": "https://sporticos.com/es/match/luton-vs-bromley",
+      "date": "2026-12-01",
+      "venue": "A"
+     },
+     {
+      "opponent": "Oxford United",
+      "score": "2-2",
+      "source_url": "https://sporticos.com/es/match/luton-vs-bromley",
+      "date": "2026-11-28",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Bradford City",
+      "score": "0-1",
+      "source_url": "https://fanbanter.co.uk/luton-vs-bromley-match-preview-live-updates/",
+      "date": "2026-12-19",
+      "venue": "H"
+     },
+     {
+      "opponent": "Doncaster",
+      "score": "1-1",
+      "source_url": "https://sporticos.com/es/match/luton-vs-bromley",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Plymouth",
+      "score": "2-2",
+      "source_url": "https://sporticos.com/es/match/luton-vs-bromley",
+      "date": "2026-12-01",
+      "venue": "A"
+     }
+    ]
+   },
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Josh Keeley",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.sportsmole.co.uk/football/luton-town/preview/luton-vs-bromley-prediction-team-news-lineups_611752.html",
+     "source_date": "2026-12-24"
+    },
+    {
+     "team": "home",
+     "player": "Teden Mengi",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.sportsmole.co.uk/football/luton-town/preview/luton-vs-bromley-prediction-team-news-lineups_611752.html",
+     "source_date": "2026-12-24"
+    },
+    {
+     "team": "home",
+     "player": "Kal Naismith",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.sportsmole.co.uk/football/luton-town/preview/luton-vs-bromley-prediction-team-news-lineups_611752.html",
+     "source_date": "2026-12-24"
+    },
+    {
+     "team": "home",
+     "player": "Shandon Baptiste",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.sportsmole.co.uk/football/luton-town/preview/luton-vs-bromley-prediction-team-news-lineups_611752.html",
+     "source_date": "2026-12-24"
+    },
+    {
+     "team": "home",
+     "player": "Sverre Sandal",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.sportsmole.co.uk/football/luton-town/preview/luton-vs-bromley-prediction-team-news-lineups_611752.html",
+     "source_date": "2026-12-24"
+    },
+    {
+     "team": "home",
+     "player": "Gideon Kodua",
+     "status": "out",
+     "detail": "baja",
+     "source_url": "https://www.sportsmole.co.uk/football/luton-town/preview/luton-vs-bromley-prediction-team-news-lineups_611752.html",
+     "source_date": "2026-12-24"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://sporticos.com/es/match/luton-vs-bromley",
+     "title": "Sporticos Luton-Bromley"
+    },
+    {
+     "url": "https://fanbanter.co.uk/luton-vs-bromley-match-preview-live-updates/",
+     "title": "FanBanter previa"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/luton-town/preview/luton-vs-bromley-prediction-team-news-lineups_611752.html",
+     "title": "Sports Mole previa"
+    }
+   ],
+   "suspensions": [],
+   "h2h": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-26T02:09:06Z"
+  },
+  {
+   "kickoff": "2026-12-26T15:00:00Z",
+   "competition": "League One (jornada 21)",
+   "country": "Inglaterra",
+   "home": "Leicester City",
+   "away": "AFC Wimbledon",
+   "homeOdds": 1.3,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.23,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Leicester es 8.º con 29 puntos y es irregular: perdió 1-2 en Reading (19 dic), ganó 2-0 al Sheffield Wednesday y perdió 0-3 en Cambridge.",
+    "En casa le ganó 1-0 al Mansfield y 2-0 al Wednesday.",
+    "Wimbledon es 20.º con 20 puntos (15-29) y perdió sus 2 últimos: 0-1 con Oxford y 1-2 en Bradford.",
+    "A Wimbledon le faltan sus goleadores Matty Stevens y Marcus Browne hasta enero.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Leicester solo ha ganado 2 partidos de liga seguidos una vez en toda la temporada.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Reading",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+      "date": "2026-12-19",
+      "venue": "A"
+     },
+     {
+      "opponent": "Sheffield Wednesday",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+      "date": "2026-12-11",
+      "venue": "H"
+     },
+     {
+      "opponent": "Dover Athletic",
+      "score": "5-0",
+      "source_url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Cambridge United",
+      "score": "0-3",
+      "source_url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Mansfield",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+      "date": "2026-11-28",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Oxford United",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+      "date": "2026-12-19",
+      "venue": "H"
+     },
+     {
+      "opponent": "Bradford City",
+      "score": "1-2",
+      "source_url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Notts County",
+      "score": "1-1",
+      "source_url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+      "date": "2026-12-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Barnsley",
+      "score": "2-0",
+      "source_url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   "injuries": [
+    {
+     "team": "away",
+     "player": "Matty Stevens",
+     "status": "out",
+     "detail": "lesionado hasta enero",
+     "source_url": "https://www.sportsmole.co.uk/football/leicester-city/preview/leicester-vs-afc-wimbledon-prediction-team-news-lineups_611747.html",
+     "source_date": "2026-12-24"
+    },
+    {
+     "team": "away",
+     "player": "Marcus Browne",
+     "status": "out",
+     "detail": "lesionado hasta enero",
+     "source_url": "https://www.sportsmole.co.uk/football/leicester-city/preview/leicester-vs-afc-wimbledon-prediction-team-news-lineups_611747.html",
+     "source_date": "2026-12-24"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/SG/Leicester-AFC-Wimbledon-2026-12-26-688314.html",
+     "title": "telefootball Leicester-Wimbledon"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/leicester-city/preview/leicester-vs-afc-wimbledon-prediction-team-news-lineups_611747.html",
+     "title": "Sports Mole previa"
+    }
+   ],
+   "suspensions": [],
+   "h2h": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-26T02:09:06Z"
+  },
+  {
+   "kickoff": "2026-12-26T15:00:00Z",
+   "competition": "League One (jornada 21)",
+   "country": "Inglaterra",
+   "home": "Huddersfield Town",
+   "away": "Blackpool",
+   "homeOdds": 1.33,
+   "probs": {
+    "home": 0.63,
+    "draw": 0.21,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Huddersfield es líder con 41 puntos (37-18) y ganó sus últimos 5: 4-3 en Barnsley (19 dic), 3-1 al Bolton, 1-0 al Orient y 3-0 al Newcastle sub-21.",
+    "Blackpool es 23.º con 14 puntos y perdió 3 de sus últimos 4 de liga: 0-1 con Burton (19 dic), 1-3 en Oxford y 0-2 con Luton.",
+    "Blackpool tiene solo 13 jugadores disponibles y no podrá usar a Dion Charles (cedido por Huddersfield).",
+    "A Huddersfield le falta el defensa Radinio Balker (lesión, 12 semanas).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Huddersfield no le gana a Blackpool en los últimos 6 cruces (3 derrotas y 3 empates).",
+    "🔴 Huddersfield recibió 3 goles en Barnsley, el último de la tabla.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Barnsley",
+      "score": "4-3",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-19",
+      "venue": "A"
+     },
+     {
+      "opponent": "Bolton",
+      "score": "3-1",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-15",
+      "venue": "H"
+     },
+     {
+      "opponent": "Leyton Orient",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-12",
+      "venue": "H"
+     },
+     {
+      "opponent": "Newcastle sub-21",
+      "score": "3-0",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-09",
+      "venue": "H"
+     },
+     {
+      "opponent": "Stevenage",
+      "score": "1-0",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-02",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Notts County (Copa)",
+      "score": "2-2",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-23",
+      "venue": "A"
+     },
+     {
+      "opponent": "Burton Albion",
+      "score": "0-1",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-19",
+      "venue": "H"
+     },
+     {
+      "opponent": "Oxford United",
+      "score": "1-3",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-12",
+      "venue": "A"
+     },
+     {
+      "opponent": "Salisbury",
+      "score": "3-0",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-06",
+      "venue": "A"
+     },
+     {
+      "opponent": "Luton Town",
+      "score": "0-2",
+      "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+      "date": "2026-12-02",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-02-07",
+     "home": "Huddersfield Town",
+     "away": "Blackpool",
+     "score": "2-2",
+     "competition": "League One",
+     "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html"
+    },
+    {
+     "date": "2025-08-16",
+     "home": "Blackpool",
+     "away": "Huddersfield Town",
+     "score": "3-2",
+     "competition": "League One",
+     "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html"
+    },
+    {
+     "date": "2025-01-18",
+     "home": "Blackpool",
+     "away": "Huddersfield Town",
+     "score": "2-2",
+     "competition": "League One",
+     "source_url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "home",
+     "player": "Radinio Balker",
+     "status": "out",
+     "detail": "lesión en el isquiotibial",
+     "source_url": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html",
+     "source_date": "2026-12-24"
+    },
+    {
+     "team": "away",
+     "player": "Dion Charles",
+     "status": "out",
+     "detail": "no puede jugar contra el club que lo cedió",
+     "source_url": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html",
+     "source_date": "2026-12-24"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/SG/Huddersfield-Blackpool-2026-12-26-688311.html",
+     "title": "telefootball Huddersfield-Blackpool"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html",
+     "title": "Sports Mole previa"
+    }
+   ],
+   "suspensions": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-26T02:09:06Z"
+  }
+ ]
+}
