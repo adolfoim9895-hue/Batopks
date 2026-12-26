@@ -1,0 +1,214 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-26T23:20:40Z",
+ "results": [
+  {
+   "id": "2026-12-24-fajr-sepasi-shams-azar-qazvin",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "15",
+     "team": "away",
+     "player": "Reza Mohammadi"
+    },
+    {
+     "minute": "23",
+     "team": "home",
+     "player": "Hossein Shahabi"
+    }
+   ],
+   "source_url": "https://www.flashscore.com/match/football/fajr-sepasi-veJmN7sf/shams-azar-qazvin-2sxLj7ro/",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "2026-12-24-al-nasr-dubai-khor-fakkan",
+   "score": {
+    "home": 3,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "9",
+     "team": "home",
+     "player": "David Petrović"
+    },
+    {
+     "minute": "33",
+     "team": "away",
+     "player": "Tarik Tissoudali"
+    },
+    {
+     "minute": "50",
+     "team": "home",
+     "player": "Ajdin Hrustić"
+    },
+    {
+     "minute": "74",
+     "team": "home",
+     "player": "Ramón Mierez",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://sharjah24.ae/ar/Articles/2026/12/24/a7",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "2026-12-26-club-brugge-sporting-charleroi",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "41",
+     "team": "home",
+     "player": "Nicolò Tresoldi",
+     "type": "pen"
+    },
+    {
+     "minute": "51",
+     "team": "home",
+     "player": "Joaquin Seys"
+    },
+    {
+     "minute": "66",
+     "team": "away",
+     "player": "Aurélien Scheidler"
+    },
+    {
+     "minute": "86",
+     "team": "away",
+     "player": "Freddy Mbemba"
+    }
+   ],
+   "source_url": "https://www.clubbrugge.be/nl/news/club-blijft-steken-op-2-2-gelijkspel-tegen-charleroi",
+   "source_date": "2026-12-26",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-26-luton-town-bromley",
+   "score": {
+    "home": 5,
+    "away": 0
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "4",
+     "team": "home",
+     "player": "Nahki Wells"
+    },
+    {
+     "minute": "26",
+     "team": "home",
+     "player": "Kamil Conteh",
+     "type": "og"
+    },
+    {
+     "minute": "49",
+     "team": "home",
+     "player": "Callum Marshall"
+    },
+    {
+     "minute": "54",
+     "team": "home",
+     "player": "Nahki Wells"
+    },
+    {
+     "minute": "66",
+     "team": "home",
+     "player": "Shayden Morris",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://www.football.com/ng/news/187784",
+   "source_date": "2026-12-26",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-26-leicester-city-afc-wimbledon",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "58",
+     "team": "away",
+     "player": "Myles Hippolyte",
+     "type": "pen"
+    },
+    {
+     "minute": "64",
+     "team": "home",
+     "player": "Conor Chaplin"
+    },
+    {
+     "minute": "67",
+     "team": "home",
+     "player": "Emil Riis"
+    },
+    {
+     "minute": "78",
+     "team": "home",
+     "player": "Sammy Braybrooke"
+    },
+    {
+     "minute": "88",
+     "team": "home",
+     "player": "Louis Page"
+    }
+   ],
+   "source_url": "https://mysportstab.com/football/efl-league-one/leicester-city-f-c/leicester-v-afc-wimbledon-match-report-2026-12-26/",
+   "source_date": "2026-12-26",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-26-huddersfield-town-blackpool",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "19",
+     "team": "away",
+     "player": "Jerry Yates"
+    },
+    {
+     "minute": "73",
+     "team": "home",
+     "player": "Derensili Sanches Fernandes"
+    }
+   ],
+   "source_url": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html",
+   "source_date": "2026-12-26"
+  }
+ ]
+}
