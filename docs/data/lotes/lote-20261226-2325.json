@@ -1,0 +1,157 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-26T23:23:40Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-27T15:00:00Z",
+   "competition": "Jupiler Pro League (jornada 16)",
+   "country": "Bélgica",
+   "home": "KRC Genk",
+   "away": "Lommel SK",
+   "homeOdds": 1.4,
+   "probs": {
+    "home": 0.55,
+    "draw": 0.25,
+    "away": 0.2
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    }
+   ],
+   "reasoning": [
+    "Genk es 6.º con 22 puntos (27-22). Ganó 3-2 en Charleroi (19 dic) y 4-0 en Beerschot, pero perdió 0-2 en casa con OH Leuven (11 dic).",
+    "En casa también goleó 3-0 al La Louvière.",
+    "Lommel es 10.º con 18 puntos (20-20) y no gana desde el 1 de noviembre: 3-3 con La Louvière (19 dic), 1-1 en Kortrijk, 0-1 con Zulte y 1-2 con Standard.",
+    "Historial antiguo a favor de Genk: 4-0 (2018) y 0-0 (2021).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Genk es irregular: alterna victorias y derrotas, y perdió su último partido en casa.",
+    "🔴 Lommel empata mucho: 3 empates en sus últimos 5.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Sporting Charleroi",
+      "score": "3-2",
+      "date": "2026-12-19",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     },
+     {
+      "opponent": "OH Leuven",
+      "score": "0-2",
+      "date": "2026-12-11",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     },
+     {
+      "opponent": "Beerschot",
+      "score": "4-0",
+      "date": "2026-12-05",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     },
+     {
+      "opponent": "Sint-Truiden",
+      "score": "3-3",
+      "date": "2026-11-29",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     },
+     {
+      "opponent": "La Louvière",
+      "score": "3-0",
+      "date": "2026-11-21",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "La Louvière",
+      "score": "3-3",
+      "date": "2026-12-19",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     },
+     {
+      "opponent": "Kortrijk",
+      "score": "1-1",
+      "date": "2026-12-12",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     },
+     {
+      "opponent": "Zulte Waregem",
+      "score": "0-1",
+      "date": "2026-11-28",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     },
+     {
+      "opponent": "Standard Lieja",
+      "score": "1-2",
+      "date": "2026-11-22",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     },
+     {
+      "opponent": "Antwerp",
+      "score": "2-2",
+      "date": "2026-11-07",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2021-01-10",
+     "home": "KRC Genk",
+     "away": "Lommel SK",
+     "score": "0-0",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+    },
+    {
+     "date": "2018-09-26",
+     "home": "KRC Genk",
+     "away": "Lommel SK",
+     "score": "4-0",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Genk-Lommel-United-2026-12-27-688478.html",
+     "title": "telefootball Genk-Lommel"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-26T23:23:40Z"
+  }
+ ]
+}
