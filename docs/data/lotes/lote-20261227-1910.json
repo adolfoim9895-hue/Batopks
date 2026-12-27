@@ -1,0 +1,180 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-27T19:08:31Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-28T18:00:00Z",
+   "competition": "Premier League de Egipto (jornada 13)",
+   "country": "Egipto",
+   "home": "Al Ahly Cairo",
+   "away": "Al Ittihad Alexandria",
+   "homeOdds": 1.44,
+   "probs": {
+    "home": 0.57,
+    "draw": 0.25,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    }
+   ],
+   "reasoning": [
+    "Al Ahly es 2.º con 27 puntos (23-12); Al Ittihad es 4.º con 22 (16-9) tras 12 jornadas.",
+    "Al Ahly ganó 3-1 a Raja Casablanca (20 dic), 4-1 a Asyut (14 dic) y 2-1 en Ghazl El Mahalla (10 dic), pero perdió 0-2 en casa con Pyramids (23 nov).",
+    "Al Ittihad llega con dos victorias seguidas, la última 2-0 sobre ZED (24 dic), y antes empató 2-2 (8 dic) y 1-1 (23 nov). Su defensa (9 goles en 12) es de las mejores.",
+    "Historial: Al Ahly sin perder en los últimos 6 (5 victorias y 1 empate).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Último partido de Al Ahly con Ceramica Cleopatra: una fuente dice 2-2 y otra 1-1; lo dejé fuera.",
+    "🔴 Al Ittihad concede poco y viene de dos triunfos; el empate es un riesgo real.",
+    "🔴 Al Ahly jugó el 24 dic y juega Champions africana; puede haber rotación (sin confirmar).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Raja Casablanca",
+      "score": "3-1",
+      "date": "2026-12-20",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+     },
+     {
+      "opponent": "Asyut Petroleum",
+      "score": "4-1",
+      "date": "2026-12-14",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+     },
+     {
+      "opponent": "Ghazl El Mahalla",
+      "score": "2-1",
+      "date": "2026-12-10",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+     },
+     {
+      "opponent": "Primeiro de Agosto",
+      "score": "4-0",
+      "date": "2026-11-29",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+     },
+     {
+      "opponent": "Pyramids FC",
+      "score": "0-2",
+      "date": "2026-11-23",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "ZED FC",
+      "score": "2-0",
+      "date": "2026-12-24",
+      "venue": "H",
+      "source_url": "https://www.whoscored.com/matches/2019674/show/egypt-premier-league-2026-2027-al-ittihad-alexandria-zed-fc"
+     },
+     {
+      "opponent": "A. Sharkeyah-ENPPI (abreviado en la fuente)",
+      "score": "2-2",
+      "date": "2026-12-08",
+      "venue": "H",
+      "source_url": "https://www.whoscored.com/matches/2019674/show/egypt-premier-league-2026-2027-al-ittihad-alexandria-zed-fc"
+     },
+     {
+      "opponent": "W. D. FC (abreviado en la fuente)",
+      "score": "1-1",
+      "date": "2026-11-23",
+      "venue": "A",
+      "source_url": "https://www.whoscored.com/matches/2019674/show/egypt-premier-league-2026-2027-al-ittihad-alexandria-zed-fc"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2025-10-22",
+     "home": "Al Ahly Cairo",
+     "away": "Al Ittihad Alexandria",
+     "score": "2-1",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+    },
+    {
+     "date": "2024-11-22",
+     "home": "Al Ahly Cairo",
+     "away": "Al Ittihad Alexandria",
+     "score": "1-1",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+    },
+    {
+     "date": "2024-06-18",
+     "home": "Al Ittihad Alexandria",
+     "away": "Al Ahly Cairo",
+     "score": "0-1",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+    },
+    {
+     "date": "2024-05-07",
+     "home": "Al Ahly Cairo",
+     "away": "Al Ittihad Alexandria",
+     "score": "4-1",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+    },
+    {
+     "date": "2023-07-08",
+     "home": "Al Ittihad Alexandria",
+     "away": "Al Ahly Cairo",
+     "score": "0-2",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+    },
+    {
+     "date": "2022-12-12",
+     "home": "Al Ahly Cairo",
+     "away": "Al Ittihad Alexandria",
+     "score": "3-0",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Al-Ahly-Al-Ittihad-Alexandria-2026-12-28-693517.html",
+     "title": "telefootball Al Ahly-Al Ittihad"
+    },
+    {
+     "url": "https://www.whoscored.com/matches/2019674/show/egypt-premier-league-2026-2027-al-ittihad-alexandria-zed-fc",
+     "title": "WhoScored Al Ittihad 2-0 ZED"
+    },
+    {
+     "url": "https://africasoccer.com/al-ahly-v-al-ittihad-alexandria-egyptian-premier-league-date-kick-off-and-tv-details/",
+     "title": "AfricaSoccer previa"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-27T19:08:31Z"
+  }
+ ]
+}
