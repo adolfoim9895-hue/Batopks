@@ -1,0 +1,467 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-29T02:55:00Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-29T15:45:00Z",
+   "competition": "UAE Pro League (jornada 7, aplazada)",
+   "country": "Emiratos Árabes Unidos",
+   "home": "Al-Ain FC",
+   "away": "Ajman",
+   "homeOdds": 1.33,
+   "probs": {
+    "home": 0.63,
+    "draw": 0.2,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "3-0",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Al Ain es 3.º con 23 puntos en 11 partidos (21-11); Ajman es 7.º con 15 (22-26).",
+    "Al Ain ganó 2-1 en Sharjah (24 dic) y 4-0 a Hatta en casa (12 dic); perdió 1-2 en Al Jazira (3 dic) y 0-1 con Al Hilal en Champions asiática (7 dic).",
+    "Ajman marca y recibe mucho: 2-2 con Al Wasl (23 dic, empate al 90+5) y 5-4 en Khor Fakkan (13 dic). Antes ganó 2-0 en Erbil (8 dic, Copa del Golfo).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Ajman tiene gol: 22 goles en 11 partidos y 7 en sus dos últimos de liga.",
+    "🔴 El título de la nota del 13 dic dice 5-2, pero el texto dice 5-4 con 9 goles; usé 5-4.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Sharjah",
+      "score": "2-1",
+      "date": "2026-12-24",
+      "venue": "A",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-ain/"
+     },
+     {
+      "opponent": "Hatta",
+      "score": "4-0",
+      "date": "2026-12-12",
+      "venue": "H",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-ain/"
+     },
+     {
+      "opponent": "Al Hilal",
+      "score": "0-1",
+      "date": "2026-12-07",
+      "venue": "A",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-ain/"
+     },
+     {
+      "opponent": "Al Jazira",
+      "score": "1-2",
+      "date": "2026-12-03",
+      "venue": "A",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-ain/"
+     },
+     {
+      "opponent": "Shabab Al Ahli",
+      "score": "2-1",
+      "date": "2026-11-29",
+      "venue": "H",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-ain/"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Al Wasl",
+      "score": "2-2",
+      "date": "2026-12-23",
+      "venue": "H",
+      "source_url": "https://www.365scores.com/en-us/football/match/uae-pro-league-549/ajman-club-al-wasl-8346-8652-549"
+     },
+     {
+      "opponent": "Khor Fakkan",
+      "score": "5-4",
+      "date": "2026-12-13",
+      "venue": "A",
+      "source_url": "https://www.voiceofemirates.com/en/sport/2026/12/13/a-thrilling-comeback-ajman-defeats-khorfakkan-5-2-in-a-nine-goal-match-video/"
+     },
+     {
+      "opponent": "Erbil",
+      "score": "2-0",
+      "date": "2026-12-08",
+      "venue": "A",
+      "source_url": "https://www.365scores.com/en-us/football/team/ajman-club-8652"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-ain/",
+     "title": "LiveSoccerTV Al Ain"
+    },
+    {
+     "url": "https://www.365scores.com/en-us/football/team/ajman-club-8652",
+     "title": "365Scores Ajman"
+    },
+    {
+     "url": "https://www.365scores.com/en-us/football/match/uae-pro-league-549/ajman-club-al-wasl-8346-8652-549",
+     "title": "365Scores Ajman 2-2 Al Wasl"
+    },
+    {
+     "url": "https://www.voiceofemirates.com/en/sport/2026/12/13/a-thrilling-comeback-ajman-defeats-khorfakkan-5-2-in-a-nine-goal-match-video/",
+     "title": "Voice of Emirates Khor Fakkan-Ajman"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-29T02:55:00Z"
+  },
+  {
+   "kickoff": "2026-12-29T19:45:00Z",
+   "competition": "Championship (jornada 24)",
+   "country": "Inglaterra",
+   "home": "Middlesbrough",
+   "away": "Bolton",
+   "homeOdds": 1.4,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.22,
+    "away": 0.18
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.1
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Middlesbrough es líder con 45 puntos (41-25); Bolton es 13.º con 33 (36-41) tras 23 partidos.",
+    "Boro perdió 0-1 en Sheffield United (26 dic), pero antes ganó 1-0 a Portsmouth, 3-1 en Preston y 2-0 en West Ham.",
+    "Bolton recibe mucho: 6-5 con Wigan, 2-3 en Watford, 1-3 en Huddersfield y 3-5 con Blackburn en diciembre; ganó 2-1 a Burnley (26 dic).",
+    "Historial: Boro ganó los últimos 6, incluido 5-1 en Bolton (23 oct).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Boro viene de perder y juega dos partidos en 4 días.",
+    "🔴 Bolton marca seguido (13 goles en sus últimos 6); puede haber goles de los dos.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Sheffield United",
+      "score": "0-1",
+      "date": "2026-12-26",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     },
+     {
+      "opponent": "Portsmouth",
+      "score": "1-0",
+      "date": "2026-12-19",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     },
+     {
+      "opponent": "Preston",
+      "score": "3-1",
+      "date": "2026-12-12",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     },
+     {
+      "opponent": "West Ham",
+      "score": "2-0",
+      "date": "2026-12-08",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     },
+     {
+      "opponent": "Derby",
+      "score": "1-1",
+      "date": "2026-12-05",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Burnley",
+      "score": "2-1",
+      "date": "2026-12-26",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     },
+     {
+      "opponent": "Wigan",
+      "score": "6-5",
+      "date": "2026-12-22",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     },
+     {
+      "opponent": "Watford",
+      "score": "2-3",
+      "date": "2026-12-19",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     },
+     {
+      "opponent": "Huddersfield",
+      "score": "1-3",
+      "date": "2026-12-15",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     },
+     {
+      "opponent": "Wrexham",
+      "score": "1-0",
+      "date": "2026-12-11",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-10-23",
+     "home": "Bolton",
+     "away": "Middlesbrough",
+     "score": "1-5",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+    },
+    {
+     "date": "2024-07-20",
+     "home": "Middlesbrough",
+     "away": "Bolton",
+     "score": "3-0",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+    },
+    {
+     "date": "2023-08-29",
+     "home": "Bolton",
+     "away": "Middlesbrough",
+     "score": "1-3",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/Middlesbrough-Bolton-Wanderers-2026-12-29-688695.html",
+     "title": "telefootball Middlesbrough-Bolton"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-29T02:55:00Z"
+  },
+  {
+   "kickoff": "2026-12-29T19:45:00Z",
+   "competition": "Championship (jornada 24)",
+   "country": "Inglaterra",
+   "home": "West Bromwich",
+   "away": "Preston",
+   "homeOdds": 1.44,
+   "probs": {
+    "home": 0.6,
+    "draw": 0.25,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    }
+   ],
+   "reasoning": [
+    "West Brom es 3.º con 43 puntos (34-20); Preston es último con 16 (23-39) tras 23 partidos.",
+    "West Brom empató 0-0 en Lincoln (26 dic) y ganó 2-0 a Sheffield United (18 dic); perdió 0-1 en Stoke (12 dic).",
+    "Preston no gana en 6: 1-1 con Derby (26 dic), 1-1 en Swansea, 1-3 con Boro, 0-1 con Portsmouth.",
+    "Según Sports Mole, West Brom lleva 6 partidos en casa sin perder y no pierde con Preston en 8 duelos.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 West Brom sin Nzingoula (suspendido) ni Bany (lesionado); Price en duda.",
+    "🔴 Preston empata mucho fuera: 3 empates en sus últimas 4 salidas según Sports Mole.",
+    "🔴 West Brom marca poco (34 en 23); el 1-0 o empate son posibles.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Lincoln City",
+      "score": "0-0",
+      "date": "2026-12-26",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+     },
+     {
+      "opponent": "Sheffield United",
+      "score": "2-0",
+      "date": "2026-12-18",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+     },
+     {
+      "opponent": "Stoke City",
+      "score": "0-1",
+      "date": "2026-12-12",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+     },
+     {
+      "opponent": "Cardiff City",
+      "score": "1-1",
+      "date": "2026-12-08",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+     },
+     {
+      "opponent": "Portsmouth",
+      "score": "2-0",
+      "date": "2026-12-05",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Derby",
+      "score": "1-1",
+      "date": "2026-12-26",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+     },
+     {
+      "opponent": "Swansea",
+      "score": "1-1",
+      "date": "2026-12-19",
+      "venue": "A",
+      "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+     },
+     {
+      "opponent": "Middlesbrough",
+      "score": "1-3",
+      "date": "2026-12-12",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+     },
+     {
+      "opponent": "Portsmouth",
+      "score": "0-1",
+      "date": "2026-12-09",
+      "venue": "H",
+      "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-10-24",
+     "home": "Preston",
+     "away": "West Bromwich",
+     "score": "1-1",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+    },
+    {
+     "date": "2026-04-18",
+     "home": "Preston",
+     "away": "West Bromwich",
+     "score": "0-2",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+    },
+    {
+     "date": "2025-10-18",
+     "home": "West Bromwich",
+     "away": "Preston",
+     "score": "2-1",
+     "competition": "Sin dato",
+     "source_url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html"
+    }
+   ],
+   "injuries": [
+    {
+     "team": "West Bromwich",
+     "player": "Tammer Bany",
+     "status": "out",
+     "detail": "Lesión de isquiotibial en Lincoln",
+     "source_url": "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-preston-prediction-team-news-lineups_611914.html",
+     "source_date": "2026-12-28"
+    }
+   ],
+   "suspensions": [
+    {
+     "team": "West Bromwich",
+     "player": "Rabby Nzingoula",
+     "status": "out",
+     "detail": "Suspendido por doble amarilla en Lincoln",
+     "source_url": "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-preston-prediction-team-news-lineups_611914.html",
+     "source_date": "2026-12-28"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.telefootball.net/US/West-Bromwich--Preston-North-End-2026-12-29-688710.html",
+     "title": "telefootball West Brom-Preston"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-preston-prediction-team-news-lineups_611914.html",
+     "title": "Sports Mole previa West Brom-Preston"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-29T02:55:00Z"
+  }
+ ]
+}
