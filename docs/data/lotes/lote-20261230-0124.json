@@ -1,0 +1,275 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-30T01:22:11Z",
+ "matches": [
+  {
+   "kickoff": "2026-12-30T12:55:00Z",
+   "competition": "UAE Pro League (jornada 7, aplazada)",
+   "country": "Emiratos Árabes Unidos",
+   "home": "Al Wahda",
+   "away": "Hatta",
+   "homeOdds": 1.39,
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Al Wahda es 6.º con 17 puntos en 11 partidos (13-13); Hatta es 12.º con 9 (10-22).",
+    "Al Wahda ganó 2-1 en cancha de Shabab Al Ahli (25 dic) y 2-1 a Nasaf (9 dic), pero perdió 0-2 en Kalba (13 dic) y 1-2 en casa con Al Wasl (3 dic).",
+    "Hatta ganó 1-0 a Dubai United (23 dic, penal al 90+6) y 2-1 a Kalba (5 dic), pero perdió 0-4 en Al Ain (12 dic) y 1-2 en Al Wasl.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Al Wahda anota poco (13 goles en 11) y es irregular en casa.",
+    "🔴 Algunas páginas viejas marcan este partido como 'aplazado' (era de la jornada 7); otras lo confirman para el 30 dic. Verifica que se juegue.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Shabab Al Ahli",
+      "score": "2-1",
+      "date": "2026-12-25",
+      "venue": "A",
+      "source_url": "https://www.footballtransfers.com/en/teams/ae/al-wahda/fixtures-results"
+     },
+     {
+      "opponent": "Al Ittihad Kalba",
+      "score": "0-2",
+      "date": "2026-12-13",
+      "venue": "A",
+      "source_url": "https://www.footballtransfers.com/en/teams/ae/al-wahda/fixtures-results"
+     },
+     {
+      "opponent": "Nasaf",
+      "score": "2-1",
+      "date": "2026-12-09",
+      "venue": "H",
+      "source_url": "https://www.footballtransfers.com/en/teams/ae/al-wahda/fixtures-results"
+     },
+     {
+      "opponent": "Al Wasl",
+      "score": "1-2",
+      "date": "2026-12-03",
+      "venue": "H",
+      "source_url": "https://www.footballtransfers.com/en/teams/ae/al-wahda/fixtures-results"
+     },
+     {
+      "opponent": "Dubai United",
+      "score": "1-1",
+      "date": "2026-11-21",
+      "venue": "A",
+      "source_url": "https://www.footballtransfers.com/en/teams/ae/al-wahda/fixtures-results"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Dubai United",
+      "score": "1-0",
+      "date": "2026-12-23",
+      "venue": "H",
+      "source_url": "https://www.fotmob.com/en-GB/matches/hatta-vs-united-fc/hgwsddjo"
+     },
+     {
+      "opponent": "Al Ain",
+      "score": "0-4",
+      "date": "2026-12-12",
+      "venue": "A",
+      "source_url": "https://www.uaeproleague.ae/en/clubs/hatta"
+     },
+     {
+      "opponent": "Ittihad Kalba",
+      "score": "2-1",
+      "date": "2026-12-05",
+      "venue": "H",
+      "source_url": "https://sharjah24.ae/en/Articles/2026/12/05/d68"
+     },
+     {
+      "opponent": "Al Wasl",
+      "score": "1-2",
+      "date": "2026-11-19",
+      "venue": "A",
+      "source_url": "https://www.uaeproleague.ae/en/clubs/hatta"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.footballtransfers.com/en/teams/ae/al-wahda/fixtures-results",
+     "title": "FootballTransfers Al Wahda"
+    },
+    {
+     "url": "https://www.fotmob.com/en-GB/matches/hatta-vs-united-fc/hgwsddjo",
+     "title": "FotMob Hatta 1-0 Dubai United"
+    },
+    {
+     "url": "https://www.uaeproleague.ae/en/clubs/hatta",
+     "title": "UAE Pro League Hatta"
+    },
+    {
+     "url": "https://sharjah24.ae/en/Articles/2026/12/05/d68",
+     "title": "Sharjah24 Hatta 2-1 Kalba"
+    },
+    {
+     "url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-jazira/",
+     "title": "LiveSoccerTV tabla UAE"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-30T01:22:11Z"
+  },
+  {
+   "kickoff": "2026-12-30T15:45:00Z",
+   "competition": "UAE Pro League (jornada 7, aplazada)",
+   "country": "Emiratos Árabes Unidos",
+   "home": "Al Jazira",
+   "away": "Baniyas",
+   "homeOdds": 1.42,
+   "probs": {
+    "home": 0.64,
+    "draw": 0.21,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "3-0",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.09
+    }
+   ],
+   "reasoning": [
+    "Al Jazira es líder invicto: 27 puntos en 11 partidos (8-3-0, 21-7). Baniyas es 13.º con 9 (11-18).",
+    "Al Jazira ganó 2-0 a Al Dhafra (25 dic), 1-0 en Dubai United (13 dic), 2-1 en Arkadag (9 dic) y 2-1 a Al Ain (3 dic).",
+    "Baniyas empató 1-1 en Kalba (23 dic), perdió 1-3 en casa con Shabab Al Ahli (12 dic) y ganó 1-0 en Al Dhafra con gol al final (5 dic).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Al Jazira gana por poco margen: 3 de sus últimos 4 triunfos fueron por un gol.",
+    "🔴 Baniyas viene de sacar puntos fuera (1-1 en Kalba, 1-0 en Al Dhafra).",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Al Dhafra",
+      "score": "2-0",
+      "date": "2026-12-25",
+      "venue": "H",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-jazira/"
+     },
+     {
+      "opponent": "Dubai United",
+      "score": "1-0",
+      "date": "2026-12-13",
+      "venue": "A",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-jazira/"
+     },
+     {
+      "opponent": "Arkadag",
+      "score": "2-1",
+      "date": "2026-12-09",
+      "venue": "A",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-jazira/"
+     },
+     {
+      "opponent": "Al Ain",
+      "score": "2-1",
+      "date": "2026-12-03",
+      "venue": "H",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-jazira/"
+     },
+     {
+      "opponent": "Gol Gohar",
+      "score": "1-0",
+      "date": "2026-11-25",
+      "venue": "H",
+      "source_url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-jazira/"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Ittihad Kalba",
+      "score": "1-1",
+      "date": "2026-12-23",
+      "venue": "A",
+      "source_url": "https://baniyasclub.ae/"
+     },
+     {
+      "opponent": "Shabab Al Ahli",
+      "score": "1-3",
+      "date": "2026-12-12",
+      "venue": "H",
+      "source_url": "https://www.voiceofemirates.com/en/sport/2026/12/13/shabab-al-ahli-defeats-bani-yas-3-1-in-the-uae-league-video/"
+     },
+     {
+      "opponent": "Al Dhafra",
+      "score": "1-0",
+      "date": "2026-12-05",
+      "venue": "A",
+      "source_url": "https://www.voiceofemirates.com/en/emirates/2026/12/05/jacob-gives-bani-yas-a-dramatic-victory-against-al-dhafra-in-the-uae-league-video/"
+     }
+    ]
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.livesoccertv.com/teams/united-arab-emirates/al-jazira/",
+     "title": "LiveSoccerTV Al Jazira"
+    },
+    {
+     "url": "https://baniyasclub.ae/",
+     "title": "Baniyas Club"
+    },
+    {
+     "url": "https://www.voiceofemirates.com/en/sport/2026/12/13/shabab-al-ahli-defeats-bani-yas-3-1-in-the-uae-league-video/",
+     "title": "Voice of Emirates Baniyas 1-3 Shabab Al Ahli"
+    },
+    {
+     "url": "https://www.voiceofemirates.com/en/emirates/2026/12/05/jacob-gives-bani-yas-a-dramatic-victory-against-al-dhafra-in-the-uae-league-video/",
+     "title": "Voice of Emirates Al Dhafra 0-1 Baniyas"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2026-12-30T01:22:11Z"
+  }
+ ]
+}
