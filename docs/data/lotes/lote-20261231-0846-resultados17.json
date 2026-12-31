@@ -1,0 +1,212 @@
+{
+ "schema": 2,
+ "createdAt": "2026-12-31T08:46:56Z",
+ "results": [
+  {
+   "id": "2026-12-27-krc-genk-lommel-sk",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "74",
+     "team": "away",
+     "player": "Don-Angelo Konadu",
+     "type": "pen"
+    }
+   ],
+   "source_url": "https://www.lvscore.com/football/match/krc-genk-lommel-sk-0rxb8y2p/",
+   "source_date": "2026-12-27"
+  },
+  {
+   "id": "2026-12-29-al-ain-fc-ajman",
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "7",
+     "team": "home",
+     "player": "Abdulrahman Rakan",
+     "type": "og"
+    },
+    {
+     "minute": "59",
+     "team": "home",
+     "player": "Ismail Moumen",
+     "type": "og"
+    },
+    {
+     "minute": "84",
+     "team": "home",
+     "player": "Matías Palacios"
+    }
+   ],
+   "source_url": "https://www.flashscore.co.ke/match/football/ajman-CtP7yoRa/al-ain-UX1exRBg/",
+   "source_date": "2026-12-29",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-29-middlesbrough-bolton",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "32",
+     "team": "home",
+     "player": "Tommy Conway"
+    },
+    {
+     "minute": "39",
+     "team": "away",
+     "player": "Chris Forino-Joseph"
+    },
+    {
+     "minute": "65",
+     "team": "home",
+     "player": "Amario Cozier-Duberry"
+    },
+    {
+     "minute": "68",
+     "team": "home",
+     "player": "Sebastian Berhalter"
+    },
+    {
+     "minute": "81",
+     "team": "away",
+     "player": "Chris Forino-Joseph"
+    }
+   ],
+   "source_url": "https://www.flashscore.co.uk/match/football/bolton-Or1bBrWD/middlesbrough-6F0lvLNC/",
+   "source_date": "2026-12-29"
+  },
+  {
+   "id": "2026-12-29-west-bromwich-preston",
+   "score": {
+    "home": 0,
+    "away": 6
+   },
+   "ht": {
+    "home": 0,
+    "away": 4
+   },
+   "goals": [
+    {
+     "minute": "22",
+     "team": "away",
+     "player": "Greg Docherty"
+    },
+    {
+     "minute": "32",
+     "team": "away",
+     "player": "Lewis Gibson"
+    },
+    {
+     "minute": "36",
+     "team": "away",
+     "player": "Alfie Devine"
+    },
+    {
+     "minute": "42",
+     "team": "away",
+     "player": "Thierry Small"
+    },
+    {
+     "minute": "57",
+     "team": "away",
+     "player": "Delano Burgzorg"
+    },
+    {
+     "minute": "75",
+     "team": "away",
+     "player": "Jusef Erabi"
+    }
+   ],
+   "source_url": "https://www.pnefc.net/news/2026/december/29/match-report--west-brom-0-6-pne/",
+   "source_date": "2026-12-29"
+  },
+  {
+   "id": "2026-12-30-al-wahda-hatta",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "30",
+     "team": "home",
+     "player": "Christian Benteke"
+    },
+    {
+     "minute": "49",
+     "team": "home",
+     "player": "Christian Benteke"
+    }
+   ],
+   "source_url": "https://us.soccerway.com/game/al-wahda-21AL1RQp/hatta-YuLeXbqH/?mid=Ae0wYNU9",
+   "source_date": "2026-12-30",
+   "redCards": []
+  },
+  {
+   "id": "2026-12-30-al-jazira-baniyas",
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "33",
+     "team": "home",
+     "player": "Talisca"
+    },
+    {
+     "minute": "42",
+     "team": "home",
+     "player": "Talisca"
+    },
+    {
+     "minute": "47",
+     "team": "home",
+     "player": "Vinicius Mello"
+    },
+    {
+     "minute": "72",
+     "team": "away",
+     "player": "Fawaz Awana"
+    },
+    {
+     "minute": "86",
+     "team": "home",
+     "player": "Malcom"
+    }
+   ],
+   "source_url": "https://us.soccerway.com/game/al-jazira-WUREBBlh/bani-yas-8riCzYNT/?mid=EikHQuNq",
+   "source_date": "2026-12-30",
+   "redCards": []
+  }
+ ]
+}
