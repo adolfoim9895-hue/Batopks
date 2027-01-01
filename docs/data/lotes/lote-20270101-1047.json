@@ -1,0 +1,810 @@
+{
+ "schema": 2,
+ "createdAt": "2027-01-01T10:45:20Z",
+ "matches": [
+  {
+   "kickoff": "2027-01-02T15:00:00Z",
+   "competition": "Premier League (jornada 19)",
+   "country": "Inglaterra",
+   "home": "Liverpool",
+   "away": "Coventry",
+   "homeOdds": 1.24,
+   "status": "OK",
+   "probs": {
+    "home": 0.74,
+    "draw": 0.16,
+    "away": 0.1
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.13
+    },
+    {
+     "score": "3-0",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "1-1",
+     "p": 0.07
+    }
+   ],
+   "reasoning": [
+    "Liverpool es 4.º con 33 puntos (29-19); Coventry es 17.º con 16 (19-40) tras 18 partidos.",
+    "Liverpool ganó 5-2 en Aston Villa (30 dic) y 2-1 a Tottenham (19 dic); empató 1-1 en Hull (26 dic).",
+    "Coventry perdió sus dos últimos en casa 1-3 (Brentford y Chelsea), cayó 0-6 con Aston Villa y no gana en sus últimos 5.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Liverpool jugó el 30 dic; puede rotar con poco descanso.",
+    "🔴 Liverpool empató 0-0 en casa con Leeds (12 dic): no siempre golea.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Aston Villa",
+      "score": "5-2",
+      "date": "2026-12-30",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "A"
+     },
+     {
+      "opponent": "Hull City",
+      "score": "1-1",
+      "date": "2026-12-26",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "A"
+     },
+     {
+      "opponent": "Tottenham",
+      "score": "2-1",
+      "date": "2026-12-19",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "H"
+     },
+     {
+      "opponent": "Bournemouth",
+      "score": "4-2",
+      "date": "2026-12-16",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "H"
+     },
+     {
+      "opponent": "Leeds United",
+      "score": "0-0",
+      "date": "2026-12-12",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Brentford",
+      "score": "1-3",
+      "date": "2026-12-30",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "H"
+     },
+     {
+      "opponent": "Chelsea",
+      "score": "1-3",
+      "date": "2026-12-27",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "H"
+     },
+     {
+      "opponent": "Bournemouth",
+      "score": "1-1",
+      "date": "2026-12-19",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "A"
+     },
+     {
+      "opponent": "Aston Villa",
+      "score": "0-6",
+      "date": "2026-12-13",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "H"
+     },
+     {
+      "opponent": "Manchester United",
+      "score": "1-3",
+      "date": "2026-12-05",
+      "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2001-04-28",
+     "home": "Coventry",
+     "away": "Liverpool",
+     "score": "0-2",
+     "competition": "Premier League",
+     "source_url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://m.allfootballapp.com/match/Main/Liverpool-vs-Coventry-City/54483862",
+     "title": "AllFootball Liverpool-Coventry"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  },
+  {
+   "kickoff": "2027-01-02T17:00:00Z",
+   "competition": "Serie A (jornada 17)",
+   "country": "Italia",
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "homeOdds": 1.47,
+   "status": "OK",
+   "probs": {
+    "home": 0.55,
+    "draw": 0.24,
+    "away": 0.21
+   },
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Roma es 4.ª con 33 puntos y Frosinone 7.º con 27, ambos con 16 partidos.",
+    "Roma llega con dos derrotas: 0-3 en casa con Juventus (19 dic) y 1-2 en Lazio (13 dic). Antes goleó 5-1 en Parma (21 nov).",
+    "Frosinone recibe muchos goles: 2-6 con Lazio (18 dic) y 4-4 con Inter (5 dic); ganó 3-2 en Udinese (11 dic).",
+    "Roma ganó los 6 duelos registrados entre ambos.",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Roma viene de dos derrotas seguidas.",
+    "🔴 Gasperini (DT de Roma) fue expulsado en el derbi con Lazio; no confirmé si cumple sanción.",
+    "🔴 Frosinone marca seguido; partido con goles posible.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Juventus",
+      "score": "0-3",
+      "date": "2026-12-19",
+      "source_url": "https://ontourfootball.com/fixtures/as-roma-vs-frosinone-2027-01-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Lazio",
+      "score": "1-2",
+      "date": "2026-12-13",
+      "source_url": "https://ontourfootball.com/fixtures/as-roma-vs-frosinone-2027-01-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Parma",
+      "score": "5-1",
+      "date": "2026-11-21",
+      "source_url": "https://www.sportytrader.com/en/results-live/roma-frosinone-8522260/",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Lazio",
+      "score": "2-6",
+      "date": "2026-12-18",
+      "source_url": "https://ontourfootball.com/fixtures/as-roma-vs-frosinone-2027-01-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Udinese",
+      "score": "3-2",
+      "date": "2026-12-11",
+      "source_url": "https://ontourfootball.com/fixtures/as-roma-vs-frosinone-2027-01-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Inter",
+      "score": "4-4",
+      "date": "2026-12-05",
+      "source_url": "https://www.sportytrader.com/en/results-live/roma-frosinone-8522260/",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2024-02-18",
+     "home": "Frosinone",
+     "away": "AS Roma",
+     "score": "0-3",
+     "competition": "Serie A",
+     "source_url": "https://ontourfootball.com/fixtures/as-roma-vs-frosinone-2027-01-02"
+    },
+    {
+     "date": "2023-10-01",
+     "home": "AS Roma",
+     "away": "Frosinone",
+     "score": "2-0",
+     "competition": "Serie A",
+     "source_url": "https://ontourfootball.com/fixtures/as-roma-vs-frosinone-2027-01-02"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://ontourfootball.com/fixtures/as-roma-vs-frosinone-2027-01-02",
+     "title": "ONTOUR Roma-Frosinone"
+    },
+    {
+     "url": "https://www.sportytrader.com/en/results-live/roma-frosinone-8522260/",
+     "title": "SportyTrader Roma-Frosinone"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  },
+  {
+   "kickoff": "2027-01-02T20:30:00Z",
+   "competition": "Primeira Liga (jornada 17)",
+   "country": "Portugal",
+   "home": "Sporting CP",
+   "away": "Santa Clara",
+   "homeOdds": 1.36,
+   "status": "OK",
+   "probs": {
+    "home": 0.62,
+    "draw": 0.21,
+    "away": 0.17
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Sporting es 3.º con 33 puntos; Santa Clara 4.º con 29 (16 partidos cada uno).",
+    "Sporting perdió 1-3 en Benfica (29 dic); antes empató 0-0 en Roma (Champions, 8 dic), ganó 3-2 a Marítimo y perdió 0-2 en Porto.",
+    "Santa Clara goleó 4-0 a Estrela (27 dic), perdió 0-2 con Estoril (12 dic) y empató 2-2 con Porto (5 dic).",
+    "Sporting ganó los últimos 5 duelos directos, incluido 4-2 en casa (abr 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Sporting viene de perder el derbi y lleva solo 1 victoria en sus últimos 4.",
+    "🔴 Santa Clara es 4.º y viene de golear; rival incómodo.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Benfica",
+      "score": "1-3",
+      "date": "2026-12-29",
+      "source_url": "https://ontourfootball.com/fixtures/sporting-cp-vs-santa-clara-2027-01-02",
+      "venue": "A"
+     },
+     {
+      "opponent": "Roma",
+      "score": "0-0",
+      "date": "2026-12-08",
+      "source_url": "https://www.footballwebpages.co.uk/sporting-cp",
+      "venue": "A"
+     },
+     {
+      "opponent": "Marítimo",
+      "score": "3-2",
+      "date": "2026-12-04",
+      "source_url": "https://www.footballwebpages.co.uk/sporting-cp",
+      "venue": "H"
+     },
+     {
+      "opponent": "FC Porto",
+      "score": "0-2",
+      "date": "2026-11-29",
+      "source_url": "https://www.footballwebpages.co.uk/sporting-cp",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Estrela",
+      "score": "4-0",
+      "date": "2026-12-27",
+      "source_url": "https://ontourfootball.com/fixtures/sporting-cp-vs-santa-clara-2027-01-02",
+      "venue": "H"
+     },
+     {
+      "opponent": "Estoril",
+      "score": "0-2",
+      "date": "2026-12-12",
+      "source_url": "https://www.footballwebpages.co.uk/santa-clara/records"
+     },
+     {
+      "opponent": "FC Porto",
+      "score": "2-2",
+      "date": "2026-12-05",
+      "source_url": "https://www.vavel.com/en-us/data/santa-clara/"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-04-03",
+     "home": "Sporting CP",
+     "away": "Santa Clara",
+     "score": "4-2",
+     "competition": "Primeira Liga",
+     "source_url": "https://ontourfootball.com/fixtures/sporting-cp-vs-santa-clara-2027-01-02"
+    },
+    {
+     "date": "2025-12-18",
+     "home": "Santa Clara",
+     "away": "Sporting CP",
+     "score": "2-3",
+     "competition": "Taça de Portugal",
+     "source_url": "https://ontourfootball.com/fixtures/sporting-cp-vs-santa-clara-2027-01-02"
+    },
+    {
+     "date": "2025-11-08",
+     "home": "Santa Clara",
+     "away": "Sporting CP",
+     "score": "1-2",
+     "competition": "Primeira Liga",
+     "source_url": "https://ontourfootball.com/fixtures/sporting-cp-vs-santa-clara-2027-01-02"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://ontourfootball.com/fixtures/sporting-cp-vs-santa-clara-2027-01-02",
+     "title": "ONTOUR Sporting-Santa Clara"
+    },
+    {
+     "url": "https://www.footballwebpages.co.uk/sporting-cp",
+     "title": "Football Web Pages Sporting"
+    },
+    {
+     "url": "https://www.footballwebpages.co.uk/santa-clara/records",
+     "title": "Football Web Pages Santa Clara"
+    },
+    {
+     "url": "https://www.vavel.com/en-us/data/santa-clara/",
+     "title": "VAVEL Santa Clara"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  },
+  {
+   "kickoff": "2027-01-02T15:00:00Z",
+   "competition": "Scottish Premiership (jornada 22)",
+   "country": "Escocia",
+   "home": "Hearts",
+   "away": "Kilmarnock",
+   "homeOdds": 1.36,
+   "status": "OK",
+   "probs": {
+    "home": 0.64,
+    "draw": 0.21,
+    "away": 0.15
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "3-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "1-1",
+     "p": 0.1
+    }
+   ],
+   "reasoning": [
+    "Hearts ganó sus 4 partidos registrados de diciembre: 3-0 a Motherwell, 5-0 en St Mirren, 4-1 a Aberdeen y 3-1 a Celtic.",
+    "Kilmarnock ganó 3-1 a Dundee (12 dic) y 1-0 en Motherwell (5 dic), pero perdió 1-2 en casa con Hibernian (2 dic).",
+    "Este año empataron 1-1 en Kilmarnock (19 sep).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 Los datos llegan solo hasta el 12-13 dic; faltan los partidos de fin de diciembre de ambos.",
+    "🔴 Kilmarnock ganó 3 de sus últimos 4 registrados.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "Motherwell",
+      "score": "3-0",
+      "date": "2026-12-13",
+      "source_url": "https://www.predictz.com/results/scotland/premiership/20262027/hearts/",
+      "venue": "H"
+     },
+     {
+      "opponent": "St Mirren",
+      "score": "5-0",
+      "date": "2026-12-05",
+      "source_url": "https://www.predictz.com/results/scotland/premiership/20262027/hearts/",
+      "venue": "A"
+     },
+     {
+      "opponent": "Aberdeen",
+      "score": "4-1",
+      "date": "2026-12-02",
+      "source_url": "https://www.predictz.com/results/scotland/premiership/20262027/hearts/",
+      "venue": "H"
+     },
+     {
+      "opponent": "Celtic",
+      "score": "3-1",
+      "date": "2026-11-29",
+      "source_url": "https://www.predictz.com/results/scotland/premiership/20262027/hearts/",
+      "venue": "H"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Dundee",
+      "score": "3-1",
+      "date": "2026-12-12",
+      "source_url": "https://www.predictz.com/results/scotland/premiership/20262027/kilmarnock/",
+      "venue": "H"
+     },
+     {
+      "opponent": "Motherwell",
+      "score": "1-0",
+      "date": "2026-12-05",
+      "source_url": "https://www.predictz.com/results/scotland/premiership/20262027/kilmarnock/",
+      "venue": "A"
+     },
+     {
+      "opponent": "Hibernian",
+      "score": "1-2",
+      "date": "2026-12-02",
+      "source_url": "https://www.predictz.com/results/scotland/premiership/20262027/kilmarnock/",
+      "venue": "H"
+     },
+     {
+      "opponent": "St Mirren",
+      "score": "4-1",
+      "date": "2026-11-28",
+      "source_url": "https://www.predictz.com/results/scotland/premiership/20262027/kilmarnock/",
+      "venue": "A"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-09-19",
+     "home": "Kilmarnock",
+     "away": "Hearts",
+     "score": "1-1",
+     "competition": "Premiership",
+     "source_url": "https://www.vavel.com/en/data/kilmarnock/results/"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.predictz.com/results/scotland/premiership/20262027/hearts/",
+     "title": "PredictZ Hearts"
+    },
+    {
+     "url": "https://www.predictz.com/results/scotland/premiership/20262027/kilmarnock/",
+     "title": "PredictZ Kilmarnock"
+    },
+    {
+     "url": "https://www.vavel.com/en/data/kilmarnock/results/",
+     "title": "VAVEL Kilmarnock"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  },
+  {
+   "kickoff": "2027-01-02T15:00:00Z",
+   "competition": "League One (jornada 23)",
+   "country": "Inglaterra",
+   "home": "Stockport County",
+   "away": "Burton Albion",
+   "homeOdds": 1.3,
+   "status": "OK",
+   "probs": {
+    "home": 0.62,
+    "draw": 0.22,
+    "away": 0.16
+   },
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "2-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.09
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "reasoning": [
+    "Stockport va 3.º; ganó 2-0 a MK Dons (19 dic), empató 1-1 en Stevenage (12 dic) y ganó 2-0 en Mansfield (1 dic).",
+    "Burton va 15.º: 1-1 con Sheffield Wednesday (26 dic), 1-0 en Blackpool (19 dic) y 2-5 en casa con Reading (12 dic).",
+    "Stockport ganó 3 de los últimos 4 duelos, pero perdió 0-3 en Burton (feb 2026).",
+    "Estimación propia; no se usaron cuotas."
+   ],
+   "warnings": [
+    "🔴 No encontré los resultados de Stockport del 26 y 29 dic.",
+    "🔴 Burton viene de dos partidos sin perder.",
+    "Aviso: análisis con datos parciales; no todo se pudo verificar con fecha y fuente."
+   ],
+   "recent": {
+    "home": [
+     {
+      "opponent": "MK Dons",
+      "score": "2-0",
+      "date": "2026-12-19",
+      "source_url": "https://www.predictz.com/results/england/league-one/20262027/stockport/",
+      "venue": "H"
+     },
+     {
+      "opponent": "Stevenage",
+      "score": "1-1",
+      "date": "2026-12-12",
+      "source_url": "https://www.predictz.com/results/england/league-one/20262027/stockport/",
+      "venue": "A"
+     },
+     {
+      "opponent": "Mansfield",
+      "score": "2-0",
+      "date": "2026-12-01",
+      "source_url": "https://www.predictz.com/results/england/league-one/20262027/stockport/",
+      "venue": "A"
+     }
+    ],
+    "away": [
+     {
+      "opponent": "Sheffield Wednesday",
+      "score": "1-1",
+      "date": "2026-12-26",
+      "source_url": "https://www.predictz.com/results/england/league-one/20262027/burton-albion/",
+      "venue": "H"
+     },
+     {
+      "opponent": "Blackpool",
+      "score": "1-0",
+      "date": "2026-12-19",
+      "source_url": "https://www.predictz.com/results/england/league-one/20262027/burton-albion/",
+      "venue": "A"
+     },
+     {
+      "opponent": "Reading",
+      "score": "2-5",
+      "date": "2026-12-12",
+      "source_url": "https://www.predictz.com/results/england/league-one/20262027/burton-albion/",
+      "venue": "H"
+     },
+     {
+      "opponent": "Wigan",
+      "score": "1-1",
+      "date": "2026-12-01",
+      "source_url": "https://www.predictz.com/results/england/league-one/20262027/burton-albion/",
+      "venue": "H"
+     }
+    ]
+   },
+   "h2h": [
+    {
+     "date": "2026-02-24",
+     "home": "Burton Albion",
+     "away": "Stockport County",
+     "score": "3-0",
+     "competition": "League One",
+     "source_url": "https://livesoccer.planetsport.com/live/soccer/match-detail/england-league-one-stockport-county-vs-burton-albion/2027-01-02/3293691/teamhistory"
+    },
+    {
+     "date": "2025-08-23",
+     "home": "Stockport County",
+     "away": "Burton Albion",
+     "score": "2-1",
+     "competition": "League One",
+     "source_url": "https://livesoccer.planetsport.com/live/soccer/match-detail/england-league-one-stockport-county-vs-burton-albion/2027-01-02/3293691/teamhistory"
+    },
+    {
+     "date": "2025-03-29",
+     "home": "Stockport County",
+     "away": "Burton Albion",
+     "score": "2-1",
+     "competition": "League One",
+     "source_url": "https://livesoccer.planetsport.com/live/soccer/match-detail/england-league-one-stockport-county-vs-burton-albion/2027-01-02/3293691/teamhistory"
+    }
+   ],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [
+    {
+     "url": "https://www.predictz.com/results/england/league-one/20262027/stockport/",
+     "title": "PredictZ Stockport"
+    },
+    {
+     "url": "https://www.predictz.com/results/england/league-one/20262027/burton-albion/",
+     "title": "PredictZ Burton"
+    },
+    {
+     "url": "https://livesoccer.planetsport.com/live/soccer/match-detail/england-league-one-stockport-county-vs-burton-albion/2027-01-02/3293691/teamhistory",
+     "title": "Planet Sport H2H"
+    }
+   ],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  },
+  {
+   "kickoff": "2027-01-02T16:30:00Z",
+   "competition": "Saudi Pro League (jornada 17)",
+   "country": "Arabia Saudita",
+   "home": "Al-Qadsiah",
+   "away": "Al-Khaleej",
+   "homeOdds": 1.33,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "Solo encontré 1 resultado reciente con fecha por equipo (Al-Qadsiah 6-1 en Al-Hazm el 15 dic; Al-Khaleej 2-2 con Al-Ittihad el 4 dic).",
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  },
+  {
+   "kickoff": "2027-01-02T13:00:00Z",
+   "competition": "Ligat ha'Al",
+   "country": "Israel",
+   "home": "Maccabi Haifa",
+   "away": "Hapoel Kiryat Shmona",
+   "homeOdds": 1.46,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "Maccabi Haifa tiene 3 resultados con fecha, pero de Kiryat Shmona solo encontré uno (0-0 en Hapoel Petah Tikva, 5 dic).",
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  },
+  {
+   "kickoff": "2027-01-02T15:30:00Z",
+   "competition": "Ligat ha'Al",
+   "country": "Israel",
+   "home": "Maccabi Netanya",
+   "away": "Hapoel Ramat Gan",
+   "homeOdds": 1.45,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "No encontré resultados recientes con fecha y marcador para ninguno de los dos equipos.",
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  },
+  {
+   "kickoff": "2027-01-02T15:00:00Z",
+   "competition": "Cyprus League (jornada 16)",
+   "country": "Chipre",
+   "home": "APOEL Nicosia",
+   "away": "Anorthosis Famagusta",
+   "homeOdds": 1.37,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "Las fuentes encontradas solo dan marcadores al descanso o datos de la temporada pasada; sin 3 resultados finales con fecha.",
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  },
+  {
+   "kickoff": "2027-01-02T20:00:00Z",
+   "competition": "Ligue 1 (jornada 15)",
+   "country": "Francia",
+   "home": "Toulouse",
+   "away": "Angers",
+   "homeOdds": 1.5,
+   "status": "DATOS INSUFICIENTES",
+   "reason": "De Angers solo encontré 1 resultado con fecha (1-0 a Strasbourg, 12 dic); los de Toulouse son de noviembre o sin fecha.",
+   "recent": {
+    "home": [],
+    "away": []
+   },
+   "h2h": [],
+   "injuries": [],
+   "suspensions": [],
+   "sources": [],
+   "origin": "claude-parcial",
+   "analyzedAt": "2027-01-01T10:45:20Z"
+  }
+ ]
+}
